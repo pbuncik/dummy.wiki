@@ -1,0 +1,12 @@
+## Description
+This process will Add or Remove Elements from a Consolidation  
+## Parameters
+|Parameter|Data Type|Default|Explanation|
+|---|:-:|:-:|---|
+|pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|pDim|String||Dimension Name|
+|pHier|String||Hierarchy Name|
+|pEle|String||Element Name|
+|pTgtConsol|String||Target Consolidation|
+|pMode|String|Add|Add or Remove Element from Hierarchy|
+|pElWeight|Numeric|1|Element Weight (for Add only)|
