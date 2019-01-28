@@ -1,7 +1,7 @@
 ## Description
 This process deletes public subsets.  
 By proper variation of process parameters, the process can work on a single dimension or multiple dimensions, default hierarchy or multiple hierarchies and on a single subset or multiple subsets.  
-When specifying dimension, hierarchy and subset names wildcards can be specified by using the `*` and `?` characters - see [Wildcards](wildcards).  
+When specifying dimension, hierarchy and subset names wildcards can be specified by using the `*` and `?` characters - see [Wildcards](#wildcards).  
 ### How to Specify Dimension  
 Use the `pDim` parameter to specify which dimensions to delete subsets from.  
 - To delete subsets from a single dimension only: Just specify that dimension name e.g. `Product`  
