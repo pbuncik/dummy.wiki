@@ -13,4 +13,4 @@ Time conditions are checked in the following order of priority:
 |pWeekDays|String||Optional: Delimited string of days in week as ddd e.g. MON & WED (Blank=All)|
 |pDelim|String|&|Optional: String array delimiter. Only 1 character allowed (Blank=&)|
 |pStartTime|Numeric|0|Optional: Time to start running chore from in 24 hr time (at start of hour) (Blank=0)|
-|pEndTime|Numeric|24|Optional: Time to finish chore being able to start in 24 hr time (Blank=24)|
+|pEndTime|Numeric|24|Optional: Time to finish chore being able to start in 24 hr time (Blank=24)| 
