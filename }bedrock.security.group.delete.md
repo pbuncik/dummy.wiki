@@ -1,5 +1,4 @@
 ## Description
-This process will delete client groups  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

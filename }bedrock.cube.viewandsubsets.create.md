@@ -1,6 +1,4 @@
 ## Description
-This process creates a processing view for the cube and for specified dimensions of the cube  
-It creates empty subsets and assigns the empty subsets to the view.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

@@ -1,8 +1,4 @@
 ## Description
-This TI is designed to copy all data in a given cube  
-from one element to another, typically this would be within a  
-version dimension but could equally well be used to copy data  
-from one product to another or one week to another or on monthly basis.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

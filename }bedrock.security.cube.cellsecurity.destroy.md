@@ -1,5 +1,4 @@
 ## Description
-This process will destroy cell security cubes for the specified list of cubes  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

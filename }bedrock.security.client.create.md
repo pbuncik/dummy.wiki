@@ -1,5 +1,4 @@
 ## Description
-This process will create clients, assign a password and max ports  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

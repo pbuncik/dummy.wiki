@@ -1,5 +1,4 @@
 ## Description
-This process will Add or Remove Elements from a Consolidation  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

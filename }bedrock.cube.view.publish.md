@@ -1,7 +1,4 @@
 ## Description
-This process converts a private view to a public view for the named client.  
-If the view contains private subsets they must also be made public or the  
-view publish will fail.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

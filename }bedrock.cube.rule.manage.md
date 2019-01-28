@@ -1,6 +1,4 @@
 ## Description
-This process will copy the rule  file to a temporary file and load a blank rule file.  
-or load the rule from file.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

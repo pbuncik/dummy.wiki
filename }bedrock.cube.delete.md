@@ -1,5 +1,4 @@
 ## Description
-This process deletes cubes.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

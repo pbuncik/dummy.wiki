@@ -1,5 +1,4 @@
 ## Description
-This process will create a static subset based on a list of supplied elements  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

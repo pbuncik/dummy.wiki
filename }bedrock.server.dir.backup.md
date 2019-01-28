@@ -1,5 +1,4 @@
 ## Description
-This process will back up the Data Directory  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

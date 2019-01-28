@@ -1,8 +1,4 @@
 ## Description
-This process selects the cube and adds new dimension.  
-When data needs to be kept then identify the element in new dimension,  
-where to store the data.  
-Rule can be kept as backup file only or reloaded back.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

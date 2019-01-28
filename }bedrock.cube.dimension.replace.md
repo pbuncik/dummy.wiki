@@ -1,8 +1,4 @@
 ## Description
-This process selects the cube and replaces  
-the source dimensions from a specified target dimensions.  
-This process should only be run on an EMPTY cube or a cube that  
-has already had all data exported to a text file  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

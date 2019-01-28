@@ -1,6 +1,4 @@
 ## Description
-This process will create a copy of subset  
-Global Variables  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

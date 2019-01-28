@@ -1,5 +1,4 @@
 ## Description
-This process will delete all consolidations with no children in the target Hierarchy.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

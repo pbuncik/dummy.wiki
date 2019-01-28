@@ -1,5 +1,4 @@
 ## Description
-This process will assign Client and Group Security  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

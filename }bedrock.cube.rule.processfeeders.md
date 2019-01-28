@@ -1,5 +1,4 @@
 ## Description
-This process will process feeders for a cube  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

@@ -1,5 +1,4 @@
 ## Description
-This is the process used to copy to a different cube  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

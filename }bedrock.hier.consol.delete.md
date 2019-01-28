@@ -1,5 +1,4 @@
 ## Description
-This process will delete all consolidations in the target dimension hierarchy  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

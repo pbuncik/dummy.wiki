@@ -1,6 +1,4 @@
 ## Description
-This process creates a view and zeros it out.  
-It can handle specific element references for any number of dimensions and elements.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

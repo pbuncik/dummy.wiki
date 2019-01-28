@@ -1,7 +1,4 @@
 ## Description
-This process will remove specified elements from a subset in a Hierarchy  
-If a leaf level element is specified it will be removed  
-If a consolidated element is specified it will be removed as well as its descendants  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

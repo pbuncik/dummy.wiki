@@ -1,5 +1,4 @@
 ## Description
-This process will create a cell security cube for the specified cube for the specified list of dimensions  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

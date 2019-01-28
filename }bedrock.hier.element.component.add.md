@@ -1,5 +1,4 @@
 ## Description
-This process will add a component to an element in Hierarchy.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

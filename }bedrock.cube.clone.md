@@ -1,9 +1,4 @@
 ## Description
-This process replicates an existing cube.  
-Option to include data and rules with the creation of the cube.  
-If a target cube name is specIfied that already exists in the model the cube will be destroyed and recreated.  
-If the target cube is left blank or is the same as the source cube the cloned cube will inherit the source  
-cube name with "_Clone" appended.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

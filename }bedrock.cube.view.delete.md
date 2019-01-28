@@ -1,5 +1,4 @@
 ## Description
-This process deletes public views  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

@@ -1,6 +1,4 @@
 ## Description
-This process will Create a subsets for "orphan" elements  
-that is Colsols without children and Ns without parents  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

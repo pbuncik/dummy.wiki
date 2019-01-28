@@ -1,6 +1,4 @@
 ## Description
-This process will create Attributes to the dimension from a file.  
-the file format is as per the dimension export file applied to an }ElementsAttributes dimension  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

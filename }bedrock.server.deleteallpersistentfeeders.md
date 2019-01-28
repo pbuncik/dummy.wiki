@@ -1,5 +1,4 @@
 ## Description
-This process will Delete Persistent feeders  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

@@ -1,6 +1,4 @@
 ## Description
-This TI is designed to copy all data in a given cube to a file for a given "slice"  
-(any dimension/element combination)  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

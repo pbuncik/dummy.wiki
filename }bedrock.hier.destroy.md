@@ -1,5 +1,4 @@
 ## Description
-~~ Copyright bedrocktm1.org 2018 www.bedrocktm1.org/how-to-licence.php Ver 4.0 ~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

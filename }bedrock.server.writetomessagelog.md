@@ -1,5 +1,4 @@
 ## Description
-This process will write a Message into the TM1 MessageLog.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

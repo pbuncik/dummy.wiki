@@ -1,5 +1,4 @@
 ## Description
-This process will load a CSV text file to the specified cube  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

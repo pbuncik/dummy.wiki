@@ -1,6 +1,4 @@
 ## Description
-This process will Create Dimension hierarchy from File.  
-Global Variables  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

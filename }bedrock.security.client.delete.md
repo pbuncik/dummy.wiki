@@ -1,5 +1,4 @@
 ## Description
-This process will delete clients  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

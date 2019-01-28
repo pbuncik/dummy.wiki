@@ -1,6 +1,4 @@
 ## Description
-This process will delete all elements in the target dimension  
-Global Variables  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

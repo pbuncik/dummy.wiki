@@ -1,5 +1,4 @@
 ## Description
-Start Prolog ###  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

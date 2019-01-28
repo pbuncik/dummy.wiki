@@ -1,5 +1,4 @@
 ## Description
-This process deletes a view and all subsets that have the same name  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

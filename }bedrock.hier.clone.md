@@ -1,6 +1,4 @@
 ## Description
-This process will clone the source dimension Hierarchy  
-If the target dimension Hierarchy exists then it will be overwritten  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

@@ -1,6 +1,4 @@
 ## Description
-This TI will make a copy of an existing dimension subset, creating it as a new dimension Hierarchy.  
-If the target Heirarchy already exists then it will be overwritten  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

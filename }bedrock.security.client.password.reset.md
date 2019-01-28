@@ -1,7 +1,4 @@
 ## Description
-This process can be used by admins to reset a client password.  
-If called from a workbook/websheet in conjunction with the TM1User function  
-can also be used by users to change their password  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

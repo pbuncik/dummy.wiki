@@ -1,6 +1,4 @@
 ## Description
-Known limitation this process can insert multiple attributes to multiple dimensions but only for a single attribute type  
-Global Variables  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

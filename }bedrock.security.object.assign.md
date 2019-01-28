@@ -1,5 +1,4 @@
 ## Description
-This process will assign security to specified object  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

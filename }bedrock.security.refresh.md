@@ -1,5 +1,4 @@
 ## Description
-This process refreshes TM1 security  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

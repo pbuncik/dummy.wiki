@@ -1,6 +1,4 @@
 ## Description
-This process creates static subsets named "All level <nn>" for the specified  
-dimension level or for all levels in the dimension  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

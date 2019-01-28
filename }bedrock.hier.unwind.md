@@ -1,6 +1,4 @@
 ## Description
-This process will remove all children from a specific target consolidation in the target dimension:Hierarchy  
-If recursive will also unwind all consolidations that are children of the target regardless of depth  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

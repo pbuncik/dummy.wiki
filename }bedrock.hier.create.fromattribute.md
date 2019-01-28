@@ -1,5 +1,4 @@
 ## Description
-This process will create a new Dimension Hierarchy from attribute.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

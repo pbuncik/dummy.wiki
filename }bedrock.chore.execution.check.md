@@ -1,10 +1,10 @@
 ## Description
-This process will quit a chore if any time bound conditions which define when the chore should NOT run are met  
-The intendion is to only quit on scheduled execution. The checks are bypassed if a chore is manually executed by a user. This is done by checking the TM1User function  
-Time conditions are checked in the following order of priority  
-Days in month when chore is allowed to run (blank = no restriction on allowed days of month)  
-Days in week when chore is allowed to run (blank = no restriction on allowed weekdays)  
-Time of day when chore is allowed to run ( blank = no time-bound restrictionss)  
+This process will quit a chore if any time bound conditions which define when the chore should NOT run are met.  
+The intention is to only quit on scheduled execution. The checks are bypassed if a chore is manually executed by a user. This is done by checking the `TM1User` function.  
+Time conditions are checked in the following order of priority:  
+- Days in month when chore is allowed to run (blank = no restriction on allowed days of month)  
+- Days in week when chore is allowed to run (blank = no restriction on allowed weekdays)  
+- Time of day when chore is allowed to run (blank = no time-bound restrictions)  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

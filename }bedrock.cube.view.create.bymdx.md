@@ -1,7 +1,4 @@
 ## Description
-This process will Create a dynamic view from an MDX expression  
-that evaluates to a non-empty set in the specified dimension.  
-If the MDX does not compile or produces an empty set the process will error.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|

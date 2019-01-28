@@ -1,5 +1,4 @@
 ## Description
-This process automatically creates a cube based on a delimited string of dimension names.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
