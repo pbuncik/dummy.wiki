@@ -13,15 +13,15 @@ Dim1: Elem1 + Elem2 & Dim2: Elem3 + Elem4
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|pCube|String||Required: Cube Name|
-|pView|String||Required: Name of the View|
-|pFilter|String||Optional: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations|
-|pSuppressZero|Numeric|1|Required: Suppress Zero Data (Skip = 1)|
-|pSuppressConsol|Numeric|1|Required: Suppress Consolidations (Skip = 1)|
-|pSuppressRules|Numeric|1|Required: Suppress Rules (Skip = 1)|
-|pDimDelim|String|&|Required: Delimiter for start of Dimension/Element set|
-|pEleStartDelim|String|:|Required: Delimiter for start of element list|
-|pEleDelim|String|+|Required: Delimiter between elements|
+|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pCube`|String||Required: Cube Name|
+|`pView`|String||Required: Name of the View|
+|`pFilter`|String||Optional: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations|
+|`pSuppressZero`|Numeric|1|Required: Suppress Zero Data (Skip = 1)|
+|`pSuppressConsol`|Numeric|1|Required: Suppress Consolidations (Skip = 1)|
+|`pSuppressRules`|Numeric|1|Required: Suppress Rules (Skip = 1)|
+|`pDimDelim`|String|&|Required: Delimiter for start of Dimension/Element set|
+|`pEleStartDelim`|String|:|Required: Delimiter for start of element list|
+|`pEleDelim`|String|+|Required: Delimiter between elements|
 ## Full Process Dependencies
 Process doesn't call any dependencies.  
