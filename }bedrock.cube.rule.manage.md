@@ -6,7 +6,7 @@ The `pMode` parameter must be set to 'Load' to re-load the rule file and apply t
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pCube`|String||Required: Cube Name to Load/Unload rule (Separated by Delimiter, Accepts Wild card)|
 |`pMode`|String||Required: Load/Unload the cube rule (=Load, the file name should be available in the data directory with the required file name Suffix)|
 |`pFileName`|String||Optional: Full file name for storing the rule (if empty = cube name.txt)|

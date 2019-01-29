@@ -12,8 +12,8 @@ By default it is ':'
 |`pDimensionDelim`|String|`&`|Delimiter for start of Dimension/Element set|
 |`pElementStartDelim`|String|`:`|Delimiter for start of element list|
 |`pElementDelim`|String|`+`|Delimiter between elements|
-|`pDebug`|Numeric|0|Debug: 0|
-|`pStrict`|Numeric|0||
+|`pDebug`|Numeric|`0`|Debug: 0|
+|`pStrict`|Numeric|`0`||
 ## Full Process Dependencies
 [Bedrock.Cube.ViewAndSubsets.Delete](Bedrock.Cube.ViewAndSubsets.Delete)  
 [Bedrock.Dim.Sub.Clone](Bedrock.Dim.Sub.Clone)  

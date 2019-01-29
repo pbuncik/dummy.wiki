@@ -3,7 +3,7 @@
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pDim`|String||Required: dimension name|
 |`pHier`|String||Optional: hierarchy (default value same named hierarchy as dimension)|
 |`pEle`|String||Required: element name|

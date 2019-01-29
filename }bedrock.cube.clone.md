@@ -16,7 +16,7 @@ In productive systems this process may be called internally by other processes (
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|OPTIONAL: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|OPTIONAL: write parameters and action summary to server message log (Boolean True = 1)|
 |`pSrcCube`|String||REQUIRED: Source Cube|
 |`pTgtCube`|String||OPTIONAL: Target Cube to create/re-create (Source cube_clone if left blank)|
 |`pIncludeRules`|Numeric|`1`|REQUIRED: Include cube rules? (Boolean Yes = 1)|
@@ -27,7 +27,7 @@ In productive systems this process may be called internally by other processes (
 |`pEleDelim`|String|`+`|OPTIONAL: Delimiter between elements|
 |`pSuppressRules`|Numeric|`1`|REQUIRED: Skip rule values? (1=skip)|
 |`pDestroyTempObj`|Numeric|`1`|REQUIRED: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
-|`pCubeLogging`|Numeric|0|REQUIRED: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+|`pCubeLogging`|Numeric|`0`|REQUIRED: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
 ## Full Process Dependencies
 [}bedrock.cube.create](}bedrock.cube.create)  
 [}bedrock.cube.data.clear](}bedrock.cube.data.clear)  

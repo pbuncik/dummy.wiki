@@ -6,7 +6,7 @@ Also, a valid path (pSrcDir) & valid file name (pSrcFile) are mandatory otherwis
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pSrcDim`|String||Required: Source Dimension|
 |`pTgtDim`|String||Optional: Target Dimension (will default to pSrcDim_clone If blank (or) is same as pSrcDim)|
 |`pHier`|Numeric|`1`|Required: Include all Hierarchies? (Boolean 1=True)|

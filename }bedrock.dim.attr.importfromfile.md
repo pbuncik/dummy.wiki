@@ -6,7 +6,7 @@ Also, valid path (`pSrcDir`) & file name (`pSrcFile`) are mandatory otherwise th
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pDim`|String||Required: dimension name|
 |`pSrcDir`|String||Required: Source Directory|
 |`pSrcFile`|String||Required: Source File Name|

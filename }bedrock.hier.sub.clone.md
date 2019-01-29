@@ -3,7 +3,7 @@
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pSrcDim`|String||Mandatory: Dimension where the subset exists|
 |`pSrcHier`|String||Optional: Source Hierarchy (blank = same as source)|
 |`pSrcSub`|String||Mandatory: Source Subset|

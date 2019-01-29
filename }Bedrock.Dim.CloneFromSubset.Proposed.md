@@ -8,7 +8,7 @@ If the target dimension already exists then it will be overwritten
 |`pTargetDim`|String||Target Dimension|
 |`pSubset`|String||Source Subset|
 |`pAttr`|Numeric|`1`|Include Attributes? ( 0 = don't replicate, 1= replicate attrs and copy non empty values, 2 = replicate attrs and copy all values )|
-|`pUnwind`|Numeric|0|0 = Delete all Elements, 1 = Unwind Existing Elements|
-|`pDebug`|Numeric|0|Debug Mode|
+|`pUnwind`|Numeric|`0`|0 = Delete all Elements, 1 = Unwind Existing Elements|
+|`pDebug`|Numeric|`0`|Debug Mode|
 ## Full Process Dependencies
 [Bedrock.Dim.Hierarchy.Unwind.All](Bedrock.Dim.Hierarchy.Unwind.All)  

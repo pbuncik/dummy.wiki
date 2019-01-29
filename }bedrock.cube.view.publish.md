@@ -9,11 +9,11 @@ Additionally, this process must be run by the user publishing the private view; 
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pClient`|String||Required: Client Name|
 |`pCube`|String||Required: Cube Name|
 |`pView`|String||Required: Private View Name|
 |`pSubPublish`|Numeric|`1`|Optional: Publish Private Subsets? (Boolean 1=Yes)|
-|`pOverwrite`|Numeric|0|Optional: Overwrite Existing Named View? (Boolean 1=Yes)|
+|`pOverwrite`|Numeric|`0`|Optional: Overwrite Existing Named View? (Boolean 1=Yes)|
 ## Full Process Dependencies
 Process doesn't call any dependencies.  

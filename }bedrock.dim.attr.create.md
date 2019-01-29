@@ -6,7 +6,7 @@ Known limitation: This process can insert multiple attributes to multiple dimens
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pDim`|String||Required: dimension name, parameter accepts delimited list and wildcards|
 |`pAttr`|String||Required: attribute name, parameter accepts delimited list (separate with delimiter for multiple item e.g. Type&Active )|
 |`pPrevAttr`|String||Optional: insert position (previous attribute) (Defaults to blank)|

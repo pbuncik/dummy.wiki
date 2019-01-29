@@ -3,7 +3,7 @@
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pClients`|String||Required: Client Names Separated by Delimiter|
 |`pGroups`|String||Required: Group Names Separated by Delimiter|
 |`pDelim`|String|`&`|Optional: Delimiter|

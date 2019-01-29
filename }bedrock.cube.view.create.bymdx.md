@@ -7,7 +7,7 @@ If the MDX does not compile or produces an empty set the process will error.
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pCube`|String||Required: Cube Name|
 |`pView`|String||Required: View Name|
 |`pMDXExpr`|String||Required: Valid MDX Expression|

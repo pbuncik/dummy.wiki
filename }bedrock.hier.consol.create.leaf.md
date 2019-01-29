@@ -7,7 +7,7 @@ Also, if a hierarchy (`pHier`) is specified, it must be valid, otherwise the pro
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pDim`|String||Required: Dimension|
 |`pHier`|String||Optional: Hierarchy (will default to dimension name if blank)|
 |`pConsol`|String||Optional: Consolidation Name|

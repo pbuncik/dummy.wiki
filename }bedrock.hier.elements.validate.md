@@ -3,7 +3,7 @@
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |`pDim`|String||Optional: Dimension name or list? (accepts wildcards). Will process ALL if left blank|
 |`pHier`|String||Optional: Hierarchy name or list? (accepts wildcards). Will process ALL if left blank|
 |`pFirst`|Numeric|`1`|Optional: 0 = Ignore 1st character requirements, 1 = Validate 1st character more stringently than other characters (e.g. for MDX no "+" as 1st character)|
