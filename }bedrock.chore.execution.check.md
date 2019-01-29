@@ -16,11 +16,11 @@ Time conditions are checked using these parameters in the following order of pri
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|`pMonthDays`|String||Optional: Delimited string of days in month as dd e.g. 01 & 02 & 30 & 31 (Blank=All)|
-|`pWeekDays`|String||Optional: Delimited string of days in week as ddd e.g. MON & WED (Blank=All)|
-|`pDelim`|String|&|Optional: String array delimiter. Only 1 character allowed (Blank=&)|
-|`pStartTime`|Numeric|0|Optional: Time to start running chore from in 24 hr time (at start of hour) (Blank=0)|
-|`pEndTime`|Numeric|24|Optional: Time to finish chore being able to start in 24 hr time (Blank=24)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pMonthDays`|String|``|Optional: Delimited string of days in month as dd e.g. 01 & 02 & 30 & 31 (Blank=All)|
+|`pWeekDays`|String|``|Optional: Delimited string of days in week as ddd e.g. MON & WED (Blank=All)|
+|`pDelim`|String|`&`|Optional: String array delimiter. Only 1 character allowed (Blank=&)|
+|`pStartTime`|Numeric|`0`|Optional: Time to start running chore from in 24 hr time (at start of hour) (Blank=0)|
+|`pEndTime`|Numeric|`24`|Optional: Time to finish chore being able to start in 24 hr time (Blank=24)|
 ## Full Process Dependencies
 Process doesn't call any dependencies.  

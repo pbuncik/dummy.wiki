@@ -16,10 +16,10 @@ If a cube already exists and `pRecreate` is set to 1 then the process will destr
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|`pCube`|String||Required: Cube Name|
-|`pDims`|String||Required: Dim1+ Dim2 + Dim3 + Dim4 + Dim5|
-|`pRecreate`|Numeric|0|Optional: If cube exists delete and recreate (Default=0)|
-|`pDelim`|String|+|Optional: Delimiter for Dimension list|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pCube`|String|``|Required: Cube Name|
+|`pDims`|String|``|Required: Dim1+ Dim2 + Dim3 + Dim4 + Dim5|
+|`pRecreate`|Numeric|`0`|Optional: If cube exists delete and recreate (Default=0)|
+|`pDelim`|String|`+`|Optional: Delimiter for Dimension list|
 ## Full Process Dependencies
 Process doesn't call any dependencies.  

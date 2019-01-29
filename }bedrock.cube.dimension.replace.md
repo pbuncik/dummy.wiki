@@ -9,15 +9,15 @@ Rule can be kept as backup file only or reloaded back.
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|`pCube`|String||Required: Cube|
-|`pSrcDim`|String||Required: Dimension to be replaced|
-|`pTgtDim`|String||Required: Replacement Dimension|
-|`pIncludeData`|Numeric|0|Required: If 1 then data is kept (copied through clone cube)|
-|`pEle`|String||Required: If pIncludeData =1: Element in target dimension to load data to|
-|`pIncludeRules`|Numeric|0|Required: Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
-|`pCtrlObj`|Numeric|0|Required: Allow overwrite control cubes|
-|`pDestroyTempObj`|Numeric|1|Required: Delete the clone cube (1 = delete, 0 = not delete)|
+|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pCube`|String|``|Required: Cube|
+|`pSrcDim`|String|``|Required: Dimension to be replaced|
+|`pTgtDim`|String|``|Required: Replacement Dimension|
+|`pIncludeData`|Numeric|`0`|Required: If 1 then data is kept (copied through clone cube)|
+|`pEle`|String|``|Required: If pIncludeData =1: Element in target dimension to load data to|
+|`pIncludeRules`|Numeric|`0`|Required: Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
+|`pCtrlObj`|Numeric|`0`|Required: Allow overwrite control cubes|
+|`pDestroyTempObj`|Numeric|`1`|Required: Delete the clone cube (1 = delete, 0 = not delete)|
 ## Full Process Dependencies
 [}bedrock.cube.clone](}bedrock.cube.clone)  
 [}bedrock.cube.create](}bedrock.cube.create)  
