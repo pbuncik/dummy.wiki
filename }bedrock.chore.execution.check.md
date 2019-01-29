@@ -9,7 +9,8 @@ The chore would then kick off every day but this TI will perform a ProcessExitBy
 2/ A chore should run only on 1st calendar day of each month. Schedule chore for daily execution and include this process 1st in chore with parameters `pMonthDays`=1  
   
 **Note:**  
-This process will quit a chore if any time bound conditions which define when the chore should NOT run are met  
+This process will quit a chore if any time bound conditions which define when the chore should NOT run are met.  
+Specify only the parameter(s) needed.  
 The intention is to only quit on scheduled execution. The checks are bypassed if a chore is manually executed by a user. This is done by checking the TM1User function  
 Time conditions are checked using these parameters in the following order of priority  
 `pMonthDays`              Days in month when chore is allowed to run. Enter delimited list of days e.g. 1&2&30&31 (blank = no restriction on allowed days of month)  

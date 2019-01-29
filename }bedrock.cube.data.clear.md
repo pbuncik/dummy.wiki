@@ -3,6 +3,10 @@
 This process could be used extensively by custom TIs in production to clear certain data out of cube(s).  
 This would generally be done before copying data to a cube.  
   
+**Use Case:** Primarily for productive systems  
+1/ In productive system this is a "workhorse" process called from the prolog of most custom processes prior to querying a data source to refresh cube data  
+2/ During development/prototyping can be run manually to clear out a portion of a cube  
+  
 **Note:**  
 Wildcards can be used or a list of cubes specified to clear data out of multiple cubes simultaneouly.  
 If no cube (`pCube`) or an invalid cube is specified, the process will abort.  
@@ -11,13 +15,9 @@ If no cube (`pCube`) or an invalid cube is specified, the process will abort.
 If a valid view is specified the process will simply zero out that view and ignore any filter (`pFilter`) specified.  
 If no valid view is specified then a temporary view will be built using the filter and its data deleted.  
 The filter can handle specific element references for any number of dimensions and elements.  
-- The `pFilter` parameter contains the dimenson and elements to be used for filtering.  
+- The `pFilter` parameter contains the dimension and elements to be used for filtering.  
 - The dimension parameters do not need to be given in the index order of dimensions in the cube.  
 - The dimension name is specified as the first member of the delimited string of elements.  
-  
-**Use Case:** Primarily for productive systems  
-1/ In productive system this is a "workhorse" process called from the prolog of most custom processes prior to querying a data source to refresh cube data  
-2/ During development/prototyping can be run manually to clear out a portion of a cube  
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
