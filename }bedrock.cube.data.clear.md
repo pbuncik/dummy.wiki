@@ -1,6 +1,9 @@
 ## Description (from docstring)
   
 This process could be used extensively by custom TIs in production to clear certain data out of cube(s).  
+This would generally be done before copying data to a cube.  
+  
+**Note:**  
 Wildcards can be used or a list of cubes specified to clear data out of multiple cubes simultaneouly.  
 If no cube (`pCube`) or an invalid cube is specified, the process will abort.  
   
@@ -8,8 +11,6 @@ If no cube (`pCube`) or an invalid cube is specified, the process will abort.
 If a valid view is specified the process will simply zero out that view and ignore any filter (`pFilter`) specified.  
 If no valid view is specified then a temporary view will be built using the filter and its data deleted.  
 The filter can handle specific element references for any number of dimensions and elements.  
-  
-**Note:**  
 - The `pFilter` parameter contains the dimenson and elements to be used for filtering.  
 - The dimension parameters do not need to be given in the index order of dimensions in the cube.  
 - The dimension name is specified as the first member of the delimited string of elements.  
@@ -20,15 +21,15 @@ The filter can handle specific element references for any number of dimensions a
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
-|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|`pCube`|String|``|Required: Cube Name (wildcard * and/or cube1&cube2 list)|
-|`pView`|String|``|Optional: View name to be cleared (uses pFilter if pView not specified else clears entire cube)|
-|`pFilter`|String|``|Optional but ignored if view is specified: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations|
+|`pLogOutput`|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+|`pCube`|String||Required: Cube Name (wildcard * and/or cube1&cube2 list)|
+|`pView`|String||Optional: View name to be cleared (uses pFilter if pView not specified else clears entire cube)|
+|`pFilter`|String||Optional but ignored if view is specified: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations|
 |`pDimDelim`|String|`&`|Required: Delimiter for Cubes or Dimensions|
 |`pEleStartDelim`|String|`:`|Required: Delimiter for start of element list|
 |`pEleDelim`|String|`+`|Required: Delimiter between elements|
 |`pDestroyTempObj`|Numeric|`1`|Required: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
-|`pCubeLogging`|Numeric|`0`|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+|`pCubeLogging`|Numeric|0|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
 ## Full Process Dependencies
 [}bedrock.cube.view.create](}bedrock.cube.view.create)  
 [}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  
