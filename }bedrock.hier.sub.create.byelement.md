@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -10,3 +11,8 @@
 |pDelim|String||Delimiter|
 |pAddToSubset|Numeric|0|Add to an existing Subset (Boolean: 1=True)|
 |pAlias|String||Assign an alias to the subset|
+## Full Process Dependencies
+[}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  
+[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
+[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
+[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  

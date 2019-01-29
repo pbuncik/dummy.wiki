@@ -1,4 +1,19 @@
-## Description
+## Description (from docstring)
+Description:  
+This process could be used extensively by custom TIs in production to clear certain data out of cube(s).  
+Wildcards can be used or a list of cubes specified to clear data out of multiple cubes simultaneouly.  
+If no cube (pCube) or an invalid cube is specified, the process will abort.  
+CAUTION: If no view (pView) or filter (pFilter) is specified, the entire cube(s) will be cleared out.  
+If a valid view is specified the process will simply zero out that view and ignore any filter (pFilter) specified.  
+If no valid view is specified then a temporary view will be built using the filter and its data deleted.  
+The filter can handle specific element references for any number of dimensions and elements.  
+Note:  
+- The pFilter parameter contains the dimenson and elements to be used for filtering.  
+- The dimension parameters do not need to be given in the index order of dimensions in the cube.  
+- The dimension name is specified as the first member of the delimited string of elements.  
+Use case: Primarily for productive systems  
+1/ In productive system this is a "workhorse" process called from the prolog of most custom processes prior to querying a data source to refresh cube data  
+2/ During development/prototyping can be run manually to clear out a portion of a cube  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -11,3 +26,6 @@
 |pEleDelim|String|+|Required: Delimiter between elements|
 |pDestroyTempObj|Numeric|1|Required: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
 |pCubeLogging|Numeric|0|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+## Full Process Dependencies
+[}bedrock.cube.view.create](}bedrock.cube.view.create)  
+[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  

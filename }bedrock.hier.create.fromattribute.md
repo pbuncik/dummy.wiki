@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -11,3 +12,5 @@
 |pPrefix|String||Optional: Prefix before the attribute value|
 |pSuffix|String||Optional: Suffix after the attribute value|
 |pUnwind|Numeric|1|Optional: Boolean: 1 = True unwind Target hierarchy.|
+## Full Process Dependencies
+[}bedrock.hier.unwind](}bedrock.hier.unwind)  

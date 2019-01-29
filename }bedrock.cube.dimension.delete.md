@@ -1,4 +1,10 @@
-## Description
+## Description (from docstring)
+This process would only be used by a developer during implementation.  
+This process allows the user to delete a dimension from an existing cube.  
+Naturally, a valid cube name (pCube) is mandatory otherwise the process will abort.  
+Also, a valid dimension name (pDim) is mandatory otherwise the process will abort.  
+If data needs to be kept (using pIncludeData), data from pDim will be summed  
+Rule can be kept as backup file only or reloaded back.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -9,3 +15,12 @@
 |pIncludeRules|Numeric|2|Required: Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
 |pCtrlObj|Numeric|0|Required: Allow overwrite control cubes|
 |pDestroyTempObj|Numeric|1|Required: Delete the clone cube (1 = delete, 0 = not delete)|
+## Full Process Dependencies
+[}bedrock.cube.clone](}bedrock.cube.clone)  
+[}bedrock.cube.create](}bedrock.cube.create)  
+[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
+[}bedrock.cube.data.copy.intercube](}bedrock.cube.data.copy.intercube)  
+[}bedrock.cube.delete](}bedrock.cube.delete)  
+[}bedrock.cube.rule.manage](}bedrock.cube.rule.manage)  
+[}bedrock.cube.view.create](}bedrock.cube.view.create)  
+[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  

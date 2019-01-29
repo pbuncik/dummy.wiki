@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -8,3 +9,5 @@
 |pSub|String||Required: Subset|
 |pMDXExpr|String||Required: Valid MDX Expression for Specified Dimension|
 |pConvertToStatic|Numeric|1|Bolean: 1 = True (convert to static subset)|
+## Full Process Dependencies
+[}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  

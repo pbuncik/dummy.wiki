@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -8,3 +9,5 @@
 |pSort|Numeric|0|Sort the Subset (1)|
 |pConvertStatic|Numeric|1|Convert the Subset to Static (1)|
 |pAlias|String||Assign an alias to the subset|
+## Full Process Dependencies
+Process doesn't call any dependencies.  

@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -10,3 +11,5 @@
 |pDelim|String|,|Optional: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
 |pQuote|String|"|Optional: AsciiOutput quote character (Default=double quote)|
 |pLegacy|Numeric|0|Required: Boolean 1 = Legacy format|
+## Full Process Dependencies
+[}bedrock.hier.create](}bedrock.hier.create)  

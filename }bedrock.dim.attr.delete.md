@@ -1,4 +1,7 @@
-## Description
+## Description (from docstring)
+This process can delete one or more attributes in one or more specified dimensions.  
+Delimited lists and/or wild card(*) are acceptable for pDim & pAttr.  
+Naturally, valid diension names (pDim) are mandatory otherwise the process will abort.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -6,3 +9,5 @@
 |pDim|String||Required: dimension name, parameter accepts delimited list and wildcards. (All for all dimensions)|
 |pAttr|String||Required: attribute name, parameter accepts delimited list and wildcards. (ALL for all attributes)|
 |pDelim|String|&|Optional: delimiter character for attribute list. (Defaults to & if blank)|
+## Full Process Dependencies
+Process doesn't call any dependencies.  

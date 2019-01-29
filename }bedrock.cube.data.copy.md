@@ -1,4 +1,11 @@
-## Description
+## Description (from docstring)
+This TI is designed to copy all data in a given cube from one element to another.  
+Typically, this would be within a version dimension but could equally well be used to copy data  
+from one product to another or one week to another or on monthly basis.  
+Note:  
+- As this TI has a view as a data source it requires the implicit variables NValue, SValue and Value_is_String  
+- To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data  
+source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -19,3 +26,7 @@
 |pZeroSource|Numeric|0|OPTIOANAL: Zero out Source Element AFTER Copy? (Boolean 1=True)|
 |pDestroyTempObj|Numeric|1|OPTIONAL: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
 |pCubeLogging|Numeric|0|OPTIONAL: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+## Full Process Dependencies
+[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
+[}bedrock.cube.view.create](}bedrock.cube.view.create)  
+[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  

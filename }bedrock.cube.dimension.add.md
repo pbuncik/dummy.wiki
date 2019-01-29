@@ -1,13 +1,29 @@
-## Description
+## Description (from docstring)
+This process would only be used by a developer during implementation.  
+This process allows the user to add a new dimension to an existing cube.  
+Naturally, a valid target cube name (pCube) is mandatory otherwise the process will abort.  
+Also, a valid new dimension name (pDim) is mandatory otherwise the process will abort.  
+When data needs to be kept (using pIncludeData) a valid element (pEle) in new dimension must be specified  
+where to store the data.  
+Rule can be kept as backup file only or reloaded back.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pCube|String||Required: Cube name|
 |pDim|String||Required: Dimension to be added|
+|pIncludeData|Numeric|1|If 1 then data is kept (copied through clone cube)|
 |pEle|String||Required if IncludeData flag =1: Element of new dimension where to store data|
 |pDimIndex|Numeric|1|Required: Dimension number of the new dimension in the cube|
-|pIncludeData|Numeric|1|If 1 then data is kept (copied through clone cube)|
 |pIncludeRules|Numeric|2|Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
 |pCtrlObj|Numeric|0|Allow overwrite control cubes|
 |pDestroyTempObj|Numeric|1|Delete the clone cube (1 = delete, 0 = not delete)|
+## Full Process Dependencies
+[}bedrock.cube.clone](}bedrock.cube.clone)  
+[}bedrock.cube.create](}bedrock.cube.create)  
+[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
+[}bedrock.cube.data.copy.intercube](}bedrock.cube.data.copy.intercube)  
+[}bedrock.cube.delete](}bedrock.cube.delete)  
+[}bedrock.cube.rule.manage](}bedrock.cube.rule.manage)  
+[}bedrock.cube.view.create](}bedrock.cube.view.create)  
+[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  

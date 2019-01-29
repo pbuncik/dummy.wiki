@@ -1,4 +1,10 @@
-## Description
+## Description (from docstring)
+This process will make a copy of an existing dimension subset, creating it as a new dimension Hierarchy.  
+If the target Hierarchy already exists, then it will be overwritten.  
+Naturally, a valid source dimension name (pSrcDim) is mandatory, otherwise the process will abort.  
+Also a valid source subset must be specified, otherwise the process will abort.  
+If a source hierarchy name (pSrcHier) is specified, it needs to be valid, otherwise the process will abort.  
+Target hierarchy cannot be 'Leaves'.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -11,3 +17,9 @@
 |pAttr|Numeric|1|Optional: Include Attributes? (Boolean 1=True)|
 |pUnwind|Numeric|0|Optional: 0 = Delete all Elements, 1 = Unwind Existing Elements, 2 = Do not change Existing Elements|
 |pFlat|Numeric|0|Optional: Whether to create flat hierarchy? (1 = Yes, 0 = No)|
+## Full Process Dependencies
+[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
+[}bedrock.cube.data.copy](}bedrock.cube.data.copy)  
+[}bedrock.cube.view.create](}bedrock.cube.view.create)  
+[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  
+[}bedrock.hier.unwind](}bedrock.hier.unwind)  

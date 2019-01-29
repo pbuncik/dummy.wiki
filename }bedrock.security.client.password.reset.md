@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -6,3 +7,5 @@
 |pClient|String||Required: Clients (Separated by delimiter (e.g. Client1&Client2), Accepts Wild card (e.g. *Client,*Client*, Client*))|
 |pPassword|String||Required: New Password|
 |pDelim|String|&|Optional: Delimiter character|
+## Full Process Dependencies
+Process doesn't call any dependencies.  

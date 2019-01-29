@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+Start Prolog ###  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -16,3 +17,7 @@
 |pAddToSubset|Numeric|0|Optional: Add to Subset if it Already Exists (0=No 1=Yes)|
 |pAlias|String||Optional: Set Alias for Subset|
 |pTemp|Numeric|0|Optional: Make Subset Temporary (1=Temporary)|
+## Full Process Dependencies
+[}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  
+[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
+[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  

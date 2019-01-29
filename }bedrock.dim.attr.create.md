@@ -1,10 +1,16 @@
-## Description
+## Description (from docstring)
+This process can insert one or more attributes in one or more specified dimensions.  
+Delimited lists and/or wild card(*) are acceptable for pDim & pAttr.  
+Naturally, valid dimension names (pDim) are mandatory otherwise the process will abort.  
+Known limitation: This process can insert multiple attributes to multiple dimensions but only for a single attribute type  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pDim|String||Required: dimension name, parameter accepts delimited list and wildcards|
-|pPrevAttr|String||Optional: insert position (previous attribute) (Defaults to blank)|
 |pAttr|String||Required: attribute name, parameter accepts delimited list (separate with delimiter for multiple item e.g. Type&Active )|
-|pAttrType|String|S|Optional: attribute type (if blank then assumed to be type=string)|
+|pPrevAttr|String||Optional: insert position (previous attribute) (Defaults to blank)|
+|pAttrType|String|S|Optional: attribute type (e.g. A, S or N. If blank then assumed to be type=string)|
 |pDelim|String|&|Optional: delimiter character for attribute list. (Defaults to & if blank)|
+## Full Process Dependencies
+Process doesn't call any dependencies.  

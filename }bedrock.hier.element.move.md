@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -9,3 +10,5 @@
 |pTgtConsol|String||Target Consolidation|
 |pMode|String|Add|Add or Remove Element from Hierarchy|
 |pElWeight|Numeric|1|Element Weight (for Add only)|
+## Full Process Dependencies
+Process doesn't call any dependencies.  

@@ -1,4 +1,5 @@
-## Description
+## Description (from remarks)
+~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -9,3 +10,5 @@
 |pTgtDim|String||Optional: Target dimension (blank = same as source)|
 |pTgtHier|String||Optional: Target Hierarchy (blank = same as Target Dimension)|
 |pTgtSub|String||Mandatory: Target Subset|
+## Full Process Dependencies
+Process doesn't call any dependencies.  

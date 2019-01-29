@@ -1,4 +1,9 @@
-## Description
+## Description (from docstring)
+This process creates a processing view for the cube and for specified dimensions of the cube.  
+It creates empty subsets and assigns the empty subsets to the view.  
+Note:  
+A subsequent process is required to insert elements into subsets otherwise the views will not contain any data!  
+Naturally, a valid cube name (pCube) is mandatory otherwise the process will abort.  
 ## Parameters
 |Parameter|Data Type|Default|Explanation|
 |---|:-:|:-:|---|
@@ -11,3 +16,5 @@
 |pSuppressZero|Numeric|1|Optional: Suppress Zeros (Boolean Yes = 1)|
 |pSuppressConsol|Numeric|1|Optional: Suppress Calcs (Boolean Yes = 1)|
 |pSuppressRules|Numeric|1|Optional: Suppress Rules (Boolean Yes = 1)|
+## Full Process Dependencies
+Process doesn't call any dependencies.  
