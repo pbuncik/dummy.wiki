@@ -1,12 +1,12 @@
 ## Description (from docstring)
 This process will make a copy of an existing dimension subset, creating it as a new dimension Hierarchy.  
 If the target Hierarchy already exists, then it will be overwritten.  
-Naturally, a valid source dimension name (pSrcDim) is mandatory, otherwise the process will abort.  
+Naturally, a valid source dimension name (`pSrcDim`) is mandatory, otherwise the process will abort.  
 Also a valid source subset must be specified, otherwise the process will abort.  
-If a source hierarchy name (pSrcHier) is specified, it needs to be valid, otherwise the process will abort.  
+If a source hierarchy name (`pSrcHier`) is specified, it needs to be valid, otherwise the process will abort.  
 Target hierarchy cannot be 'Leaves'.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pSrcDim|String||Required: Source Dimension|

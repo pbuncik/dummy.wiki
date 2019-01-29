@@ -1,12 +1,12 @@
 ## Description (from docstring)
 This process would only be used by a developer during implementation.  
 This process allows the user to delete a dimension from an existing cube.  
-Naturally, a valid cube name (pCube) is mandatory otherwise the process will abort.  
-Also, a valid dimension name (pDim) is mandatory otherwise the process will abort.  
-If data needs to be kept (using pIncludeData), data from pDim will be summed  
+Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
+Also, a valid dimension name (`pDim`) is mandatory otherwise the process will abort.  
+If data needs to be kept (using `pIncludeData`), data from `pDim` will be summed  
 Rule can be kept as backup file only or reloaded back.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Required: Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pCube|String||Required: Cube|

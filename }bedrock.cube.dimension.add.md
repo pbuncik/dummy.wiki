@@ -1,13 +1,13 @@
 ## Description (from docstring)
 This process would only be used by a developer during implementation.  
 This process allows the user to add a new dimension to an existing cube.  
-Naturally, a valid target cube name (pCube) is mandatory otherwise the process will abort.  
-Also, a valid new dimension name (pDim) is mandatory otherwise the process will abort.  
-When data needs to be kept (using pIncludeData) a valid element (pEle) in new dimension must be specified  
+Naturally, a valid target cube name (`pCube`) is mandatory otherwise the process will abort.  
+Also, a valid new dimension name (`pDim`) is mandatory otherwise the process will abort.  
+When data needs to be kept (using `pIncludeData`) a valid element (`pEle`) in new dimension must be specified  
 where to store the data.  
 Rule can be kept as backup file only or reloaded back.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pCube|String||Required: Cube name|

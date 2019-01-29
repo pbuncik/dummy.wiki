@@ -1,18 +1,18 @@
 ## Description (from docstring)
-Description:  
+  
 This process automatically creates a cube based on a delimited string of dimension names.  
-Note:  
-- The pDims parameter contains the dimenson list.  
-- The format of the pdims parameter is as follows for delimiter of '&'  
+**Note:**  
+- The `pDims` parameter contains the dimenson list.  
+- The format of the `pDims` parameter is as follows for delimiter of '&'  
 Dim1 & Dim2 & Dim3  
 - Spaces are ignored so use them to make your filter more readable  
 - The order of the dimension list specifies the initial index order of dimensions in the cube.  
-- pRecreate is an optional parameter for creating new cubes.  
-If a cube already exists and pRecreate is set to 0 then the process will abort  
-If a cube already exists and pRecreate is set to 1 then the process will destroy the old cube and recreate with the specified dimensionality  
-Use case: Intended for dewvelopment/prototyping.  
+- `pRecreate` is an optional parameter for creating new cubes.  
+If a cube already exists and `pRecreate` is set to 0 then the process will abort  
+If a cube already exists and `pRecreate` is set to 1 then the process will destroy the old cube and recreate with the specified dimensionality  
+**Use Case:** Intended for dewvelopment/prototyping.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pCube|String||Required: Cube Name|

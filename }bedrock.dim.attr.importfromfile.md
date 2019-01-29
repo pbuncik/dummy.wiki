@@ -1,10 +1,10 @@
 ## Description (from docstring)
 This process will create Attributes of the dimension from a file.  
 The file format is as per the dimension export file applied to an }ElementsAttributes dimension  
-Naturally, a valid diension name (pDim) is mandatory otherwise the process will abort.  
-Also, valid path (pSrcDir) & file name (pSrcFile) are mandatory otherwise the process will abort.  
+Naturally, a valid diension name (`pDim`) is mandatory otherwise the process will abort.  
+Also, valid path (`pSrcDir`) & file name (`pSrcFile`) are mandatory otherwise the process will abort.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pDim|String||Required: dimension name|

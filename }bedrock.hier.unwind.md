@@ -1,14 +1,14 @@
 ## Description (from docstring)
-This process will remove all children from a specific target consolidation (pConsol) in the target dimension:Hierarchy.  
-If recursive (pRecursive=1), it will also unwind all consolidations that are children of the target regardless of depth.  
-Naturally, a valid source dimension name (pDim) is mandatory otherwise the process will abort.  
-A blank pHier parameter will process the default hierarchy (i.e. of the same name as the dimension).  
-A blank pConsol parameter will process ALL C level items in the given hierarchy (pHier).  
-Note:  
+This process will remove all children from a specific target consolidation (`pConsol`) in the target dimension:Hierarchy.  
+If recursive (`pRecursive`=1), it will also unwind all consolidations that are children of the target regardless of depth.  
+Naturally, a valid source dimension name (`pDim`) is mandatory otherwise the process will abort.  
+A blank `pHier` parameter will process the default hierarchy (i.e. of the same name as the dimension).  
+A blank `pConsol` parameter will process ALL C level items in the given hierarchy (`pHier`).  
+**Note:**  
 If consolidations are also used in unrelated consolidations and recursive is selected this will result in  
 orphan consolidations in the other hierarchies.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pDim|String||Required: Target Dimension|

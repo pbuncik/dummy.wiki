@@ -2,7 +2,7 @@
 This process will clone the source dimension  
 If the target dimension already exists then it will be overwritten  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pSourceDim|String||Source Dimension|
 |pTargetDim|String||Target Dimension|

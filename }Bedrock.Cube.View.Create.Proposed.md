@@ -1,7 +1,7 @@
 ## Description (from remarks)
 By default it is ':'  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pCube|String||Cube Name|
 |pView|String||Name of the View|

@@ -1,7 +1,7 @@
 ## Description (from remarks)
 This process will clone the source dimension based on MDX expression supplied.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pSourceDim|String||Source Dimension|
 |pTargetDim|String||Target Dimension|

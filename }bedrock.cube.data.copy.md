@@ -2,12 +2,12 @@
 This TI is designed to copy all data in a given cube from one element to another.  
 Typically, this would be within a version dimension but could equally well be used to copy data  
 from one product to another or one week to another or on monthly basis.  
-Note:  
+**Note:**  
 - As this TI has a view as a data source it requires the implicit variables NValue, SValue and Value_is_String  
 - To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data  
 source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pCube|String||REQUIRED: Cube|

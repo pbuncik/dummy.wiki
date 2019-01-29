@@ -1,10 +1,10 @@
 ## Description (from docstring)
-This process will clone the source dimension (and all the Hierarchies if pHier=1)  
+This process will clone the source dimension (and all the Hierarchies if `pHier`=1)  
 If the target dimension:Hierarchy already exists then it will be overwritten  
-Naturally, a valid source dimension name (pSrcDim) is mandatory otherwise the process will abort.  
+Naturally, a valid source dimension name (`pSrcDim`) is mandatory otherwise the process will abort.  
 Also, a valid path (pSrcDir) & valid file name (pSrcFile) are mandatory otherwise the process will abort.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pSrcDim|String||Required: Source Dimension|

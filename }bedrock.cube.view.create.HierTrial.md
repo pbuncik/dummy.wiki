@@ -1,7 +1,7 @@
 ## Description (from remarks)
 ~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pCube|String|GO_Scorecards|Cube Name|
 |pView|String|ViewCreate31MAR2018|Name of the View|

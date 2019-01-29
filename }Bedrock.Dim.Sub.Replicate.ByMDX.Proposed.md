@@ -2,7 +2,7 @@
 Process will prepare static MDX subset based on source dimension and then it will replicate it in target dimension statically  
 Strict mode checks if element from source subset exists in target dimension  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pSourceDim|String||Source dimension to query by MDX|
 |pTargetDim|String||Target dimension to replicate MDX semi-dynamic subset statically|

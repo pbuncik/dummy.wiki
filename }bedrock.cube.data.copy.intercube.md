@@ -5,14 +5,14 @@ The target cube may have more or less or the same number of dimensions as the so
 Where the target and source cubes share the same dimensions, the process will match the dimensions  
 even if their position in the cube is different  
 An input element must be specified for each dimension which is in the target but not in the source  
-using the parameter pMappingToNewDims  
-The format of parameter pMappingToNewDims using default delimiters & and : is  
+using the parameter `pMappingToNewDims`  
+The format of parameter `pMappingToNewDims` using default delimiters & and : is  
 DimInTargetButNotSource1:ElementOfDim & DimInTargetButNotSource2:ElementOfDim  
-The input element must be an N level unless pSuppressConsol is set to 0.  
+The input element must be an N level unless `pSuppressConsol` is set to 0.  
 For dimensions in the source but not the target, the process will accumulate the values of all n level elements  
-(or all n level elements specified by the pFilter parameter)  
-The pFilter parameter contains the dimensons and elements to be used for filtering the source cube  
-The format of the pFilter parameter is as follows, using default delimiters & + :  
+(or all n level elements specified by the `pFilter` parameter)  
+The `pFilter` parameter contains the dimensons and elements to be used for filtering the source cube  
+The format of the `pFilter` parameter is as follows, using default delimiters & + :  
 Dim1: Elem1 + Elem2 & Dim2: Elem3 + Elem4  
 The dimension parameters do not need to be given in the index order of dimensions in the cube.  
 The dimension name is specified as the first member of the delimited string of elements.  
@@ -20,18 +20,18 @@ If consolidations are skipped the N level children of any consolidated filter el
 Spaces are ignored so use them to make your filter more readable  
 An example  
 To copy the 2011 Actual Sales data from the Sales cube to the General Ledger cube  
-set pFilter to Year: 2011 & Version: Actual  
+set `pFilter` to Year: 2011 & Version: Actual  
 Say the General Ledger cube has an Account dimension but the Sales cube doesn't.  
 The Account for sales is 9999 (an n level element)  
-so set the pMappingToNewDims parameter to Account:9999  
+so set the `pMappingToNewDims` parameter to Account:9999  
 This will copy all Actual 2011 Sales to Account 9999 in the General Ledger  
-If only sales for Company X are to be copied, set pFilter to Year: 2011 & Version: Actual & Company:X  
+If only sales for Company X are to be copied, set `pFilter` to Year: 2011 & Version: Actual & Company:X  
 If sales from other companies are already in the General Ledger,  
-set pZeroTarget to 0 to add Company X's data to the existing data  
-Setting pZeroTarget to 1 will clear our data in the target cube for the elements specified in the  
-pMappingToNewDims parameter and the pFilter parameter for dimensions that are in the target.  
+set `pZeroTarget` to 0 to add Company X's data to the existing data  
+Setting `pZeroTarget` to 1 will clear our data in the target cube for the elements specified in the  
+`pMappingToNewDims` parameter and the `pFilter` parameter for dimensions that are in the target.  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pSrcCube|String|Source|REQUIRED: Cube data is being copied from|

@@ -1,11 +1,11 @@
 ## Description (from docstring)
 This process will clone the source dimension Hierarchy  
 If the target dimension Hierarchy exists then it will be overwritten  
-Naturally, valid source dimension name (pSrcDim) and target dimension name (pTgtDim) are mandatory otherwise the process will abort.  
-Also, a valid source hierarchy name (pSrcHier) are mandatory otherwise the process will abort.  
+Naturally, valid source dimension name (`pSrcDim`) and target dimension name (`pTgtDim`) are mandatory otherwise the process will abort.  
+Also, a valid source hierarchy name (`pSrcHier`) are mandatory otherwise the process will abort.  
 Target hierarchy cannot be 'Leaves'  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pSrcDim|String||Required: Source Dimension|

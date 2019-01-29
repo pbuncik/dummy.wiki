@@ -1,7 +1,7 @@
 ## Description (from remarks)
 Start Prolog ###  
 ## Parameters
-|Parameter|Data Type|Default|Explanation|
+|Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
 |pLogOutput|Numeric|0|Optional: write parameters and action summary to server message log (Boolean True = 1)|
 |pDim|String||Required: dimension name|
