@@ -1,12 +1,20 @@
 ## Description (from docstring)
-This TI is designed to copy all data in a given cube from one element to another.  
-Typically, this would be within a version dimension but could equally well be used to copy data  
-from one product to another or one week to another or on monthly basis.  
+  
+This TI is intended to copy data from one element of a dimension to another in the same cube .  
+  
+**Use Case:** Mainly used in production environments.  
+1/ Typically, this would be used to archive a Budget or Forecast element of a version dimension.  
+2/ Could also be used to prepopulate a version from a prior year.  
   
 **Note:**  
-- As this TI has a view as a data source it requires the implicit variables NValue, SValue and Value_is_String  
+Naturally, a valid cube name (`pCube`) is mandatory. otherwise the process will abort.  
+Element mapping (`pEleMapping`) is also mandatory, otherwise the process will abort.  
+A filter parameter (`pFilter`) can also be used to filter dimensions that have not been mapped.  
+Source (`pSrcView`) & target (`pTgtView`) views will be assigned temporary names if left blank.  
+All other parameters may be left as is but be sure to use them appropriately in in mapping & filter.  
+- Since this TI has a view as a data source, it requires the implicit variables NValue, SValue and Value_is_String.  
 - To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data  
-source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables  
+source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables.  
 ## Parameters
 |Parameter|Data Type|Default|Prompt Text|
 |---|:-:|:-:|---|
