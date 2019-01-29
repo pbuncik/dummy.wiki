@@ -4,6 +4,7 @@ If recursive (`pRecursive`=1), it will also unwind all consolidations that are c
 Naturally, a valid source dimension name (`pDim`) is mandatory otherwise the process will abort.  
 A blank `pHier` parameter will process the default hierarchy (i.e. of the same name as the dimension).  
 A blank `pConsol` parameter will process ALL C level items in the given hierarchy (`pHier`).  
+  
 **Note:**  
 If consolidations are also used in unrelated consolidations and recursive is selected this will result in  
 orphan consolidations in the other hierarchies.  

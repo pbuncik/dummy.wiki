@@ -1,5 +1,6 @@
 ## Description (from docstring)
 This process creates a view that can be used for exporting, copying or zeroing out numbers.  
+  
 **Note:**  
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
 - The `pFilter` parameter contains the dimenson and elements to be used for filtering.  

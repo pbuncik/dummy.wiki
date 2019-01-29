@@ -3,6 +3,7 @@ This TI is designed to copy all data in a given cube to a file for a given "slic
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
 All other parameters are optional, however, the filter (`pFilter`) should be specified to limit the size of the file.  
 The default output path is the same as the error file path.  
+  
 **Note:**  
 - As this TI has a view as a data source it requires the implicit variables NValue, SValue and Value_is_String  
 - To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data  

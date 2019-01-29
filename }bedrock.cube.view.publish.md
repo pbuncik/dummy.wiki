@@ -1,6 +1,7 @@
 ## Description (from docstring)
 This process converts a private view to a public view for the named client.  
 If the view contains private subsets they must also be made public or the view publish will fail.  
+  
 **Note:**  
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
 Also, a valid view name (`pView`) and client name (`pClient`) are mandatory otherwise the process will abort.  

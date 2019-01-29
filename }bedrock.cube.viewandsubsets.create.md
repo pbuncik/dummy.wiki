@@ -1,6 +1,7 @@
 ## Description (from docstring)
 This process creates a processing view for the cube and for specified dimensions of the cube.  
 It creates empty subsets and assigns the empty subsets to the view.  
+  
 **Note:**  
 A subsequent process is required to insert elements into subsets otherwise the views will not contain any data!  
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  

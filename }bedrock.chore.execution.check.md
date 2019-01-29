@@ -9,6 +9,7 @@ Time conditions are checked using these parameters in the following order of pri
 `pMonthDays`              Days in month when chore is allowed to run. Enter delimited list of days e.g. 1&2&30&31 (blank = no restriction on allowed days of month)  
 `pWeekDays`               Days in week when chore is allowed to run Enter delimited list of weekdays e.g. MON&FRI (blank = no restriction on allowed weekdays)  
 `pStartTime` & `pEndTime`   Time of day when chore is allowed to run e.g. `pStartTime`=7, `pEndTime`=22 execution will be allowed between 7AM & 10PM ( blank = no time-bound restrictionss)  
+  
 **Use Case:** For productive systems.  
 1/ A chore should run every 30 minutes between 8am & 8pm on weekdays. Schedule chore for every 30 minutes and include this process 1st in chore with parameters `pWeekDays`=MON&TUE&WED&THU&FRI `pStartTime`=8 `pEndTime`=20  
 2/ A chore should run only on 1st calendar day of each month. Schedule chore for daily execution and include this process 1st in chore with parameters `pMonthDays`=1  

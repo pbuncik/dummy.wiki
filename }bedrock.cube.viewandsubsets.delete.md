@@ -1,5 +1,6 @@
 ## Description (from docstring)
 This process deletes a view and all subsets that have the same name  
+  
 **Note:**  
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
 Also, a valid view name (`pView`) is mandatory otherwise the process will abort.  
