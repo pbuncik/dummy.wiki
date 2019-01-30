@@ -11,6 +11,7 @@ Specify only the parameter(s) needed.
 The intention is to only quit on scheduled execution. The checks are bypassed if a chore is manually executed by a user. This is done by checking the TM1User function Time conditions are checked using these parameters in the following order of priority `pMonthDays`              Days in month when chore is allowed to run. Enter delimited list of days e.g. 1&2&30&31 (blank = no restriction on allowed days of month)  
 `pWeekDays`               Days in week when chore is allowed to run Enter delimited list of weekdays e.g. MON&FRI (blank = no restriction on allowed weekdays)  
 `pStartTime` & `pEndTime`   Time of day when chore is allowed to run e.g. `pStartTime`=7, `pEndTime`=22 execution will be allowed between 7AM & 10PM ( blank = no time-bound restrictionss)  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

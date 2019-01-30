@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will add a component to an element in Hierarchy.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

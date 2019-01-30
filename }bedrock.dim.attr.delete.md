@@ -2,6 +2,7 @@
 This process can delete one or more attributes in one or more specified dimensions.  
 Delimited lists and/or wild card(*) are acceptable for `pDim` & `pAttr`.  
 Naturally, valid diension names (`pDim`) are mandatory otherwise the process will abort.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

@@ -2,6 +2,7 @@
 This process will clone the source dimension (and all the Hierarchies if `pHier`=1)  
 If the target dimension:Hierarchy already exists then it will be overwritten Naturally, a valid source dimension name (`pSrcDim`) is mandatory otherwise the process will abort.  
 Also, a valid path (pSrcDir) & valid file name (pSrcFile) are mandatory otherwise the process will abort.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

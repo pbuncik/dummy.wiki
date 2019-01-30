@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will create a static subset based on a list of supplied elements  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

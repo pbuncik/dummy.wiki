@@ -13,6 +13,7 @@ Source (`pSrcView`) & target (`pTgtView`) views will be assigned temporary names
 All other parameters may be left as is but be sure to use them appropriately when specifying `pEleMapping` & `pFilter` parameters.  
 - Since this TI has a view as a data source, it requires the implicit variables NValue, SValue and Value_is_String.  
 - To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will remove specified elements from a subset in a Hierarchy If a leaf level element is specified it will be removed If a consolidated element is specified it will be removed as well as its descendants  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

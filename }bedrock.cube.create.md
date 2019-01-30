@@ -12,6 +12,7 @@ This can be used to quickly create a cube for a demo or development.
 - `pRecreate` is an optional parameter for creating new cubes.  
 If a cube already exists and `pRecreate` is set to 0 then the process will abort.  
 If a cube already exists and `pRecreate` is set to 1 then the process will destroy the old cube and recreate with the specified dimensionality.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

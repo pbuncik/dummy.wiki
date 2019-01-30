@@ -9,6 +9,7 @@ Naturally, a valid target cube name (`pCube`) is mandatory otherwise the process
 Also, a valid new dimension name (`pDim`) is mandatory otherwise the process will abort.  
 When data needs to be kept (using `pIncludeData`) a valid element (`pEle`) must be specified where to store the data in new dimension.  
 Rule can be kept as backup file only or reloaded back.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will deletes the log files, csv file, debug files which are 'x' days old  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

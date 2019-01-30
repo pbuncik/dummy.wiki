@@ -7,6 +7,7 @@
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
 The mandatory `pMode` parameter must be set to 'Unload' to remove/unload the rule file.  
 The `pMode` parameter must be set to 'Load' to re-attach the rule file and apply the rules.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

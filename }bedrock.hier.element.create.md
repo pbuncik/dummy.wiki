@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will create new element in a dimension Hierarchy  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

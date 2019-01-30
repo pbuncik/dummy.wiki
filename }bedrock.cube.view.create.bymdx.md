@@ -8,6 +8,7 @@ This process will Create a dynamic view from an MDX expression that evaluates to
 **Note:**     
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
 If the MDX does not compile or produces an empty set the process will error.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

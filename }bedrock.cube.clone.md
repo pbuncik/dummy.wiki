@@ -10,6 +10,7 @@ If the target cube (`pTgtCube`) already exists in the model, process will termin
 If the target cube is left blank or is the same as the source cube the cloned cube will inherit the source cube name with "_Clone" appended.  
 If the source cube data only needs to be partially copied, then the `pFilter` parameter should be entered otherwise all other parameters can be left as is.  
 In productive systems this process may be called internally by other processes (}bedrock.cube.data.copy, }bedrock.cube.data.copy.intercube) if copying data via intermediate cloned cube.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

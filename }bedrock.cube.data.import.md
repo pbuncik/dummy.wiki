@@ -8,6 +8,7 @@ Naturally, a valid target cube name (`pCube`) is mandatory otherwise the process
 The default input path is the same as the error file path if not specified.  
 If the file name is left blank, the process will look for a file called `pCube`_Export.csv Format: - The assumed file format is as per standard CMA export - v1 specIfies cube name, subsequent fields specify cube address ( individual element names )  
 - vN specIfies cell data value to load. With provision for files with header rows  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

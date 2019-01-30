@@ -7,6 +7,7 @@ A blank `pConsol` parameter will process ALL C level items in the given hierarch
     
 **Note:**     
 If consolidations are also used in unrelated consolidations and recursive is selected this will result in orphan consolidations in the other hierarchies.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

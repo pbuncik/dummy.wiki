@@ -4,6 +4,7 @@ Naturally, a valid source dimension name (`pDim`) is mandatory otherwise the pro
 If the target `pConsol` exists in the hierarchy, then it will be overwritten. If blank then 'Total Leaf Elements' will be created.  
 A leaf that is a valid member of the hierarchy (`pMemberConsol`) is mandatory, otherwise the process will abort.  
 Also, if a hierarchy (`pHier`) is specified, it must be valid, otherwise the process will abort.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

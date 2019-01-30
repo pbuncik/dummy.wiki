@@ -9,6 +9,7 @@ Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will a
 Also, a valid view name (`pView`) and client name (`pClient`) are mandatory otherwise the process will abort.  
 Additionally, this process must be run by the user publishing the private view; it canot be run by another user.  
 If the view contains private subsets they must also be made public or the view publish will fail.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

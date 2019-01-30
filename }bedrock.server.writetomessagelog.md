@@ -1,5 +1,6 @@
 ## Description (from docstring)
  This process will write a Message into the TM1 server Message Log.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

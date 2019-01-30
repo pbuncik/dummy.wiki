@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will Export a dimension subset to a file.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

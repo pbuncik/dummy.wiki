@@ -10,6 +10,7 @@
 - `pDelim`: This is a character that is used to seperate definitions in `pChanges`.  
 - `pSeperator`: This is a character used to seperate the current and desired character within each definition in `pChanges`.  
 - `pMode`: This can be used to limit whether the TI looks at `pUndesirableFileSystem` or `pUndesirable1st` without having to delete the characters in those parameters.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

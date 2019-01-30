@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will create client groups  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

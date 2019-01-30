@@ -1,6 +1,7 @@
 ## Description (from remarks)
 This process will Delete an Element in Hierarchy.  
 Global Variables  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

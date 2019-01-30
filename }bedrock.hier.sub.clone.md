@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will create a copy of subset Global Variables  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

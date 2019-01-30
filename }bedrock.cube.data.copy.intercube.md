@@ -18,6 +18,7 @@ If consolidations are skipped the N level children of any consolidated filter el
 The Account for sales is 9999 (an n level element)  
 so set the `pMappingToNewDims` parameter to Account:9999 This will copy all Actual 2011 Sales to Account 9999 in the General Ledger If only sales for Company X are to be copied, set `pFilter` to Year: 2011 & Version: Actual & Company:X If sales from other companies are already in the General Ledger,  
 set `pZeroTarget` to 0 to add Company X's data to the existing data Setting `pZeroTarget` to 1 will clear our data in the target cube for the elements specified in the `pMappingToNewDims` parameter and the `pFilter` parameter for dimensions that are in the target.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

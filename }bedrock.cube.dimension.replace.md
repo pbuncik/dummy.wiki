@@ -9,6 +9,7 @@ Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will a
 Also, valid dimension names (`pSrcDim` & `pTgtDim`) are mandatory otherwise the process will abort.  
 When data needs to be kept (using `pIncludeData`) a valid element (`pEle`) in new dimension must be specified where to store the data. Data is summed from original dimension.  
 Rule can be kept as backup file only or reloaded back.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

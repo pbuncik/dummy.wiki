@@ -14,6 +14,7 @@ The filter can handle specific element references for any number of dimensions a
 - The `pFilter` parameter contains the dimension and elements to be used for filtering.  
 - The dimension parameters do not need to be given in the index order of dimensions in the cube.  
 - The dimension name is specified as the first member of the delimited string of elements.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

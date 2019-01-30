@@ -1,5 +1,6 @@
 ## Description (from remarks)
 Global Variables  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

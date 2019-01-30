@@ -9,6 +9,7 @@ Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will a
 Also, a valid dimension name (`pDim`) is mandatory otherwise the process will abort.  
 If data needs to be kept (using `pIncludeData`), data from `pDim` will be summed.  
 Rule can be kept as backup file only or reloaded back.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

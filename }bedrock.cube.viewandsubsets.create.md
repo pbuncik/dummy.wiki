@@ -6,6 +6,7 @@
 **Note:**     
 Creates empty subsets and assigns the empty subsets to the view.  
 A subsequent process is required to insert elements into subsets otherwise the views will not contain any data! Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

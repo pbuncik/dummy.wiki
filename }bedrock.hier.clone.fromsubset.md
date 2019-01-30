@@ -5,6 +5,7 @@ Naturally, a valid source dimension name (`pSrcDim`) is mandatory, otherwise the
 Also a valid source subset must be specified, otherwise the process will abort.  
 If a source hierarchy name (`pSrcHier`) is specified, it needs to be valid, otherwise the process will abort.  
 Target hierarchy cannot be 'Leaves'.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

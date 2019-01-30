@@ -1,5 +1,6 @@
 ## Description (from remarks)
 This process will copy security from one user to another  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

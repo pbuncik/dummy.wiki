@@ -1,6 +1,7 @@
 ## Description (from remarks)
 This process will Export all Dimension elements to a File.  
 Global Variables  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|

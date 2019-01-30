@@ -2,6 +2,7 @@
 This process will create a dynamic subset from an MDX expression that evaluates to a non-empty set in the specified dimension.  
 If the MDX does not compile or produces an empty set the process will error.  
 If convert to static is true then the MDX subset will be replaced by a static subset.  
+## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
