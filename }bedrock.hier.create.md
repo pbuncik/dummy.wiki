@@ -1,5 +1,8 @@
-## Description (from remarks)
-Global Variables  
+## Description (from docstring)
+ This process will create a new hierarchy `pHier` in target dimension `pDim`.  
+    
+**Note:**     
+If dimension `pDim` doesn't exist, it will be created.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

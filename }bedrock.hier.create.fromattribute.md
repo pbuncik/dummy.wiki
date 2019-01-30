@@ -1,5 +1,9 @@
-## Description (from remarks)
-This process will create a new Dimension Hierarchy from attribute.  
+## Description (from docstring)
+ This process will create a new dimension hierarchy from attribute values.  
+    
+**Note:**     
+Valid dimension name (pSrcDim) and attribute name (`pAttr`) are mandatory, otherwise the process will abort.  
+Empty Warning: It is assumed each element exists ONLY ONCE within the hierarchy. This should hold true except in exceptional circumstances.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

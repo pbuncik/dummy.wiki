@@ -1,5 +1,7 @@
 ## Description (from docstring)
-This process will unwind `pConsol` in the dimension hierarchy of any children.  
+ This process will unwind `pConsol` in the dimension hierarchy of any children.  
+    
+**Note:**     
 Naturally, a valid source dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  
 If the target `pConsol` exists in the hierarchy, then it will be overwritten. If blank then 'Total Leaf Elements' will be created.  
 A leaf that is a valid member of the hierarchy (`pMemberConsol`) is mandatory, otherwise the process will abort.  

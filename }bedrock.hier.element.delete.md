@@ -10,7 +10,6 @@ This process will delete all elements in the target dimension Global Variables
   |`pEle`|String||Optional: filter on elements (delimiter separated list f elements, accepts wildcards (if blank or ALL then all the consolidation elements get deleted))|
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   ## Full Process Dependencies
-[GetProcessName()](GetProcessName())  
 [}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  
 [}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
 [}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  

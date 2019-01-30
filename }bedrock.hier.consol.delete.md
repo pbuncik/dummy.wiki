@@ -1,5 +1,10 @@
-## Description (from remarks)
-This process will delete all consolidations in the target dimension hierarchy  
+## Description (from docstring)
+ This process will delete all consolidations in the target dimension hierarchy.  
+    
+**Note:**     
+Valid dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  
+Also, if a hierarchy (`pHier`) is specified, it must be valid, otherwise the process will abort.  
+Warning: Target hierarchy (`pHier`) cannot be `Leaves`.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
@@ -10,7 +15,6 @@ This process will delete all consolidations in the target dimension hierarchy
   |`pEle`|String||Optional: filter on elements (delimiter separated list of elements, accepts wildcards (if blank or ALL then all the consolidation elements get deleted))|
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   ## Full Process Dependencies
-[GetProcessName()](GetProcessName())  
 [}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  
 [}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
 [}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  

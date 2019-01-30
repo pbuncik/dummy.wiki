@@ -11,4 +11,4 @@ This process deletes public subsets Notes: - This process can work on a single d
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   |`pMode`|Numeric|`0`|Required: <=1 destroy subset, 2 delete all elements|
   ## Full Process Dependencies
-[GetProcessName()](GetProcessName())  
+[}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  
