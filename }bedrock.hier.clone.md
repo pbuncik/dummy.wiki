@@ -5,7 +5,8 @@ If the target dimension Hierarchy exists then it will be overwritten.
 **Note:**     
 Naturally, valid source dimension name (`pSrcDim`) and target dimension name (`pTgtDim`) are mandatory otherwise the process will abort.  
 Also, a valid source hierarchy name (`pSrcHier`) are mandatory otherwise the process will abort.  
-Warning: Target hierarchy cannot be ´Leaves´.  
+    
+**:warning:Caution:** Target hierarchy cannot be ´Leaves´.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

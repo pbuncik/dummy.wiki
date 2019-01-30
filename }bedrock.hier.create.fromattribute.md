@@ -3,7 +3,8 @@
     
 **Note:**     
 Valid dimension name (pSrcDim) and attribute name (`pAttr`) are mandatory, otherwise the process will abort.  
-Empty Warning: It is assumed each element exists ONLY ONCE within the hierarchy. This should hold true except in exceptional circumstances.  
+Empty     
+**:warning:Caution:** It is assumed each element exists ONLY ONCE within the hierarchy. This should hold true except in exceptional circumstances.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

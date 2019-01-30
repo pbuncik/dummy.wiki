@@ -4,7 +4,8 @@
 **Note:**     
 Valid dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  
 Also, if a hierarchy (`pHier`) is specified, it must be valid, otherwise the process will abort.  
-Warning: Target hierarchy (`pHier`) cannot be `Leaves`.  
+    
+**:warning:Caution:** Target hierarchy (`pHier`) cannot be `Leaves`.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
