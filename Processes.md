@@ -32,6 +32,7 @@
 [}bedrock.dim.attr.importfromfile](}bedrock.dim.attr.importfromfile)  
 [}bedrock.dim.attr.swapalias](}bedrock.dim.attr.swapalias)  
 [}bedrock.dim.clone](}bedrock.dim.clone)  
+[}bedrock.dim.delete](}bedrock.dim.delete)  
 # Hierarchies
 [}bedrock.cube.view.create.HierTrial](}bedrock.cube.view.create.HierTrial)  
 [}bedrock.hier.clone](}bedrock.hier.clone)  
@@ -40,7 +41,7 @@
 [}bedrock.hier.consol.delete](}bedrock.hier.consol.delete)  
 [}bedrock.hier.create](}bedrock.hier.create)  
 [}bedrock.hier.create.fromattribute](}bedrock.hier.create.fromattribute)  
-[}bedrock.hier.destroy](}bedrock.hier.destroy)  
+[}bedrock.hier.delete](}bedrock.hier.delete)  
 [}bedrock.hier.element.component.add](}bedrock.hier.element.component.add)  
 [}bedrock.hier.element.component.delete](}bedrock.hier.element.component.delete)  
 [}bedrock.hier.element.create](}bedrock.hier.element.create)  

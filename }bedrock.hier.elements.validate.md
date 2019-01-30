@@ -1,12 +1,14 @@
 ## Description (from remarks)
-~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
-## Parameters
+This process will review all elements in all dimensions (or just a single hierarchy of a dimension)  
+and generate a csv file listing all elements with unusual characters Control dimensions are ignored Notes on parameters: - `pLogOutput`: When set to non-zero, actions are verbosely logged into the system log - `pDim` - Specify which dimensions to validate - When specifying a dimension name, wildcards can be specified by using the * and ? characters - A list of dimensions can also be entered with a delimiter (e.g. v*&plan* will process all dimensions starting with v and plan )  
+- If left blank then it ignores anything entered for hierarchy (`pHier`) and processes all dimensions - `pHier`: - Specify which hierarchies to validate - To validate ALL hierachies, leave parameter value empty - When specifying a hierarchy name, wildcards can be specified by using the * and ? characters - A list of hierachies can also be entered with a delimiter - If `pHier` has a value then it does not make sense that `pDim` can be set up as a list or with wildcards - `pDelim`: - The delimiter is used when specifying multiple dimensions or multiple hierachies - The default delimiter is & - Any delimiter can be used by specifying a value for `pDelim` - Choose a delimiter that won't be used in either the wildcard search strings or dimension names - `pFirst`: - When set to 1: all requirements for all characters are validated - ELSE: ignores stringent requirements for 1st character  
+  
 |Parameter|Data Type|Default|Prompt Text|
-|---|:-:|:-:|---|
-|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|`pDim`|String||Optional: Dimension name or list? (accepts wildcards). Will process ALL if left blank|
-|`pHier`|String||Optional: Hierarchy name or list? (accepts wildcards). Will process ALL if left blank|
-|`pFirst`|Numeric|`1`|Optional: 0 = Ignore 1st character requirements, 1 = Validate 1st character more stringently than other characters (e.g. for MDX no "+" as 1st character)|
-|`pDelim`|String|`&`|Optional: Delimiter for dimension list (If blank or not passed then "&" will be used as default list delimiter)|
-## Full Process Dependencies
+  |---|:-:|:-:|---|
+  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+  |`pDim`|String||Optional: Dimension name or list? (accepts wildcards). Will process ALL if left blank|
+  |`pHier`|String||Optional: Hierarchy name or list? (accepts wildcards). Will process ALL if left blank|
+  |`pFirst`|Numeric|`1`|Optional: 0 = Ignore 1st character requirements, 1 = Validate 1st character more stringently than other characters (e.g. for MDX no "+" as 1st character)|
+  |`pDelim`|String|`&`|Optional: Delimiter for dimension list (If blank or not passed then "&" will be used as default list delimiter)|
+  ## Full Process Dependencies
 Process doesn't call any dependencies.  

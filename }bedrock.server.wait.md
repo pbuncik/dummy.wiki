@@ -1,9 +1,9 @@
-## Description (from remarks)
-~~Join the bedrock TM1 community on GitHub https://github.com/cubewise-code/bedrock Ver 4.0~~##  
-## Parameters
+## Description (from docstring)
+ This Bedrock TM1 TI will put a process in a wait state for time specified in seconds.  
+  
 |Parameter|Data Type|Default|Prompt Text|
-|---|:-:|:-:|---|
-|`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-|`pWaitSec`|String||Required: Seconds|
-## Full Process Dependencies
+  |---|:-:|:-:|---|
+  |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
+  |`pWaitSec`|String||Required: Wait time in seconds|
+  ## Full Process Dependencies
 Process doesn't call any dependencies.  
