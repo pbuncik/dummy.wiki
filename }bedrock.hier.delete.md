@@ -2,9 +2,11 @@
  This process will delete existing hierarchy from a dimension.  
     
 **Note:**     
-Valid dimension name (`pDim`) and hierarchy (`pHier`) are mandatory, otherwise the process will abort. Also the dimension must not be used by any cube.  
-If a source hierarchy name (pSrcHier) is specified, it needs to be valid, otherwise the process will abort.  
-Warning: Target hierarchy cannot be `Leaves`.  
+Valid dimension name (`pDim`) is mandatory, otherwise the process will abort.  
+If a source hierarchy name (`pHier`) is specified, it needs to be valid, otherwise the process will abort.  
+    
+**:warning:Caution:** - Target hierarchy cannot be `Leaves`.  
+- If `pHier` is not specified, the process will attempt to destroy the dimension itself! In this case the dimension must not be used in any cube.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
