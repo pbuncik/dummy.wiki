@@ -1,5 +1,5 @@
 ## Description (from docstring)
- This process will delete all consolidations in the target dimension hierarchy.  
+ This process will delete specified or all consolidations in the target dimension hierarchy. When deleting specified consolidations only, parameter `pEle` must contain delimited list of consolidations to delete.  
     
 **Note:**     
 Valid dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  

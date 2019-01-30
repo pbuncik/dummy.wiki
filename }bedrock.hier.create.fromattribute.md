@@ -2,9 +2,9 @@
  This process will create a new dimension hierarchy from attribute values.  
     
 **Note:**     
-Valid dimension name (pSrcDim) and attribute name (`pAttr`) are mandatory, otherwise the process will abort.  
-Empty     
-**:warning:Caution:** It is assumed each element exists ONLY ONCE within the hierarchy. This should hold true except in exceptional circumstances.  
+Valid dimension name (`pDim`) and attribute name (`pAttr`) are mandatory, otherwise the process will abort.  
+    
+**:warning:Caution:** It is assumed each element exists __only once__ within the hierarchy. This should hold true except in exceptional circumstances.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

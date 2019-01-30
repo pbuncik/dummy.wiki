@@ -1,5 +1,9 @@
-## Description (from remarks)
-This process will add a component to an element in Hierarchy.  
+## Description (from docstring)
+ This process will add element into a consolidation in a Hierarchy.  
+    
+**Note:**     
+Valid dimension name (`pDim`) is mandatory, otherwise the process will abort.  
+Also the dimension must contain both parent (`pParent`) and leaf (`pEle`) elements, otherwise the process will abort.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
