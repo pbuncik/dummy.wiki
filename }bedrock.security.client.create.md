@@ -1,5 +1,14 @@
-## Description (from remarks)
-This process will create clients, assign a password and max ports  
+## Description (from docstring)
+ This process will create clients, assign a password and max ports.  
+    
+**Use Case:**    Intended for production.  
+1/ Create clients for multiple new hires simultaneously.  
+    
+**Note:**     
+Naturally, a client (`pClient`) is mandatory otherwise the process will abort.  
+- Multiple clients can be specified seperated by a delimiter.  
+- If client already exists then the process will not attempt to re-create it but will reset password and max ports.  
+- Each client will have to be assigned to a group afterwards.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

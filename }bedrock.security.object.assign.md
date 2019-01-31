@@ -1,5 +1,20 @@
-## Description (from remarks)
-This process will assign security to specified object  
+## Description (from docstring)
+ This process will assign security to specified object.  
+    
+**Use Case:**    Intended for develpment or production.  
+1/ Set up initial security assignments.  
+2/ Update security assignments a business needs change.  
+    
+**Note:**     
+Naturally, group (`pGroup`), object type (``pObject`Type`) and security level (`pSecurityLevel`) are mandatory otherwise the process will abort:  
+- Multiple groups can be specified seperated by delimiter.  
+Object names (`pObject`) can be listed with delimiters but need to be valid as well.  
+- Before using this process, you must first initialise object security.  
+- For Applications, in Server Explorer go to Applications -> Security Assignments and assign an access security for an Application.  
+- For other object types follow a similar process but for that object type.  
+- Then from the Server Explorer go to your ServerName -> Security -> Refresh Security.  
+- Multiple objects can be specified seperated by delimiter.  
+- If groups and/or objects that don't exist are specified, then they will be skipped but valid groups and ojects will still be processed.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

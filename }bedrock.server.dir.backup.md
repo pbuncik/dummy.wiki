@@ -1,5 +1,12 @@
-## Description (from remarks)
-This process will back up the Data Directory  
+## Description (from docstring)
+ This process will back up the Data Directory.  
+    
+**Use Case:**    Intended for development and production.  
+1/ Backup Data directory every day during development.  
+2/ Backup Data directory every day during planning cycle.  
+    
+**Note:**     
+Naturally, a valid data directory (`pSrcDir`) and targer directory (`pTgtDir`) is mandatory otherwise the process will abort.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

@@ -1,6 +1,13 @@
-## Description (from remarks)
-This process can be used by admins to reset a client password.  
-If called from a workbook/websheet in conjunction with the TM1User function can also be used by users to change their password  
+## Description (from docstring)
+ This process can be used by admins to reset a client password.  
+    
+**Use Case:**    Intended for production.  
+1/ When a user has forgotten his/her password this TI can be used to reset it.  
+    
+**Note:**     
+Naturally, a valid client(s) (`pClient`) is mandatory otherwise the process will abort.  
+Multiple clients can be specified seperated by a delimiter.  
+It has to be run by an ADMIN person otherwsie it will abort.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

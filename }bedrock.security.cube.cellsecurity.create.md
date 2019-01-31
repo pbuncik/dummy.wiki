@@ -1,5 +1,13 @@
-## Description (from remarks)
-This process will create a cell security cube for the specified cube for the specified list of dimensions  
+## Description (from docstring)
+ This process will create a cell security cube for the specified cube for the specified list of dimensions.  
+    
+**Use Case:**    Intended for development.  
+1/ Set up initial security.  
+    
+**Note:**     
+Naturally, a valid cube (`pCube`) is mandatory otherwise the process will abort.  
+If cell security has already been set up the TI will abort.  
+The `pDims` parameter must map ALL the dimensions in order in the cube with a 0 or 1.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

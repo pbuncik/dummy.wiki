@@ -1,5 +1,13 @@
-## Description (from remarks)
-This process will delete clients  
+## Description (from docstring)
+ This process will delete clients.  
+    
+**Use Case:**    Intended for development and production.  
+1/ Clean up users after go live.  
+2/ Remove old employees from the system on termination.  
+    
+**Note:**     
+Naturally, a valid client(s) (`pClient`) is mandatory otherwise the process will abort:  
+- Multiple clients can be specified seperated by a delimiter.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
