@@ -9,12 +9,14 @@
 This process can work on a single cubes or multiple cubes.  
 This process can work on a single view or multiple views.  
 When specifying view names wildcards can be specified by using the * character.  
-**Parameter `pCube`:** - To specify which cubes to delete views from use the `pCube`s parameter.  
+**Parameter `pCube`**.  
+- To specify which cubes to delete views from use the `pCube`s parameter.  
 - To delete views from a single cube only just specify that cube name e.g. Sales.  
 - To delete views from multiple cubes specify each cube name seperated by a delimiter e.g. Sales&Inventory&Cashflow.  
 - To delete views from all cubes then leave `pCube`s parameter blank.  
 - If any invalid cubes are specified they will be skipped but the process will continue to process the other cubes.  
-**Parameter `pView`:** - To specify which views to delete use the `pView`s parameter.  
+**Parameter `pView`**.  
+- To specify which views to delete use the `pView`s parameter.  
 - This parameter must be specified, a blank value will cause the process to terminate.  
 - To delete a single view only just specify that view name e.g. SalesByProduct.  
 - To delete multiple views specify each view name seperated by a delimiter e.g. SalesByProduct&SalesByManager&SalesByStore.  
@@ -26,7 +28,8 @@ When specifying view names wildcards can be specified by using the * character.
 - To delete a single specific view only don't use *'s at all e.g. Bedrock.  
 - To specify multiple search stings list them all seperated by a delimiter e.g. Bedrock*;*Temp;*Test*.  
 - Specific view names and wildcard based names can both be used together e.g. SalesByProduct;Bedrock*.  
-**Parameter `pDelim`:** - The delimiter can be used when specifying multiple cubes and/or multiple views.  
+**Parameter `pDelim`**.  
+- The delimiter can be used when specifying multiple cubes and/or multiple views.  
 - The default delimiter is &.  
 - Any delimiter can be used by specifying a value for `pDelim`iter.  
 - Choose a delimiter that won't be used in either the wildcard search strings or cube names.  
