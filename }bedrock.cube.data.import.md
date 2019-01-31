@@ -1,14 +1,18 @@
 ## Description (from docstring)
  This process will load a csv text file to the target cube.  
     
-**Use Case:**    Intended for development/prototyping or in Production environment 1/ Import data from another TM1 model 2/ To eliminate possibility of locking it is sometimes better to export and import when needing to copy data from one cube to another.  
+**Use Case:**    Intended for development/prototyping or in Production environment.  
+1/ Import data from another TM1 model.  
+2/ To eliminate possibility of locking it is sometimes better to export and import when needing to copy data from one cube to another.  
     
 **Note:**     
 Naturally, a valid target cube name (`pCube`) is mandatory otherwise the process will abort.  
 The default input path is the same as the error file path if not specified.  
-If the file name is left blank, the process will look for a file called `pCube`_Export.csv Format:  
-- The assumed file format is as per standard CMA export - v1 specIfies cube name, subsequent fields specify cube address ( individual element names )  
-- vN specIfies cell data value to load. With provision for files with header rows  
+If the file name is left blank, the process will look for a file called `pCube`_Export.csv.  
+Format:  
+The assumed file format is as per standard CMA export:  
+- v1 specIfies cube name, subsequent fields specify cube address ( individual element names ).  
+- vN specIfies cell data value to load. With provision for files with header rows.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

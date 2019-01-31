@@ -7,10 +7,12 @@ This process creates a view that can be used for exporting, copying or zeroing o
     
 **Note:**     
 Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
-The `pFilter` parameter contains the dimenson and elements to be used for filtering.  
-- The format of the `pFilter` parameter is as follows delimiters of :, & and +: Dim1: Elem1 + Elem2 & Dim2: Elem3 + Elem4 - The dimension parameters do not need to be given in the index order of dimensions in the cube.  
+The `pFilter` parameter contains the dimenson and elements to be used for filtering:  
+- The format of the `pFilter` parameter is as follows delimiters of :, & and +: Dim1: Elem1 + Elem2 & Dim2: Elem3 + Elem4.  
+- The dimension parameters do not need to be given in the index order of dimensions in the cube.  
 - The dimension name is specified as the first member of the delimited string of elements.  
-- If consols are skipped the N level children of any consolidated filter elements will be used - Spaces are ignored so use them to make your filter more readable  
+- If consols are skipped the N level children of any consolidated filter elements will be used.  
+- Spaces are ignored so use them to make your filter more readable.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

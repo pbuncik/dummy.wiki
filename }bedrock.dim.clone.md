@@ -1,6 +1,13 @@
 ## Description (from docstring)
-Global Variables Constants ### LogOutput parameters Validate Parameters ### Validate dimension Check for errors before continuing Create target dimension ### Do nothing; Set the target Sort Order ### Build Source Subset ### Assign Data Source ### Replicate Attributes ###     
-**Note:**    DType on Attr dim returns "AS", "AN" or "AA" need to strip off leading "A" End Prolog ###  
+ This process can clone a source dimension and all the Hierarchies.  
+    
+**Use Case:**    Intended for development/prototyping.  
+1/ Replicate a dimension with it's hierarchies for testing.  
+    
+**Note:**     
+If the target dimension:hierarchy already exists then it will be overwritten.  
+Naturally, a valid source dimension name (`pSrcDim`) is mandatory otherwise the process will abort.  
+Also, a valid path (pSrcDir) & valid file name (pSrcFile) are mandatory otherwise the process will abort.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

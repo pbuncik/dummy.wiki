@@ -2,7 +2,10 @@
  This process could be used extensively by custom TIs in production to clear certain data out of cube(s).  
 This would generally be done before copying data to a cube.  
     
-**Use Case:**    Primarily for productive systems 1/ In productive system this is a "workhorse" process called from the prolog of most custom processes prior to querying a data source to refresh cube data 2/ During development/prototyping can be run manually to clear out a portion of a cube     
+**Use Case:**    Primarily for productive systems.  
+1/ In productive system this is a "workhorse" process called from the prolog of most custom processes prior to querying a data source to refresh cube data.  
+2/ During development/prototyping can be run manually to clear out a portion of a cube.  
+    
 **Note:**     
 Wildcards can be used or a list of cubes specified to clear data out of multiple cubes simultaneouly.  
 If no cube (`pCube`) or an invalid cube is specified, the process will abort.  

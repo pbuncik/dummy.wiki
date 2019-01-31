@@ -1,7 +1,8 @@
 ## Description (from docstring)
  This process creates a processing view for the cube and for specified dimensions of the cube.  
     
-**Use Case:**    Intended for development/prototyping or in Production environment 1/ Create a view with subsets of the same name that are empty.  
+**Use Case:**    Intended for development/prototyping or in Production environment.  
+1/ Create a view with subsets of the same name that are empty.  
     
 **Note:**     
 Creates empty subsets and assigns the empty subsets to the view.  

@@ -1,6 +1,8 @@
 ## Description (from docstring)
- This process will backup & remove **OR** re-attach the rule file to cube     
-**Use Case:**    Intended to be used in production 1/ Remove rule file before data load to speed up data load.  
+ This process will backup & remove **OR** re-attach the rule file to cube.  
+    
+**Use Case:**    Intended to be used in production.  
+1/ Remove rule file before data load to speed up data load.  
 2/ Re-attach rule file after data load.  
     
 **Note:**     
