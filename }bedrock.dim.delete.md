@@ -1,7 +1,8 @@
 ## Description (from docstring)
  This process deletes a dimension or list of dimensions.  
     
-**Use Case:**    Intended for development/prototyping 1/ Clean up unused dimensions after Go Live.  
+**Use Case:**    Intended for development/prototyping.  
+1/ Clean up unused dimensions after Go Live.  
     
 **Note:**     
 Naturally, a valid dimension name (`pDim`) or list thereof is mandatory otherwise the process will abort.  

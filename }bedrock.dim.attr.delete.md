@@ -1,7 +1,8 @@
 ## Description (from docstring)
  This process can delete one or more attributes in one or more specified dimensions.  
     
-**Use Case:**    Intended for development/prototyping 1/ Clean up unused dimension attributes after Go Live.  
+**Use Case:**    Intended for development/prototyping.  
+1/ Clean up unused dimension attributes after Go Live.  
     
 **Note:**     
 Delimited lists and/or wild card(*) are acceptable for `pDim` & `pAttr`.  

@@ -2,7 +2,9 @@
  This process replicates an existing cube. It can include data & rules too.  
     
 **Use Case:**    Intended for development/prototyping.  
-1/ Take a snapshot of cube data copying all rules to values 2/ Take an exact copy of a cube in a "one click action" as a starting point for prototyping rule changes or developing new features     
+1/ Take a snapshot of cube data copying all rules to values.  
+2/ Take an exact copy of a cube in a "one click action" as a starting point for prototyping rule changes or developing new features.  
+    
 **Note:**     
 There are parameter options to include data (`pIncludeData`) and rules (`pIncludeRules`) with the creation of the cube.  
 If the source cube (`pSrcCube`) is left blank or doesn't exist in the model, process will terminate withoud doing anything.  

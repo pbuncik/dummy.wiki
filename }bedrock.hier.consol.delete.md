@@ -1,7 +1,8 @@
 ## Description (from docstring)
  This process will delete a specified C-Level item **or** ALL consolidations in the dimension hierarchy.  
     
-**Use Case:**    Could be used during development or in production 1/ Delete a specific or all C-Level items in a hierarchy.  
+**Use Case:**    Could be used during development or in production.  
+1/ Delete a specific or all C-Level items in a hierarchy.  
     
 **Note:**     
 Valid dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  

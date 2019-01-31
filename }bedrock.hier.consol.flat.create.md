@@ -1,7 +1,12 @@
 ## Description (from docstring)
- This process will add consolidated element `pTgtConsol` in the dimension hierarchy. If source parent element (`pSrcConsol`) is defined then all its leaf elements will be copied to target parent element consolidation. Otherwise all leaf elements in the dimension hierarchy will be added into target parent element consolidation.  
+ This process will add consolidated element `pTgtConsol` in the dimension hierarchy.  
+    
+**Use Case:**    Intended for Development but could be used in production too.  
+1/ Create a new hierarchy for testing.  
+2/ Create a new hierarchy to reflect new business needs.  
     
 **Note:**     
+If source parent element (`pSrcConsol`) is defined then all its leaf elements will be copied to target parent element consolidation. Otherwise all leaf elements in the dimension hierarchy will be added into target parent element consolidation.  
 Valid source dimension name (`pDim`), hierarchy (`pHier`) and taget parent element (`pTgtConsol`)  
 are mandatory otherwise the process will abort.  
 Weight of all added elements into target parent consolidation will be assigned accoring to `pWeight` parameter value.  
