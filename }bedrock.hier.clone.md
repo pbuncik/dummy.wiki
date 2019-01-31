@@ -1,6 +1,8 @@
 ## Description (from docstring)
  This process will clone the source dimension Hierarchy.  
     
+**Use Case:**    Mostly in Development 1/ Create a duplicate of an existing hierarchy for testing.  
+    
 **Note:**     
 Valid source dimension name (`pSrcDim`) and target dimension name (`pTgtDim`) are mandatory otherwise the process will abort.  
 Valid source hierarchy name (`pSrcHier`) is mandatory otherwise the process will abort.  
