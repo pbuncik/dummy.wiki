@@ -4,7 +4,7 @@
 **Use Case:**    Intended for development/prototyping or production.  
 1/ After a view has been created to zero or as a data source it needs to be deleted.  
 2/ Clean up public views after Go Live.  
-Notes:  
+ Notes:  
 This process can work on a single cubes or multiple cubes.  
 This process can work on a single view or multiple views.  
 When specifying view names wildcards can be specified by using the * character.  
