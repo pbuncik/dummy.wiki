@@ -1,11 +1,16 @@
-## Description (from remarks)
-This process will Create a subsets for "orphan" elements that is Colsols without children and Ns without parents  
+## Description (from docstring)
+ This process will create a static subset in a Hierarchy of target Dimension that consists of all orphan elements.  
+    
+**Note:**     
+Orphan element is defined as:  
+- Consolidated element without children.  
+- Leaf element without parent.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Dimension|
-  |`pHier`|String||Hierarchy|
+  |`pDim`|String||Required: Dimension name|
+  |`pHier`|String||Optional: Hierarchy name (default if blank = same named hierarchy)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
