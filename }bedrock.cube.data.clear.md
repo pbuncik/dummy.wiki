@@ -1,6 +1,5 @@
 ## Description (from docstring)
- This process could be used extensively by custom TIs in production to clear certain data out of cube(s).  
-This would generally be done before copying data to a cube.  
+ This process could be used extensively by custom TIs in production to clear certain data out of a cube before copying data to that cube.  
     
 **Use Case:**    Primarily for productive systems.  
 1/ In productive system this is a "workhorse" process called from the prolog of most custom processes prior to querying a data source to refresh cube data.  

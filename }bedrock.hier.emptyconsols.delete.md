@@ -1,5 +1,13 @@
-## Description (from remarks)
-This process will delete all consolidations with no children in the target Hierarchy.  
+## Description (from docstring)
+ This process will delete all consolidated elements with no children in the target Hierarchy.  
+    
+**Use Case:**     
+- Service process to clean-up consolidations after dimension changes.  
+    
+**Note:**     
+Valid target dimension (`pDim`) must be supplied otherwise the process will terminate.  
+    
+**:warning:Caution:** Target hierarchy (`pHier`) cannot be `Leaves`.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

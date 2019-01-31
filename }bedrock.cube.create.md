@@ -1,11 +1,11 @@
 ## Description (from docstring)
  This process automatically creates a cube based on a delimited string of dimension names.  
-The `pDims` parameter contains the dimenson list and are mandatory.  
     
 **Use Case:**    Intended for development/prototyping.  
 1/ This can be used to quickly create a cube for a demo or development.  
     
 **Note:**     
+The `pDims` parameter contains the dimenson list and is mandatory.  
 The format of the `pDims` parameter is as follows for delimiter of '&' (e.g. Dim1 & Dim2 & Dim3 ).  
 Spaces are ignored so use them to make your filter more readable.  
 The order of the dimension list specifies the initial index order of dimensions in the cube.  
