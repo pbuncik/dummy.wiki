@@ -1,5 +1,9 @@
 ## Description (from docstring)
-This process will create Attributes of the dimension from a file.  
+ This process will create Attributes of the dimension from a file.  
+    
+**Use Case:**    Intended for development/prototyping 1/ Add multiple dimension attributes of different types.  
+    
+**Note:**     
 The file format is as per the dimension export file applied to an }ElementsAttributes dimension Naturally, a valid diension name (`pDim`) is mandatory otherwise the process will abort.  
 Also, valid path (`pSrcDir`) & file name (`pSrcFile`) are mandatory otherwise the process will abort.  
 ## Process Parameters
