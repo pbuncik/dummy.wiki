@@ -8,7 +8,7 @@
 **Note:**     
 This process can work on a single cubes or multiple cubes.  
 This process can work on a single view or multiple views.  
-When specifying view names wildcards can be specified by using the * character.  
+When specifying view names wildcards can be included by using the * character.  
 **Parameter `pCube`**.  
 - To specify which cubes to delete views from use the `pCube`s parameter.  
 - To delete views from a single cube only just specify that cube name e.g. Sales.  
