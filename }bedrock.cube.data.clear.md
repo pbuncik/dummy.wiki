@@ -17,9 +17,6 @@
  - The `pFilter` parameter contains the dimension and elements to be used for filtering.  
  - The dimension parameters do not need to be given in the index order of dimensions in the cube.  
  - The dimension name is specified as the first member of the delimited string of elements.  
- Global Variables  Constants ###  LogOutput parameters  Trim delimiters  Validate Parameters ###  Check the delimiters  Validate cubelogging parameter  If no cube has been specified then terminate process  Check for errors before continuing  Loop through cubes in `pCube`  Get 1st cube  Extract 1st cube > sCube  Check if sCube has wildcard  Validate cube  Validate the View & filter parameter  Use different view/subset for different cubes cTempSub        = cDefaultView;  Clear view  Validate that a Filter has been provided so that a view can ve created.  
-ProcessBreak;  Create View using filter###  Zero Out View ###  Create subset of cubes using Wildcard to loop through cubes in `pCube` with wildcard  If a delimited list of cube names includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog  Loop through cubes in subset created based on wildcard  Use different view/subset for different cubes  Validate cube name  Not necessary as derived from subset of }Cubes  Validate the View & filter parameter  Clear entire cube  Clear view cView  Validate that a Filter has been provided so that a view can ve created.  
-ProcessBreak;  Create View using filter###  Zero Out View ###  Destroy temporary views and susbsets ###  Use different view/subset for different cubes cTempSub        = cDefaultView;  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

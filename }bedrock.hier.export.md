@@ -18,7 +18,6 @@
  If needed, custom delimiter might be used by specifying parameter `pDelim` value as either exactly one  character or as a 3-digit (decimal) ASCII code. For example to use TAB as a delimiter, use 009.  
      
 **:warning:Caution:** Process was redesigned in Bedrock4 but is able to process dimension extracts from prior  versions of Bedrock in legacy mode (`pLegacy` = 1).  
- Global Variables  Constants ###  LogOutput parameters  Initialise ###  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate export path  Validate export filename  No file extension specified  Validate file delimiter & quote character  If length of `pDelim`iter is exactly 3 chars and each of them is decimal digit, then the `pDelim`iter is entered as ASCII code  Construct full export filename including path  Check for errors before continuing  Assign Data Source ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

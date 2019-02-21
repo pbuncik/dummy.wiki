@@ -14,8 +14,6 @@
  The assumed file format is as per standard CMA export:  
  - v1 specIfies cube name, subsequent fields specify cube address ( individual element names ).  
  - vN specIfies cell data value to load. With provision for files with header rows.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate source directory  Validate source file  Validate cube  Validate file delimiter & quote character  If length of `pDelim`iter is exactly 3 chars and each of them is decimal digit, then the `pDelim`iter is entered as ASCII code  Check for errors before continuing  Validate Dimension  Validate Source Element  Validate Target Element  Validate delimiter  Validate quote character  Check for errors before continuing  Determine number of dims in target cube ###  Validate the dimension is part of the cube.  
- CONTINUE;  Check for errors before continuing  Determine dimensions in target cube, we need to know this to test cell type before loading ### CubeLogging  Assign Datasource ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

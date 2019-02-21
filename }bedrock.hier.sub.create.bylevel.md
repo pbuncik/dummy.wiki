@@ -6,10 +6,6 @@
  Option to sort subset is available only for sorting per element principal names.  
      
 **:warning:Caution:** Target hierarchy cannot be `Leaves`.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate Alias  Build Subset ###  Loop through the levels of the dimension.  
- Need to destroy the subset because the subset may change from a MDX subset to a Static Subset.  
- Generate MDX  Build Subset for the level.  
- Convert the subset to a static subset  Assign Alias to subset  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

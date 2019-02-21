@@ -34,8 +34,6 @@
    - The default delimiter is &.  
    - Any delimiter can be used by specifying a value for `pDelim`iter.  
    - Choose a delimiter that won't be used in either the wildcard search strings or cube names.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate views  Validate delimiter  Iterate through cubes ###  If no cube has been specified then process all cubes  Check for errors before continuing  Work through all cubes specified in `pCube`  Create subset of cubes using Wildcard to loop through cubes in `pCube` with wildcard  If a delimited list of cube names includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog  Loop through cubess in subset created based on wildcard  If a valid cube has been specified then delete specified views from it  Work through all views specified in `pView`s  Check if a wildcard has been used to specify the view name.  
- If it hasn't then just delete the view if it exists  If it has then iterate through '}Views_CubeName' dimension  Create subset of views using Wildcard to loop through views in current cube  If a delimited list of attr names includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog  Loop through subset of views created based on wildcard  Validate attribute name in sDim  Cube does not exist  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

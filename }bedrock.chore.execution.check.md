@@ -16,7 +16,6 @@
    `pMonthDays`              Days in month when chore is allowed to run. Enter delimited list of days e.g. 1&2&30&31 (blank = no restriction on allowed days of month).  
    `pWeekDays`               Days in week when chore is allowed to run Enter delimited list of weekdays e.g. MON&FRI (blank = no restriction on allowed weekdays).  
    `pStartTime` & `pEndTime`   Time of day when chore is allowed to run e.g. `pStartTime`=7, `pEndTime`=22 execution will be allowed between 7AM & 10PM ( blank = no time-bound restrictionss).  
- Global Variables  Constants ###  LogOutput parameters  Check params  Initialize quit Boolean  Check the user  Check the day of the month  could not find the day in the list of acceptable days  Check the day of the week  could not find the day in the list of acceptable days  Check the time of day  no time exclusion parameters are set  we are in the exclusion zone do not execute chore  we are not in the exclusion zone, proceed as normal  Quit chore if quit conditions met  Return Code  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

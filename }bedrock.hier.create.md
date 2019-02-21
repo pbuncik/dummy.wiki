@@ -8,7 +8,6 @@
      
 **Note:**     
  If dimension `pDim` doesn't exist, it will be created.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy Creating Dimension  Set up hierachy Creating Hierarchy  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

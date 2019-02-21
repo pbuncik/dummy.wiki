@@ -11,8 +11,6 @@
      
 **:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
  - If the target dimension Hierarchy exists then it will be overwritten.  
- Global Varaibales ###  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate Source dimension  Validate Source hierarchy  Validate Target dimension  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate target hierarchy  Check for errors before continuing  Create target dimension Hierarchy ### Do nothing  Set the target Sort Order ###  Build Source Subset ###  Assign Data Source ###  Replicate Attributes ###      
-**Note:**    DType on Attr dim returns "AS", "AN" or "AA" need to strip off leading "A"  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

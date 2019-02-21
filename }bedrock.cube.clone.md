@@ -13,7 +13,6 @@
  * If the target cube is left blank or is the same as the source cube the cloned cube will inherit the source cube name with "_Clone" appended.  
  * If the source cube data only needs to be partially copied, then the `pFilter` parameter should be entered otherwise all other parameters can be left as is.  
  * In productive systems this process may be called internally by other processes (}bedrock.cube.data.copy, }bedrock.cube.data.copy.intercube) if copying data via intermediate cloned cube.  
- Global Variables  Constants ###  LogOutput parameters  Initialise ###  Validate Parameters ###  Validate source cube  Validate target cube  Create the clone cube ###  Check for errors before continuing  copy data ####  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

@@ -1,7 +1,6 @@
 ## Description (from docstring)
    
  This Bedrock TM1 TI will put a process in a wait state for time specified in seconds.  
- Global Variables  Constants ###  LogOutput parameters  SLEEP ##  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

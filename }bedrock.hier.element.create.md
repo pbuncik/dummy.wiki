@@ -6,7 +6,6 @@
  Valid dimension name (`pDim`) and element list are mandatory, otherwise the process will abort.  
      
 **:warning:Caution:** When target hierarchy is `Leaves`, no consolidated elements will be created.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate element  Validate element type  Leaves hier  Validate Insertion point  Extract, validate & add elements  Add elements that don't already exist  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

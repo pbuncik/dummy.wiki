@@ -9,7 +9,6 @@
 **Note:**     
  Naturally, a valid client(s) (`pClient`) is mandatory otherwise the process will abort:  
  - Multiple clients can be specified seperated by a delimiter.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  If blank delimiter specified then convert to default  If no clients have been specified then terminate process  Split `pClient` into individual clients and delete ###  Wildcard search string If the wilcardsearch is *String, below code will get executed  If a delimited list of Client names includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog If the wilcardsearch is String*, below code will get executed  If a delimited list of Client names includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog If the wilcardsearch is *String*, below code will get executed  If a delimited list of Client names includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

@@ -8,8 +8,6 @@
  Valid dimension name (`pDim`), subset name (`pSub`), inclusion of header (`pTitleRecord`)  
  are mandatory otherwise the process will abort. Target folder (`pTgtDir`) must exist.  
  If needed, custom delimiter might be used by specifying parameter `pDelim` value as either exactly one  character or as a 3-digit (decimal) ASCII code. For example to use TAB as a delimiter, use 009.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate hierarchy  Validate subset  Validate file path  Strip off trailing backslash (if present)  
- Validate file delimiter & quote character  If length of `pDelim`iter is exactly 3 chars and each of them is decimal digit, then the `pDelim`iter is entered as ASCII code  Validate filename  If no file name then default to Dimension.Subset.Export.csv  No file extension specified  Initialise & declare variables ###  Determine if alias exists ###  Check for errors before continuing  Assign Data Source ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

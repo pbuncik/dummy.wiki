@@ -11,13 +11,6 @@
  - `pFirst`:  
    - When set to `1`: all requirements for all characters are validated.  
    - ELSE: ignores stringent requirements for 1st character.  
- Global Variables  Constants ###  Variables  LogOutput parameters  Validate Parameters ###  Validate dimension  Validate hierarchy  Validate dimension  delimiter in `pDim`. Seperate and add MDX for each part separately nErrors = 1;  delimiter in `pHier`. Seperate and add MDX for each part separately  No delimiters but with wildcards in hierachy  Check for errors before continuing  Script used to validate subset of }Dimensions dimension  Create temporary subset  Create subset using MDX nRet = ExecuteProcess( '}bedrock.hier.sub.create.bymdx',  
-    3'`pLogOutput`', `pLogOutput`,  
-    '`pDim`', cDim,  
-    '`pHier`', '',  
-    'pSub', cSubset,  
-    'pMDXExpr', sMDX,  
-    'pConvertToStatic', 1 );  If( nRet <> ProcessExitNormal );     nErrors = 1;     DatasourceType = 'NULL'; EndIf;  Set data source for process ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

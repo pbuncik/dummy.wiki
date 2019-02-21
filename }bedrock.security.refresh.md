@@ -8,7 +8,6 @@
      
 **Note:**     
  This can be a time consuming process and may need to be run overnight.  
-Global Variables  Constants ###  LogOutput parameters  Refresh Security ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

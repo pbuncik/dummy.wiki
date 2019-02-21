@@ -6,7 +6,6 @@
  Orphan element is defined as:  
  - Consolidated element without children.  
  - Leaf element without parent.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Create Subsets ###  Populate subsets ###  N element with no parents  C element with no children  Tidy up ###  If no orphans then destroy empty subsets  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

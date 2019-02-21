@@ -13,12 +13,6 @@
  Weight of all added elements into target parent consolidation will be assigned accoring to  `pWeight` parameter value.  
      
 **:warning:Caution:** If the target pConsol exists in the hierarchy, then it will be overwritten.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  No dimension nominated.  
- Dimension does not exist in the model.  
- Nominated dimension is a system dimension.  
- Validate hierarchy  Validate consolidation Parameter  Validate Member Consolidation  A source consolidation has been nominated.  
- The Member Consolidation does not exist in the dimension.  
- Check for errors before continuing  UNWIND CONSOLIDATION ###  Assign Datasource ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

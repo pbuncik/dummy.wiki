@@ -7,7 +7,6 @@
      
 **:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
  - If the target dimension Hierarchy exists then it will be overwritten.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate Source dimension  Validate Source Hierarchy  Validate Source subset  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate target dimension  Validate Target Hierarchy  Validate subset  Check for errors before continuing  Create Target Subset ###  HierarchySubsetMDXGet not returning anything. Thought it might also return alias used in source subset  Set data source for process ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

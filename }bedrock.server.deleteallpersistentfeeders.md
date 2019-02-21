@@ -8,7 +8,6 @@
      
 **Note:**     
  Reprocessing feeders could take a long time and it may be better to run this overnight.  
- Global Variables  Constants ###  LogOutput parameters  Delete Feeders ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

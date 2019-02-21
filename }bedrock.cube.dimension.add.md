@@ -10,7 +10,6 @@
  Also, a valid new dimension name (`pDim`) is mandatory otherwise the process will abort.  
  When data needs to be kept (using `pIncludeData`) a valid element (`pEle`) must be specified where to store the data in new dimension.  
  Rule can be kept as backup file only or reloaded back.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate cube  Don't allow system cubes to be modified  Validate dimension  check element chosen in new dimension  Determine number of dims in source cube & create strings to check and recreate ### sDimString = sNewDim; Remove any leading +  Check if cube exceeds current max dimenions  Check for errors before continuing   CALLING THE STEP PROCESSES #####  Keep the rule  create clone cube with data  recreate the cube  copy back the data  destroy clone cube  reaload the rule  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

@@ -10,7 +10,7 @@
  Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
  All other parameters are optional, however, the filter (`pFilter`) should be specified to limit the size of the file.  
  The default output path is the same as the error file path.  
- - As this TI has a view as a data source it requires the implicit variables NValue, SValue and Value_is_String  - To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data    source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  If no cube has been specified then terminate process  Validate the View parameter  Validate file path  Validate file name  Validate file delimiter & quote character  If length of `pDelim`iter is exactly 3 chars and each of them is decimal digit, then the `pDelim`iter is entered as ASCII code  Jump to Epilog if any errors so far  Determine number of dims in source cube & create strings to expand on title and rows ###  Determine title string for the source cube  Determine row string for the source cube Finish off the strings  Create Processing View for source version ###  Assign Datasource ###  End Prolog ###  
+ - As this TI has a view as a data source it requires the implicit variables NValue, SValue and Value_is_String  - To edit this TI in Architect a tmp cube with minimum 24 dims is needed as the preview data source or set the data    source to ASCII and manually edit the TI in notepad after saving to add back the required implicit view variables  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

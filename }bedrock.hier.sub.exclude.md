@@ -8,7 +8,6 @@
  - If a consolidated element is specified it will be removed as well as its descendants.  
      
 **:warning:Caution:** Target hierarchy cannot be `Leaves`.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate subset  Validate Elements  Validate delimiter  Process Elements ###  Check that Element is present in the dimension  Work through subset and remove Element  If Element is found or a descendant of the Element is found the remove from subset  Wildcard search string  Delete Element from main subset  If Element is found or a descendant of the Element is found the remove from subset   End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

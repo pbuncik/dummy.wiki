@@ -11,7 +11,6 @@
  - `pDelim`: This is a character that is used to seperate definitions in `pChanges`.  
  - `pSeperator`: This is a character used to seperate the current and desired character within each    definition in `pChanges`.  
  - `pMode`: This can be used to limit whether the TI looks at `pUndesirableFileSystem` or `pUndesirable1st`    without having to delete the characters in those parameters.  
-Region # Variables & Constants  Global Variables  Constants  Variables EndRegion Region # LogOutput parameters EndRegion Region # Validate parameters  Validate `pInputString` parameter  Validate `pMode` parameter  Validate `pDelim` parameter  Validate `pSeperator` parameter  Validate `pChanges` parameter `pChanges`        = Trim( `pChanges` ); `pChanges`        = Trim( `pChanges` );  Check for errors before continuing EndRegion Region # Prepare for While loop to validate each character seperately  Loop through each character to see if valid  If no script inlcuded in `pChanges` then the invalid character will be replaced  with `pReplaceIfNotFound`  Test if sChar contains undesirable  Test if sChar in `pChanges` sOutputString   = sOutputString | sNew ;  Test if sChar in `pChanges` sOutputString   = sOutputString | sNew ;  Loop through the rest of the characters EndRegion  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

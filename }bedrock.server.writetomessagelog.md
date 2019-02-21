@@ -1,7 +1,6 @@
 ## Description (from docstring)
    
  This process will write a Message into the TM1 server Message Log.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  ValidateType  Check for errors before continuing  Action ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

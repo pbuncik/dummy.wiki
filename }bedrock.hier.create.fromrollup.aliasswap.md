@@ -12,7 +12,6 @@
      
 **:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
  - If the target Hierarchy already exists, then it will be overwritten.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate source dimension  Check for errors before continuing  Validate source Hierarchy  Validate consolidation  Validate Attribute  Check for errors before continuing  Validate target Dimension  Create target dimension Hierarchy ###   Bedrock subprocesses create subset  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

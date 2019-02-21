@@ -9,9 +9,6 @@
  Also, a valid view name (`pView`) and client name (pClient) are mandatory otherwise the process will abort.  
  Additionally, this process must be run by the user publishing the private view; it canot be run by another user.  
  If the view contains private subsets they must also be made public or the view publish will fail.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate Cube  Validate view  No way to check if private view exists except via file system.  
- Could include data directory param and concatenate with user, cube and view to check  if private view exists to handle error in the case that private view does not exist  Check for valid view name, subset publish and overwrite parameters  If NOT overwriting current public view AND view of the same name exists then cause minor error ( major error if not handled )  
- Check for errors before continuing  Publish the view ( and any private subsets ) ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

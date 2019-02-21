@@ -5,8 +5,6 @@
 **Note:**     
  Valid dimension name (`pDim`) is mandatory, otherwise the process will abort.  
  Also the dimension must contain both parent (`pParent`) and leaf (`pEle`) elements, otherwise the  process will abort.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate element  Validate Parent  Check for errors before continuing  Does hierarchy exist?  
- Add the element component to the dimension ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

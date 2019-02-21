@@ -11,7 +11,6 @@
  - Multiple groups can be specified seperated by a delimiter.  
  - If group does not exist then it will be skipped.  
  - If multiple groups are specified and some don't exist and some do, then the ones that do exist will still be deleted.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  If blank delimiter specified then convert to default  If no groups have been specified then terminate process  Check for errors before continuing  Split `pGroup`s into individual groups and delete ###  Don't attempt to delete a blank group  Wildcard search string If the wilcardsearch is *String, below code will get executed  If a delimited list of Groups includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog If the wilcardsearch is String*, below code will get executed  If a delimited list of Groups includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog If the wilcardsearch is *String*, below code will get executed  If a delimited list of Groups includes wildcards then we may have to re-use the subset multiple times  temp subset, therefore no need to destroy in epilog  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

@@ -9,8 +9,6 @@
  Naturally, a valid cube (`pCube`) is mandatory otherwise the process will abort.  
  If cell security has already been set up the TI will abort.  
  The `pDims` parameter must map ALL the dimensions in order in the cube with a 0 or 1.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  If no cube has been specified then terminate process  Check if cell security cube already exists  Check for errors before continuing  Count dimensions in cube ###  Count dimensions mapped in `pDims` ###  Redundant?  
- Check dimension count of dimension map vs. dimensions in cube ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

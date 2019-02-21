@@ -9,7 +9,6 @@
  The TI 1st creates a batch file that will list all the different type of objects seperately and then executes it.  
  In some cases the path to the batch file (in the data directory) must be fully qualified.  
  The batch file is deleted in Epilog.  
- TO DELETE - just included as temp measure so process compiles  TO DELETE - just included as temp measure so process compiles  Global Variables  Constants ### cDebugFile = GetProcessErrorFileDirectory | cProcess | '.' | cTimeStamp | '.' | sRandomInt ;  LogOutput parameters  Build Command ###  If no data directory provided then use current directory  Trim off trailing backslash if present  Check that data directory exists  Create Batch File ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

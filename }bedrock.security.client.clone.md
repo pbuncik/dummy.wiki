@@ -11,7 +11,6 @@
  - Multiple target clients can be specified seperated by a delimiter.  
  - If target client doesn't already exist then Bedrock.Security.Client.Create will be called.  
  - The process has 2 modes REPLACE (default) clears any existing group memberships. ADD only adds new ones.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  If blank delimiter specified then convert to default  If blank mode specified then convert to default  If unsupported mode specified then abort  all is OK  If no source client has been specified then terminate process  If no target clients have been specified then terminate process  Check for errors before continuing  Split pClients into individual Clients and add only if they don't exist ###  loop delimited string of target clients  Don't attempt to add a blank client  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

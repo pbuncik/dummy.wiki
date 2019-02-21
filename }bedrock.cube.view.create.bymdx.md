@@ -8,7 +8,6 @@
 **Note:**     
  Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
  If the MDX does not compile or produces an empty set the process will error.  
-Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate Cube  Validate View  Validate MDX  Validate MDX. Checking Cube name mentioned in MDX  Check for errors before continuing  Create View ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

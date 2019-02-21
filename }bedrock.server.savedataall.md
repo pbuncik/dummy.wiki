@@ -7,7 +7,6 @@
      
 **Note:**     
  Depending on how long since the last data save this could take several seconds if not minutes so schedule if over lunch break.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  LogOutput ###  Save Data ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

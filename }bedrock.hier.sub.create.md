@@ -10,8 +10,6 @@
  - `pLevelTo`: Only elements with a level less than or equal to `pLevelFrom` will be included in the    subset.  
  - `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be    excluded from the subset. Wildcards characters `*` and `?` are accepted.  
  - `pAddToSubset` : If the specified subset already exists then this parameter will control whether    elements will be added to the existing subset (value 1) or a new subset will be created    (value 0).  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate subset  Validate consolidation  Validate attribute  Validate element level parameters  Validate delimiter  Set to default parameter.  
- Validate add to subset  Validate Alias  Check for errors before preparing subset  Prepare subset ### HierarchySubsetDeleteAllElements( `pDim`, sHier, `pSub` );  Set Alias ###  Assign Datasource ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

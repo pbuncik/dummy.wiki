@@ -10,7 +10,6 @@
  Also, a valid dimension name (`pDim`) is mandatory otherwise the process will abort.  
  If data needs to be kept (using `pIncludeData`), data from `pDim` will be summed.  
  Rule can be kept as backup file only or reloaded back.  
- Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate cube  Don't allow system cubes to be modified  Validate dimension  Determine number of dims in source cube & create strings to check and recreate ### Remove any leading +  Check if cube exceeds current max dimenions  Check for errors before continuing   CALLING THE STEP PROCESSES #####  Keep the rule  create clone cube with data Processbreak;  recreate the cube Processbreak;  copy back the data  destroy clone cube  reaload the rule  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
