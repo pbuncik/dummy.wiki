@@ -14,6 +14,6 @@ If a hierarchy is specified, it must be valid otherwise the process will abort.
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pDim`|String||Required: Dimension|
-  |`pHier`|String||Optional: Hierarchy (entire dimension deleted if left blank)|
+  |`pHier`|String||Optional: Hierarchy (entire dimension deleted if = *)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

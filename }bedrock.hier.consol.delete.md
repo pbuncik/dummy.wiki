@@ -17,7 +17,7 @@ The hierarchy (`pHier`) will default to `pDim` if not specified, otherwise it mu
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pDim`|String||Required: dimension name|
   |`pHier`|String||Optional: hierarchy name (if blank then same named hierarchy as dimension is assumed)|
-  |`pEle`|String||Optional: filter on elements (element list separated by delimiter, accepts wildcards (if blank or ALL then all the consolidation elements get deleted))|
+  |`pEle`|String||Optional: filter on elements (element list separated by delimiter, accepts wildcards (if * then all the consolidation elements get deleted))|
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   ## Full Process Dependencies
 [}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  

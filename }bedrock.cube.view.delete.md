@@ -13,7 +13,7 @@ When specifying view names wildcards can be included by using the * character.
 - To specify which cubes to delete views from use the `pCube`s parameter.  
 - To delete views from a single cube only just specify that cube name e.g. Sales.  
 - To delete views from multiple cubes specify each cube name seperated by a delimiter e.g. Sales&Inventory&Cashflow.  
-- To delete views from all cubes then leave `pCube`s parameter blank.  
+- To delete views from all cubes then set `pCube`s as *.  
 - If any invalid cubes are specified they will be skipped but the process will continue to process the other cubes.  
 **Parameter `pView`**.  
 - To specify which views to delete use the `pView`s parameter.  
@@ -38,8 +38,8 @@ When specifying view names wildcards can be included by using the * character.
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pCube`|String||Required: List of Cubes Separated by Delimiter (Blank = All Cubes)|
-  |`pView`|String||Required: List of Views Separated by Delimiter. Wildcards Permitted on View Names.|
+  |`pCube`|String||Required: List of Cubes Separated by Delimiter (For all cubes just the wildcard character alone i.e. *)|
+  |`pView`|String|`}Bedrock*`|Required: List of Views Separated by Delimiter. Wildcards Permitted on View Names.|
   |`pDelim`|String|`&`|Delimiter Character|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

@@ -1,9 +1,9 @@
 ## Description (from docstring)
- This process will assign security to specified object.  
+ This process will assign security to specified object(s) for specified group(s). Both `pGroup` and `pObject` parameters support delimited lists and wildcards.  
     
 **Use Case:**    Intended for develpment or production.  
-1/ Set up initial security assignments.  
-2/ Update security assignments a business needs change.  
+1. Set up initial security assignments.  
+2. Update security assignments a business needs change.  
     
 **Note:**     
 Naturally, group (`pGroup`), object type (``pObject`Type`) and security level (`pSecurityLevel`) are mandatory otherwise the process will abort:  

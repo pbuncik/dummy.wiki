@@ -38,9 +38,9 @@ __Example__:
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Optional: Dimension name (if blank then ALL dimensions )|
-  |`pHier`|String||Optional: Hierarchy name (if blank then ALL hierarchies for the specified dimensions)|
-  |`pSub`|String||Required: Filter on subsets (delimiter separated list of subset names, accepts wildcards)|
+  |`pDim`|String||Optional: Dimension name (if * then ALL dimensions )|
+  |`pHier`|String||Optional: Hierarchy name (if * then ALL hierarchies for the specified dimensions)|
+  |`pSub`|String|`}Bedrock*`|Required: Filter on subsets (delimiter separated list of subset names, accepts wildcards)|
   |`pDelim`|String|`&`|Optional: Delimiter character for subset list (required if pSub parameter is used)|
   |`pMode`|Numeric|`0`|Optional: <=1 destroy subset, 2 delete all elements|
   ## Full Process Dependencies

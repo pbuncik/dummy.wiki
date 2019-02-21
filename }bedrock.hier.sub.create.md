@@ -21,7 +21,7 @@ This process uses a number of parameters to determine what to include in the sub
   |`pAttr`|String||Optional: Attribute (Blank Equals All)|
   |`pAttrValue`|String||Optional: Attribute Value|
   |`pLevelFrom`|Numeric|`0`|Optional: From Element Level|
-  |`pLevelTo`|Numeric|`0`|Optional: To Element Level|
+  |`pLevelTo`|Numeric|`20`|Optional: To Element Level|
   |`pExclusions`|String||Optional: Elements to Exclude From Subset (Separated by Delimiter, Accepts Wild card)|
   |`pDelim`|String|`&`|Optional: Delimiter character|
   |`pAddToSubset`|Numeric|`0`|Optional: Add to Subset if it Already Exists (0=No 1=Yes)|

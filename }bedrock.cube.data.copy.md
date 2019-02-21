@@ -27,7 +27,7 @@ All other parameters may be left as is but be sure to use them appropriately whe
   |`pDimDelim`|String|`&`|REQUIRED: Delimiter for start of Dimension/Element set|
   |`pEleStartDelim`|String|`:`|REQUIRED: Delimiter for start of element list|
   |`pEleDelim`|String|`+`|REQUIRED: Delimiter between elements|
-  |`pFactor`|String|`1`|OPTIONAL: Multiply source value by factor (1 keeps the value as is). To modify existing values make the target element the same as the source with pZeroTarget = 0|
+  |`pFactor`|Numeric|`1`|OPTIONAL: Multiply source value by factor (1 keeps the value as is). To modify existing values make the target element the same as the source with pZeroTarget = 0|
   |`pSuppressRules`|Numeric|`1`|OPTIONAL: Suppress Rules (Skip = 1)|
   |`pCumulate`|Numeric|`0`|OPTIONAL: 1 = Add source to existing value in target (if zero out target = 0 False). 0 = Replace target with source.|
   |`pZeroTarget`|Numeric|`1`|OPTIONAL: Zero out Target Element PRIOR to Copy? (Boolean 1=True)|

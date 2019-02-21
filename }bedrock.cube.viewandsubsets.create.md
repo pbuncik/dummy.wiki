@@ -16,7 +16,7 @@ Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will a
   |`pCube`|String||Required: Cube name|
   |`pView`|String||Optional: View (will default to pSubset if left blank)|
   |`pSub`|String||Optional: Subset (will default to pView if left blank)|
-  |`pDim`|String||Optional: Dimension(s) to create empty processing subsets for (separated by delimiter)|
+  |`pDim`|String|`*`|Optional: Dimension(s) to create empty processing subsets for (separated by delimiter), * = all|
   |`pDelim`|String|`&`|Optional: List Delimiter|
   |`pSuppressZero`|Numeric|`1`|Optional: Suppress Zeros (Boolean Yes = 1)|
   |`pSuppressConsol`|Numeric|`1`|Optional: Suppress Calcs (Boolean Yes = 1)|

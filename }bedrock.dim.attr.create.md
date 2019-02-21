@@ -16,7 +16,7 @@ Known limitation: This process can insert multiple attributes to multiple dimens
   |`pDim`|String||Required: dimension name, parameter accepts delimited list and wildcards|
   |`pAttr`|String||Required: attribute name, parameter accepts delimited list (separate with delimiter for multiple item e.g. Type&Active )|
   |`pPrevAttr`|String||Optional: insert position (previous attribute) (Defaults to blank)|
-  |`pAttrType`|String|`S`|Optional: attribute type (e.g. A, S or N. If blank then assumed to be type=string)|
+  |`pAttrType`|String||Optional: attribute type (e.g. A, S or N. If blank then assumed to be type=string)|
   |`pDelim`|String|`&`|Optional: delimiter character for attribute list. (Defaults to & if blank)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

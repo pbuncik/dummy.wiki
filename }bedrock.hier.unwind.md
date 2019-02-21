@@ -15,6 +15,6 @@ A blank `pConsol` parameter will process ALL C level items in the given hierarch
   |`pDim`|String||Required: Target Dimension|
   |`pHier`|String||Optional: Target Hierarchy (will use default is left blank)|
   |`pConsol`|String||Optional: Target Consolidation (blank will unwind ALL)|
-  |`pRecursive`|Numeric|`1`|Required: Boolean: 1 = True (break from node down not just direct children)|
+  |`pRecursive`|Numeric|`0`|Required: Boolean: 1 = True (break from node down not just direct children)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

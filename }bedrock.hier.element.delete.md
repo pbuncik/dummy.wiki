@@ -12,7 +12,7 @@ Valid dimension name (`pDim`) otherwise the process will abort.
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pDim`|String||Required: dimension name|
   |`pHier`|String||Optional: hierarchy name (if blank then same named hierarchy as dimension is assumed)|
-  |`pEle`|String||Optional: filter on elements (delimiter separated list of elements, accepts wildcards (if blank or ALL then all the elements in hierarchy get deleted))|
+  |`pEle`|String||Optional: filter on elements (delimiter separated list of elements, accepts wildcards (if = *, then all the elements in hierarchy get deleted))|
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   ## Full Process Dependencies
 [}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  

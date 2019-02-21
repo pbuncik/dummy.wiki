@@ -13,7 +13,7 @@ Valid dimension name (`pDim`) and element list are mandatory, otherwise the proc
   |`pDim`|String||Required: dimension name|
   |`pHier`|String||Optional: hierarchy (default value same named hierarchy as dimension)|
   |`pEle`|String||Required: element name|
-  |`pEleType`|String|`N`|Optional: element type N S C (default value N)|
+  |`pEleType`|String||Optional: element type N S C (default value N)|
   |`pInsertionPoint`|String||Optional: insertion point (default value blank)|
   |`pDelim`|String|`&`|Optional: delimiter character for element list. Defaults to & if blank|
   ## Full Process Dependencies
