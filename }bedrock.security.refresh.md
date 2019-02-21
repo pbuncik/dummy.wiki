@@ -1,12 +1,14 @@
 ## Description (from docstring)
+   
  This process refreshes TM1 security.  
-    
+     
 **Use Case:**    Intended for development or production.  
-1/ Refresh security after new clients or security groups are added.  
-2/ If security cubes have rules and they had to be changed.  
-    
+ 1. Refresh security after new clients or security groups are added.  
+ 2. If security cubes have rules and they had to be changed.  
+     
 **Note:**     
-This can be a time consuming process and may need to be run overnight.  
+ This can be a time consuming process and may need to be run overnight.  
+Global Variables  Constants ###  LogOutput parameters  Refresh Security ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

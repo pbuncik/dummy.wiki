@@ -1,10 +1,12 @@
 ## Description (from docstring)
- This process will create a static subset in a Hierarchy of target Dimension based on a list of supplied elements.  
-    
+   
+ This process will create a static subset in a Hierarchy of target Dimension based on a list of  supplied elements.  
+     
 **Note:**     
-- `pAddToSubset`: If the specified subset already exists then this parameter will control whether elements will be added to the existing subset (value 1) or a new subset will be created (value 0).  
-    
+ - `pAddToSubset`: If the specified subset already exists then this parameter will control whether elements will                  be added to the existing subset (value 1) or a new subset will be created (value 0).  
+     
 **:warning:Caution:** Process doesn't accept wildcards in element names.  
+ Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate dimension  Validate Hierarchy  Validate subset  Validate elements  Validate delimiter  Validate add to subset  Validate Alias  Prepare subset ###  Assign Alias to subset  Insert elements ###  Split filter into seperate dimensions  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

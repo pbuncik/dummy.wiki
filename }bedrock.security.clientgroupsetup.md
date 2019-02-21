@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process will create a client with full setup  
+ This process will create a client with full setup  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

@@ -1,15 +1,18 @@
 ## Description (from docstring)
+   
  This process will clone the source dimension Hierarchy.  
-    
+     
 **Use Case:**    Mostly in Development.  
-1/ Create a duplicate of an existing hierarchy for testing.  
-    
+ 1. Create a duplicate of an existing hierarchy for testing.  
+     
 **Note:**     
-Valid source dimension name (`pSrcDim`) and target dimension (`pTgtDim`) names are mandatory otherwise the process will abort.  
-Valid source hierarchy name (`pSrcHier`) is mandatory otherwise the process will abort.  
-    
-**:warning:Caution:** - Target hierarchy cannot be `Leaves`.  
-- If the target dimension Hierarchy exists then it will be overwritten.  
+ Valid source dimension name (`pSrcDim`) and target dimension (`pTgtDim`) names are mandatory otherwise the process will abort.  
+ Valid source hierarchy name (`pSrcHier`) is mandatory otherwise the process will abort.  
+     
+**:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
+ - If the target dimension Hierarchy exists then it will be overwritten.  
+ Global Varaibales ###  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate Source dimension  Validate Source hierarchy  Validate Target dimension  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate target hierarchy  Check for errors before continuing  Create target dimension Hierarchy ### Do nothing  Set the target Sort Order ###  Build Source Subset ###  Assign Data Source ###  Replicate Attributes ###      
+**Note:**    DType on Attr dim returns "AS", "AN" or "AA" need to strip off leading "A"  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

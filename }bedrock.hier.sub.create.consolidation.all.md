@@ -1,11 +1,13 @@
 ## Description (from docstring)
- This process will create a static subset in a Hierarchy of target Dimension that consists of all descendants of a specified consolidated element, including consolidated elements.  
-    
+   
+ This process will create a static subset in a Hierarchy of target Dimension that consists of  all descendants of a specified consolidated element, including consolidated elements.  
+     
 **Note:**     
-- `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be excluded from the subset. Wildcards characters `*` and `?` are accepted.  
-- `pAddToSubset` : If the specified subset already exists then this parameter will control whether elements will be added to the existing subset (value 1) or a new subset will be created (value 0).  
-    
+ - `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be    excluded from the subset. Wildcards characters `*` and `?` are accepted.  
+ - `pAddToSubset` : If the specified subset already exists then this parameter will control whether    elements will be added to the existing subset (value 1) or a new subset will be created    (value 0).  
+     
 **:warning:Caution:** Number of consolidated levels that are processed is limited to maximum of 99.  
+Global Variables  Constants ###  LogOutput parameters  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

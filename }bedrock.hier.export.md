@@ -1,22 +1,24 @@
 ## Description (from docstring)
- This process will Export all Dimension elements in a Hierarchy to a File. Export file maintains all data that can be used to completely reconstruct the dimension. Custom record delimiter (specified by a character or its ASCII code) can be used.  
-__Format of the file:__ - 1st line: File metadata contains summary information about the dimension, hierarchy, number of elements and date/time when file was generated.  
-- 2nd line: Source dimension and hierarchy.  
-- 3rd line: Dimension sort order.  
-- 4th and 5th line: Reserved for future development.  
-- 6th line: Header for elements export.  
-- 7th line and forth: Elements export data.  
-    
+   
+ This process will Export all Dimension elements in a Hierarchy to a File. Export file maintains  all data that can be used to completely reconstruct the dimension. Custom record delimiter  (specified by a character or its ASCII code) can be used.  
+ __Format of the file:__  - 1st line: File metadata contains summary information about the dimension, hierarchy, number of    elements and date/time when file was generated.  
+ - 2nd line: Source dimension and hierarchy.  
+ - 3rd line: Dimension sort order.  
+ - 4th and 5th line: Reserved for future development.  
+ - 6th line: Header for elements export.  
+ - 7th line and forth: Elements export data.  
+     
 **Use Case:**     
-1. Backup of dimension before changes in productive environment.  
-2. Quick replication of a large dimension.  
-    
+ 1. Backup of dimension before changes in productive environment.  
+ 2. Quick replication of a large dimension.  
+     
 **Note:**     
-Valid dimension name (`pDim`), inclusion of header (`pTitleRecord`) and legacy export format (`pLegacy`)  
-are mandatory otherwise the process will abort.  
-If needed, custom delimiter might be used by specifying parameter `pDelim` value as either exactly one character or as a 3-digit (decimal) ASCII code. For example to use TAB as a delimiter, use 009.  
-    
-**:warning:Caution:** Process was redesigned in Bedrock4 but is able to process dimension extracts from prior versions of Bedrock in legacy mode (`pLegacy` = 1).  
+ Valid dimension name (`pDim`), inclusion of header (`pTitleRecord`) and legacy export format (`pLegacy`)  
+ are mandatory otherwise the process will abort.  
+ If needed, custom delimiter might be used by specifying parameter `pDelim` value as either exactly one  character or as a 3-digit (decimal) ASCII code. For example to use TAB as a delimiter, use 009.  
+     
+**:warning:Caution:** Process was redesigned in Bedrock4 but is able to process dimension extracts from prior  versions of Bedrock in legacy mode (`pLegacy` = 1).  
+ Global Variables  Constants ###  LogOutput parameters  Initialise ###  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate dimension  Validate Hierarchy  Validate export path  Validate export filename  No file extension specified  Validate file delimiter & quote character  If length of `pDelim`iter is exactly 3 chars and each of them is decimal digit, then the `pDelim`iter is entered as ASCII code  Construct full export filename including path  Check for errors before continuing  Assign Data Source ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

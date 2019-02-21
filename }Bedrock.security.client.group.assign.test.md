@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process will assign Client and Group Security  
+ This process will assign Client and Group Security  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

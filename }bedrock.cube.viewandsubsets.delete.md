@@ -1,5 +1,5 @@
 ## Description (from docstring)
-Global Variables Constants ### LogOutput parameters Validate Parameters ### Validate Paramters ## Validate `pView` Validate `pSub`set Check for errors before continuing Clean up view Clean up subsets  
+Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate Paramters ##  Validate `pView`  Validate `pSub`set  Check for errors before continuing  Clean up view  Clean up subsets  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

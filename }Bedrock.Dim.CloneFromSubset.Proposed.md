@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process will clone the source dimension If the target dimension already exists then it will be overwritten  
+ This process will clone the source dimension  If the target dimension already exists then it will be overwritten  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

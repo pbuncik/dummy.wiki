@@ -1,5 +1,5 @@
 ## Description (from remarks)
-Process will prepare static MDX subset based on source dimension and then it will replicate it in target dimension statically Strict mode checks if element from source subset exists in target dimension  
+ Process will prepare static MDX subset based on source dimension and then it will replicate it in target dimension statically  Strict mode checks if element from source subset exists in target dimension  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

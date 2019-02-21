@@ -1,16 +1,19 @@
 ## Description (from docstring)
+   
  This process will make a copy of an existing dimension subset, creating it as a new dimension hierarchy.  
-    
+     
 **Use Case:**    Intended for Development but could be used in production too.  
-1/ Create a new hierarchy for testing.  
-2/ Create a new hierarchy to reflect new business needs.  
-    
+ 1. Create a new hierarchy for testing.  
+ 2. Create a new hierarchy to reflect new business needs.  
+     
 **Note:**     
-Valid source dimension name (`pSrcDim`) and source subset (`pSubset`) are mandatory, otherwise the process will abort.  
-If a source hierarchy name (`pSrcHier`) is specified, it needs to be valid, otherwise the process will abort.  
-    
-**:warning:Caution:** - Target hierarchy cannot be `Leaves`.  
-- If the target Hierarchy already exists, then it will be overwritten.  
+ Valid source dimension name (`pSrcDim`) and source subset (`pSubset`) are mandatory, otherwise the process will abort.  
+ If a source hierarchy name (`pSrcHier`) is specified, it needs to be valid, otherwise the process will abort.  
+     
+**:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
+ - If the target Hierarchy already exists, then it will be overwritten.  
+ Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate source dimension  Check for errors before continuing  Validate source Hierarchy  Validate Source Subset  Check for errors before continuing  Validate target Dimension  Create target dimension Hierarchy ### Do nothing  Assign Data Source ###  Set Descendent attribute value  Replicate Attributes ###      
+**Note:**    DType on Attr dim returns "AS", "AN" or "AA" need to strip off leading "A"  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

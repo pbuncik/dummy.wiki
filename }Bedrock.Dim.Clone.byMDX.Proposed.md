@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process will clone the source dimension based on MDX expression supplied.  
+ This process will clone the source dimension based on MDX expression supplied.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

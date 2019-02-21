@@ -1,13 +1,15 @@
 ## Description (from docstring)
+   
  This process will create Attributes of the dimension from a file.  
-    
+     
 **Use Case:**    Intended for development/prototyping.  
-1/ Add multiple dimension attributes of different types.  
-    
+1. Add multiple dimension attributes of different types.  
+     
 **Note:**     
-The file format is as per the dimension export file applied to an }ElementsAttributes dimension.  
-Naturally, a valid diension name (`pDim`) is mandatory otherwise the process will abort.  
-Also, valid path (`pSrcDir`) & file name (`pSrcFile`) are mandatory otherwise the process will abort.  
+ The file format is as per the dimension export file applied to an }ElementsAttributes dimension.  
+ Naturally, a valid diension name (`pDim`) is mandatory otherwise the process will abort.  
+ Also, valid path (`pSrcDir`) & file name (`pSrcFile`) are mandatory otherwise the process will abort.  
+ Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate source dir  Validate source file  Validate dimension  Validate file delimiter & quote character  If length of `pDelim`iter is exactly 3 chars and each of them is decimal digit, then the `pDelim`iter is entered as ASCII code  Check for errors before continuing  Assign Datasource ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

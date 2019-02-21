@@ -1,9 +1,11 @@
 ## Description (from docstring)
- This process will create a static subset in a Hierarchy of target Dimension that consists of all leaf descendants of a specified consolidated element.  
-    
+   
+ This process will create a static subset in a Hierarchy of target Dimension that consists of  all leaf descendants of a specified consolidated element.  
+     
 **Note:**     
-- `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be excluded from the subset. Wildcards characters `*` and `?` are accepted.  
-- `pAddToSubset` : If the specified subset already exists then this parameter will control whether elements will be added to the existing subset (value 1) or a new subset will be created (value 0).  
+ - `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be    excluded from the subset. Wildcards characters `*` and `?` are accepted.  
+ - `pAddToSubset` : If the specified subset already exists then this parameter will control whether    elements will be added to the existing subset (value 1) or a new subset will be created    (value 0).  
+Global Variables  Constants ###  LogOutput parameters  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

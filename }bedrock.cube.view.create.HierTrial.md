@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process automatically creates a view that can be used for exporting, copying and zeroing out numbers.  
+ This process automatically creates a view that can be used for exporting, copying and zeroing out numbers.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

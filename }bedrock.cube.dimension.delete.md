@@ -1,14 +1,16 @@
 ## Description (from docstring)
+   
  This TI deletes a dimension from a cube that has already been built with the ability to preserve data.  
-    
+     
 **Use Case:**    Intended for development/prototyping.  
-1/ Rebuild existing cube with the removal of one dimension without losing all the data.  
-    
+ 1. Rebuild existing cube with the removal of one dimension without losing all the data.  
+     
 **Note:**     
-Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
-Also, a valid dimension name (`pDim`) is mandatory otherwise the process will abort.  
-If data needs to be kept (using `pIncludeData`), data from `pDim` will be summed.  
-Rule can be kept as backup file only or reloaded back.  
+ Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
+ Also, a valid dimension name (`pDim`) is mandatory otherwise the process will abort.  
+ If data needs to be kept (using `pIncludeData`), data from `pDim` will be summed.  
+ Rule can be kept as backup file only or reloaded back.  
+ Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate cube  Don't allow system cubes to be modified  Validate dimension  Determine number of dims in source cube & create strings to check and recreate ### Remove any leading +  Check if cube exceeds current max dimenions  Check for errors before continuing   CALLING THE STEP PROCESSES #####  Keep the rule  create clone cube with data Processbreak;  recreate the cube Processbreak;  copy back the data  destroy clone cube  reaload the rule  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

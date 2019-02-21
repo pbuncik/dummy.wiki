@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process will assign security to specified object  
+ This process will assign security to specified object  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

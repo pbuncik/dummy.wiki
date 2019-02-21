@@ -1,5 +1,5 @@
 ## Description (from remarks)
-This process will delete clients  
+ This process will delete clients  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

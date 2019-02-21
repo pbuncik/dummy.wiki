@@ -1,13 +1,14 @@
 ## Description (from docstring)
-This process will Create a dynamic view from an MDX expression that evaluates to a non-empty set in the specified dimension.  
-    
+ This process will Create a dynamic view from an MDX expression that evaluates to a non-empty set in the specified dimension.  
+     
 **Use Case:**    Intended for development/prototyping or production.  
-1/ Create a view to zero out data.  
-2/ Create a view to use as a source for exporting or copying.  
-    
+ 1. Create a view to zero out data.  
+ 2. Create a view to use as a source for exporting or copying.  
+     
 **Note:**     
-Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
-If the MDX does not compile or produces an empty set the process will error.  
+ Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
+ If the MDX does not compile or produces an empty set the process will error.  
+Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  Validate Cube  Validate View  Validate MDX  Validate MDX. Checking Cube name mentioned in MDX  Check for errors before continuing  Create View ###  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

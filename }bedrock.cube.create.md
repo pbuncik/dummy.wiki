@@ -1,17 +1,20 @@
 ## Description (from docstring)
+   
  This process automatically creates a cube based on a delimited string of dimension names.  
-    
+     
 **Use Case:**    Intended for development/prototyping.  
-1/ This can be used to quickly create a cube for a demo or development.  
-    
+ 1. This can be used to quickly create a cube for a demo or development.  
+     
 **Note:**     
-The `pDims` parameter contains the dimenson list and is mandatory.  
-The format of the `pDims` parameter is as follows for delimiter of '&' (e.g. Dim1 & Dim2 & Dim3 ).  
-Spaces are ignored so use them to make your filter more readable.  
-The order of the dimension list specifies the initial index order of dimensions in the cube.  
-`pRecreate` is an optional parameter for creating new cubes:  
-- If a cube already exists and `pRecreate` is set to 0 then the process will abort.  
-- If a cube already exists and `pRecreate` is set to 1 then the process will destroy the old cube and recreate with the specified dimensionality.  
+ The `pDims` parameter contains the dimenson list and is mandatory.  
+ The format of the `pDims` parameter is as follows for delimiter of '&' (e.g. Dim1 & Dim2 & Dim3 ).  
+ Spaces are ignored so use them to make your filter more readable.  
+ The order of the dimension list specifies the initial index order of dimensions in the cube.  
+ `pRecreate` is an optional parameter for creating new cubes:  
+ - If a cube already exists and `pRecreate` is set to 0 then the process will abort.  
+ - If a cube already exists and `pRecreate` is set to 1 then the process will destroy the old cube and recreate with the specified dimensionality.  
+Global Variables  Constants ###  LogOutput parameters  Validate the Cube parameter  If specified cube exists and recreate option not set to true then terminate process  Check the delimiter  Check the dimension list can't be empty  Check the dimension list must contain delimiter  Initialise the dimension vaiables ###  Split delimited dimension list and count number of dimensions ###  sDim recognized as a dimension, increment the dim counter and set the dim name variable (how we wish Expand worked on the LHS of = ...)  
+ sDim not recognized as valid dimension  Create the cube ###  Check for errors before continuing  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

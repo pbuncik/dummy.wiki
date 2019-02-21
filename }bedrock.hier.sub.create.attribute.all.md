@@ -1,11 +1,13 @@
 ## Description (from docstring)
- This process will create a static subset in Hierarchy of a Dimension that consists of all elements with `pAttr` attribute value equivalent to `pAttr`Value.  
-    
+   
+ This process will create a static subset in Hierarchy of a Dimension that consists of all  elements with `pAttr` attribute value equivalent to `pAttr`Value.  
+     
 **Note:**     
-This process uses a modification parameters to determine what to include in the subset:  
-- `pAttr`: If specified, only elements that have a value equivalent to `pAttr`Value will be included in the subset. If blank, this filter will be ignored.  
-- `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be excluded from the subset. Wildcards characters `*` and `?` are accepted.  
-- `pAddToSubset`: If the specified subset already exists then this parameter will control whether elements will be added to the existing subset (value 1) or a new subset will be created (value 0).  
+ This process uses a modification parameters to determine what to include in the subset:  
+ - `pAttr`: If specified, only elements that have a value equivalent to `pAttr`Value will be included           in the subset. If blank, this filter will be ignored.  
+ - `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be                 excluded from the subset. Wildcards characters `*` and `?` are accepted.  
+ - `pAddToSubset`: If the specified subset already exists then this parameter will control whether elements will                  be added to the existing subset (value 1) or a new subset will be created (value 0).  
+ Global Variables  Constants ###  LogOutput parameters  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

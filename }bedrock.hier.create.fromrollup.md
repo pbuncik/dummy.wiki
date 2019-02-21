@@ -1,16 +1,18 @@
 ## Description (from docstring)
+   
  This process will make an aternative hierarchy from a consolidated element and its children in default hierarchy.  
-    
+     
 **Use Case:**    Intended for Development but could be used in production too.  
-1/ Create a new hierarchy for testing.  
-2/ Create a new hierarchy to reflect new business needs.  
-    
+ 1. Create a new hierarchy for testing.  
+ 2. Create a new hierarchy to reflect new business needs.  
+     
 **Note:**     
-Valid source dimension name (`pSrcDim`) and source subset (pSubset) are mandatory, otherwise the process will abort.  
-If a source hierarchy name (`pSrcHier`) is specified, it needs to be valid, otherwise the process will abort.  
-    
-**:warning:Caution:** - Target hierarchy cannot be `Leaves`.  
-- If the target Hierarchy already exists, then it will be overwritten.  
+ Valid source dimension name (`pSrcDim`) and source subset (pSubset) are mandatory, otherwise the process will abort.  
+ If a source hierarchy name (`pSrcHier`) is specified, it needs to be valid, otherwise the process will abort.  
+     
+**:warning:Caution:**  - Target hierarchy cannot be `Leaves`.  
+ - If the target Hierarchy already exists, then it will be overwritten.  
+ Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  A hierarchy has been passed as dimension. Handle the input error by splitting dim:hier into dimension & hierarchy  Validate source dimension  Check for errors before continuing  Validate source Hierarchy  Validate consolidation  Check for errors before continuing  Validate target Dimension  Create target dimension Hierarchy ###   Bedrock subprocesses create subset  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

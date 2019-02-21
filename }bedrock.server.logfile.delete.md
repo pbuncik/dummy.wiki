@@ -1,11 +1,12 @@
 ## Description (from docstring)
+   
  This process will deletes the log files, csv file, debug files which are 'x' days old.  
-    
+     
 **Use Case:**    Intended for production.  
-1/ Process cleans up old files to save space on hard disk.  
-    
+ 1. Process cleans up old files to save space on hard disk.  
+     
 **Note:**     
-The target directory (`pTgtDir`) will default to setting in TM1 configuration file if left blank.  
+ The target directory (`pTgtDir`) will default to setting in TM1 configuration file if left blank.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

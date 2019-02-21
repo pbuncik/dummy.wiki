@@ -1,13 +1,16 @@
 ## Description (from docstring)
+   
  This process deletes cube(s).  
-    
+     
 **Use Case:**    Intended for cleaning up after development/prototyping.  
-1\ Delete all cubes not needed after Go Live.  
-    
+ 1\ Delete all cubes not needed after Go Live.  
+     
 **Note:**     
-A list of cubes can be specified and/or wild cards can be used.  
-Naturally valid cube name(s) must be specified otherwsie the process will abort.  
-By default (`pCtrlObj`) the process will not delete control cubes (i.e. attributes, security etc).  
+ A list of cubes can be specified and/or wild cards can be used.  
+ Naturally valid cube name(s) must be specified otherwsie the process will abort.  
+ By default (`pCtrlObj`) the process will not delete control cubes (i.e. attributes, security etc).  
+Global Variables  Constants ###  LogOutput parameters  Validate Parameters ###  If blank delimiter specified then convert to default  If no cubes have been specified then terminate process ProcessError();  Split parameter into individual cubes and delete ###  Check if a wildcard has been used to specify the Cube name.  
+ If it hasn't then just delete the Cube if it exists  If it has then search the relevant Cube folder to find the matches  Wildcard search string  Find all Cubes that match search string  Trim .cub off the filename  Destroy Cube  End Prolog ###  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
