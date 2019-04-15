@@ -1,10 +1,10 @@
-## Description (from docstring)
+## Description
    
  This process will add consolidated element `pTgtConsol` in the dimension hierarchy.  
      
 **Use Case:**    Intended for Development but could be used in production too.  
- 1. Create a new hierarchy for testing.  
- 2. Create a new hierarchy to reflect new business needs.  
+1. Create a new hierarchy for testing.  
+2. Create a new hierarchy to reflect new business needs.  
      
 **Note:**     
  If source parent element (`pSrcConsol`) is defined then all its leaf elements will be copied to target  parent element consolidation. Otherwise all leaf elements in the dimension hierarchy will be  added into target parent element consolidation.  

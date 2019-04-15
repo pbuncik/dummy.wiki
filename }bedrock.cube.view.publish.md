@@ -1,14 +1,15 @@
-## Description (from docstring)
+## Description
+   
  This process converts a private view to a public view for the named client.  
-     
+      
 **Use Case:**    Intended for development/prototyping or production.  
-1. Make private view public to enable public consumption.  
-     
+ 1. Make private view public to enable public consumption.  
+      
 **Note:**     
- Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
- Also, a valid view name (`pView`) and client name (pClient) are mandatory otherwise the process will abort.  
- Additionally, this process must be run by the user publishing the private view; it canot be run by another user.  
- If the view contains private subsets they must also be made public or the view publish will fail.  
+ * A valid cube name `pCube` is mandatory otherwise the process will abort.  
+ * Also, a valid view name `pView` is mandatory otherwise the process will abort.  
+ * This process must be run by the user owning the private view; it canot be run by another user.  
+ * If the view contains private subsets they must also be made public or the view publish will fail.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

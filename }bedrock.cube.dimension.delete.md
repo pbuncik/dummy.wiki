@@ -1,9 +1,9 @@
-## Description (from docstring)
+## Description
    
  This TI deletes a dimension from a cube that has already been built with the ability to preserve data.  
      
 **Use Case:**    Intended for development/prototyping.  
- 1. Rebuild existing cube with the removal of one dimension without losing all the data.  
+1. Rebuild existing cube with the removal of one dimension without losing all the data.  
      
 **Note:**     
  Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  
@@ -20,7 +20,7 @@
   |`pIncludeData`|Numeric|`1`|Required: If 1 then data is kept (copied through clone cube)|
   |`pIncludeRules`|Numeric|`2`|Required: Unload and reload the rule (0 = do not keep the rule, 1 = unload the rule, 2 = unload the rule and reload on new cube)|
   |`pCtrlObj`|Numeric|`0`|Required: Allow overwrite control cubes|
-  |`pDestroyTempObj`|Numeric|`1`|Required: Delete the clone cube (1 = delete, 0 = not delete)|
+  |`pTemp`|Numeric|`1`|Required: Delete the clone cube (1 = delete, 0 = not delete)|
   ## Full Process Dependencies
 [}bedrock.cube.clone](}bedrock.cube.clone)  
 [}bedrock.cube.create](}bedrock.cube.create)  
@@ -29,4 +29,6 @@
 [}bedrock.cube.delete](}bedrock.cube.delete)  
 [}bedrock.cube.rule.manage](}bedrock.cube.rule.manage)  
 [}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  
+[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
+[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
+[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  

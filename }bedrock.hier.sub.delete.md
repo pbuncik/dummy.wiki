@@ -1,11 +1,11 @@
-## Description (from docstring)
+## Description
    
  This process deletes public subsets from selected dimension and hierarchies. Dimensions, hierarchies  and subsets can be specified as a delimited list. Wildcards are accepted as `*` and `?` characters.  
      
 **Note:**     
  - `pDim`: To specify which dimensions to delete subsets from use the `pDim` parameter.  
    - To delete subsets from a single dimension only just specify that dimension name e.g. `Product`.  
-   - To delete subsets from multiple dimensions specify each dimension name seperated by a delimiter      e.g. `Product & Customer & Account`.  
+   - To delete subsets from multiple dimensions specify each dimension name separated by a delimiter      e.g. `Product & Customer & Account`.  
    - To delete subsets from all dimensions then leave `pDim` parameter blank or supply `ALL`.  
    - If any invalid dimensions are specified they will be skipped but the process will continue to      process the other dimensions.  
    - When specifying dimension names wildcards are permitted and all dimensions that match the      wildcard search string will be searched - for syntax see below `pSub` parameter.  
@@ -16,7 +16,7 @@
  - `pSub`: To specify which subsets to delete use the `pSub` parameter.  
    - This parameter must be specified, a blank value will cause the process to terminate.  
    - To delete a single subset only just specify that subset name e.g. `SmallProducts`.  
-   - To delete multiple subsets specify each subset name seperated by a delimiter      e.g. `SmallProducts & LargeProducts`.  
+   - To delete multiple subsets specify each subset name separated by a delimiter      e.g. `SmallProducts & LargeProducts`.  
  - `pDelim`: The delimiter is used when specifying multiple dimensions and/or multiple subsets.  
    - The default delimiter is `&`.  
    - Any delimiter can be used by specifying a value for `pDelim`.  
@@ -31,7 +31,7 @@
      - To delete all subsets that __end__ in a specific string use a leading `*` e.g. `*Bedrock`.  
      - To delete all subsets that __contain__ a specific string use leading and trailing `*`'s e.g. `*Bedrock*`.  
      - To delete a single specific subset only don't use `*`'s at all e.g. `Bedrock`.  
-     - To specify multiple search stings list them all seperated by a delimiter e.g. `Bedrock* & *Temp & *Test*`.  
+     - To specify multiple search stings list them all separated by a delimiter e.g. `Bedrock* & *Temp & *Test*`.  
      - Similarly you can use `?` as wildcard specifying one character - usage is similar as above specified examples for `*`.  
      - Specific subset names and wildcard based names can both be used together e.g. `SalesByProduct;Bedrock*`  
 ## Process Parameters

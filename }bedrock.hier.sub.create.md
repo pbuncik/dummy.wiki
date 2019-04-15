@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will create a static subset in a Hierarchy of target Dimension.  
      
@@ -8,7 +8,7 @@
  - `pAttr`: If specified, only elements that have a value equivalent to `pAttr`Value will be included    in the subset. If blank, this filter will be ignored.  
  - `pLevelFrom`: Only elements with a level greater than or equal to `pLevelFrom` will be included in    the subset.  
  - `pLevelTo`: Only elements with a level less than or equal to `pLevelFrom` will be included in the    subset.  
- - `pExclusions`: If `pExclusions` is specified then the elements (seperated by a delimiter) will be    excluded from the subset. Wildcards characters `*` and `?` are accepted.  
+ - `pExclusions`: If `pExclusions` is specified then the elements (separated by a delimiter) will be    excluded from the subset. Wildcards characters `*` and `?` are accepted.  
  - `pAddToSubset` : If the specified subset already exists then this parameter will control whether    elements will be added to the existing subset (value 1) or a new subset will be created    (value 0).  
 ## Process Parameters
   
@@ -27,8 +27,7 @@
   |`pDelim`|String|`&`|Optional: Delimiter character|
   |`pAddToSubset`|Numeric|`0`|Optional: Add to Subset if it Already Exists (0=No 1=Yes)|
   |`pAlias`|String||Optional: Set Alias for Subset|
-  |`pTemp`|Numeric|`0`|Optional: Make Subset Temporary (1=Temporary)|
+  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-[}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  
 [}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
 [}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  

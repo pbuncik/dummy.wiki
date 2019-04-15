@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will delete all consolidated elements with no children in the target Hierarchy.  
      

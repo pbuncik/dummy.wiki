@@ -1,9 +1,9 @@
-## Description (from docstring)
+## Description
    
  This process will list all files and processes in the data directory as text file output in the data directory itself.  
      
 **Use Case:**    Intended for production.  
- 1. Obtain a listing of files in any folder.  
+1. Obtain a listing of files in any folder.  
      
 **Note:**     
  The TI 1st creates a batch file that will list all the different type of objects seperately and then executes it.  

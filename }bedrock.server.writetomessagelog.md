@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will write a Message into the TM1 server Message Log.  
 ## Process Parameters

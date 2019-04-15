@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process reprocesses feeders when consolidated totals are not adding up.  
      

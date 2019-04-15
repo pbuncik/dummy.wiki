@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will Add or Remove Element from a Consolidation in a Hierarchy.  
      

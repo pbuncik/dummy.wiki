@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process deletes cube(s).  
      
@@ -7,7 +7,7 @@
      
 **Note:**     
  A list of cubes can be specified and/or wild cards can be used.  
- Naturally valid cube name(s) must be specified otherwsie the process will abort.  
+ Naturally valid cube name(s) must be specified otherwise the process will abort.  
  By default (`pCtrlObj`) the process will not delete control cubes (i.e. attributes, security etc).  
 ## Process Parameters
   

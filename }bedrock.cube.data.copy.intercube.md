@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This is the process used to copy data from a source cube to a different target cube.  
      
@@ -19,6 +19,8 @@
  The dimension name is specified as the first member of the delimited string of elements.  
  If consolidations are skipped the N level children of any consolidated filter elements will be used.  
  Spaces are ignored so use them to make your filter more readable.  
+ If using the `pFilter`Parallel parameter the **single dimension** used as the "parallelization slicer" cannot appear in  the `pFilter` parameters.  
+ When using parallelization via the *RunProcess* function the elements listed in `pFilter`Parallel will be split one_at_a_time  and passed to a recursive call of the process being added to `pFilter`.  
  An example:  
  To copy the 2011 Actual Sales data from the Sales cube to the General Ledger cube,  
  set `pFilter` to Year: 2011 & Version: Actual.  
@@ -34,21 +36,26 @@
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pSrcCube`|String|`Source`|REQUIRED: Cube data is being copied from|
-  |`pFilter`|String|`State: Victoria + Queensland & Source Measure: Revenue`|OPTIONAL: Filter on source cube in format Year: 2006 + 2007 & Scenario: Actual + Budget. Blank for whole cube|
-  |`pTgtCube`|String|`Target`|REQUIRED: Name of cube to copy the values to|
-  |`pMappingToNewDims`|String|`Company: ACME`|REQUIRED IF TARGET HAS DIMS NOT IN SOURCE: DimX:InputElementForDimX & DimY:InputElementForDimY (specify an N level element for each new dim)|
+  |`pSrcCube`|String||REQUIRED: Cube data is being copied from|
+  |`pFilter`|String||OPTIONAL: Filter on source cube in format Year: 2006 + 2007 & Scenario: Actual + Budget. Blank for whole cube|
+  |`pFilterParallel`|String||OPTIONAL: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
+  |`pParallelThreads`|Numeric|`2`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
+  |`pTgtCube`|String||REQUIRED: Name of cube to copy the values to|
+  |`pMappingToNewDims`|String||REQUIRED IF TARGET HAS DIMS NOT IN SOURCE: DimX:InputElementForDimX & DimY:InputElementForDimY (specify an N level element for each new dim)|
   |`pSuppressConsol`|Numeric|`1`|OPTIONAL: Suppress Consolidations (Skip = 1) Only use 0 for strings|
   |`pSuppressRules`|Numeric|`1`|OPTIONAL: Suppress Rules (Skip = 1)|
   |`pZeroTarget`|Numeric|`1`|OPTIONAL: Zero out Target Element PRIOR to Copy? (Boolean 1=True) Clears combination of pFilter and pMappingToNewDims|
   |`pZeroSource`|Numeric|`0`|OPTIONAL: Zero out Source Element AFTER Copy? (Boolean 1=True). If pFilter is blank the whole source cube is cleared!|
-  |`pFactor`|String|`1`|OPTIONAL: Multiply source value by factor (1 keeps the value as is). To modify existing values make the target element the same as the source with pZeroTarget = 0|
+  |`pFactor`|Numeric|`1`|OPTIONAL: Multiply source value by factor (1 keeps the value as is). To modify existing values make the target element the same as the source with pZeroTarget = 0|
   |`pDimDelim`|String|`&`|OPTIONAL. Delimiter for start of Dimension/Element set|
-  |`pEleStartDelim`|String|`:`|OPTIONAL: Delimiter for start of element list|
+  |`pEleStartDelim`|String|`¦`|OPTIONAL: Delimiter for start of element list|
   |`pEleDelim`|String|`+`|OPTIONAL: Delimiter between elements|
-  |`pDestroyTempObj`|Numeric|`1`|OPTIONAL: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
+  |`pTemp`|Numeric|`1`|OPTIONAL: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
   |`pCubeLogging`|Numeric|`0`|OPTIONAL: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
+  |`pThreadMode`|Numeric|`0`|DO NOT USE: Internal parameter only, please don't use|
   ## Full Process Dependencies
 [}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
 [}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.cube.viewandsubsets.delete](}bedrock.cube.viewandsubsets.delete)  
+[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
+[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
+[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  

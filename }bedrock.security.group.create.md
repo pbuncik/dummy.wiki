@@ -1,14 +1,14 @@
-## Description (from docstring)
+## Description
    
  This process will create client groups.  
      
 **Use Case:**    Intended for development or production.  
- 1. Create initial security groups.  
- 2. Add security groups as business needs change.  
+1. Create initial security groups.  
+2. Add security groups as business needs change.  
      
 **Note:**     
  Naturally, a group (`pGroup`) is mandatory otherwise the process will abort.  
- - Multiple groups can be specified seperated by a delimiter.  
+ - Multiple groups can be specified separated by a delimiter.  
  - If group already exists then the process will skip that group.  
 ## Process Parameters
   

@@ -1,12 +1,12 @@
-## Description (from docstring)
+## Description
    
  This TI was created to overcome the limited scheduling options in chores. In order to use this TI it has to be the 1st TI in the chore.  
  As an example, if you need to run a chore every Monday & Wednesday you would schedule it to run EVERY day but set the `pWeekDays` parameter to Mon & Wed.  
  The chore would then kick off every day but this TI will perform a ProcessExitByChoreQuit function on all days NOT mentioned in `pWeekDays`.  
      
 **Use Case:**    For productive systems.  
- 1. A chore should run every 30 minutes between 8am & 8pm on weekdays. Schedule chore for every 30 minutes and include this process 1st in chore with parameters `pWeekDays`=MON&TUE&WED&THU&FRI `pStartTime`=8 `pEndTime`=20.  
- 2. A chore should run only on 1st calendar day of each month. Schedule chore for daily execution and include this process 1st in chore with parameters `pMonthDays`=1.  
+1. A chore should run every 30 minutes between 8am & 8pm on weekdays. Schedule chore for every 30 minutes and include this process 1st in chore with parameters `pWeekDays`=MON&TUE&WED&THU&FRI `pStartTime`=8 `pEndTime`=20.  
+2. A chore should run only on 1st calendar day of each month. Schedule chore for daily execution and include this process 1st in chore with parameters `pMonthDays`=1.  
      
 **Note:**     
  This process will quit a chore if any time bound conditions which define when the chore should NOT run are met.  

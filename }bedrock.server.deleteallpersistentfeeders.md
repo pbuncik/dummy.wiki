@@ -1,10 +1,10 @@
-## Description (from docstring)
+## Description
    
  This process will Delete Persistent feeders.  
      
 **Use Case:**    Intended for development or production.  
- 1. Persistent feeders turned off in config file.  
- 2. Want to reprocess feeders.  
+1. Persistent feeders turned off in config file.  
+2. Want to reprocess feeders.  
      
 **Note:**     
  Reprocessing feeders could take a long time and it may be better to run this overnight.  

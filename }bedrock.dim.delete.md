@@ -1,12 +1,14 @@
-## Description (from docstring)
+## Description
    
- This process deletes a dimension or list of dimensions.  
+ This process deletes a dimension, list of dimensions, or set of dimensions specified by wildcard name match.  
      
 **Use Case:**    Intended for development/prototyping.  
- 1. Clean up unused dimensions after Go Live.  
+ 1. During active agile development to remove dimensions due to renaming, change of requirements, etc.  
+ 2. Clean up unused dimensions prior to system Go Live.  
      
 **Note:**     
- Naturally, a valid dimension name (`pDim`) or list thereof is mandatory otherwise the process will abort.  
+ * A valid dimension name `pDim` or list thereof is mandatory otherwise the process will abort.  
+ * Attribute dimensions are deliberately excluded because these are automatically cleaned up by removing the base dimension.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

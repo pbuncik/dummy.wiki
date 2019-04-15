@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will Export a subset in a Hierarchy of a Dimension to a file. Custom record delimiter  (specified by a character or its ASCII code) can be used.  
  __Format of the file:__  - 1st line: File metadata contains summary information about the dimension, hierarchy, subset    name, number of elements and date/time when file was generated.  

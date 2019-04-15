@@ -1,14 +1,14 @@
-## Description (from docstring)
+## Description
    
  This process will delete client groups.  
      
 **Use Case:**    Intended for development or production.  
- 1. Clean up security groups after go live.  
- 2. Delete obsolete security groups as business needs change.  
+1. Clean up security groups after go live.  
+2. Delete obsolete security groups as business needs change.  
      
 **Note:**     
  Naturally, a group (`pGroup`) is mandatory otherwise the process will abort:  
- - Multiple groups can be specified seperated by a delimiter.  
+ - Multiple groups can be specified separated by a delimiter.  
  - If group does not exist then it will be skipped.  
  - If multiple groups are specified and some don't exist and some do, then the ones that do exist will still be deleted.  
 ## Process Parameters

@@ -1,6 +1,6 @@
-## Description (from docstring)
+## Description
    
- This process creates static subsets named "All level <nn>" for the specified for all consolidation  levels in a Hierarchy of a Dimension.  
+ This process creates static subsets named "All level <nn>" for the specified consolidation  levels in a Hierarchy of a Dimension.  
      
 **Note:**     
  Option to sort subset is available only for sorting per element principal names.  
@@ -16,5 +16,6 @@
   |`pSort`|Numeric|`0`|Optional: Sort the Subset|
   |`pConvertStatic`|Numeric|`1`|Optional: Convert the Subset to Static|
   |`pAlias`|String||Optional: Set Alias for Subset|
+  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

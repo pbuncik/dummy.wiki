@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will create Attributes of the dimension from a file.  
      

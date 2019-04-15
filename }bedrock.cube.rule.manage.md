@@ -1,10 +1,10 @@
-## Description (from docstring)
+## Description
    
  This process will backup & remove **OR** re-attach the rule file to cube.  
      
 **Use Case:**    Intended to be used in production.  
- 1. Remove rule file before data load to speed up data load.  
- 2. Re-attach rule file after data load.  
+1. Remove rule file before data load to speed up data load.  
+2. Re-attach rule file after data load.  
      
 **Note:**     
  Naturally, a valid cube name (`pCube`) is mandatory otherwise the process will abort.  

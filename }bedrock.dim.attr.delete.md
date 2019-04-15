@@ -1,14 +1,13 @@
-## Description (from docstring)
+## Description
    
  This process can delete one or more attributes in one or more specified dimensions.  
       
-**Note:**     
- * Delimited lists and/or wild card(*) are acceptable for `pDim` & `pAttr`  * * value for `pAttr` is evaluated as "ALL"  * You cannot specify * for both `pDim` and `pAttr` !       
 **Use Case:**    Intended for development/prototyping.  
- 1. Clean up unused dimension attributes before going to production   Warning:  
+ 1. Clean up unused dimension attributes before going to production       
+**Note:**     
+ * Delimited lists and/or wild card(*) are acceptable for `pDim` & `pAttr`  * Multi-character wildcard "*" value for `pAttr` is evaluated as "ALL"  * You cannot specify "*" for **both** `pDim` and `pAttr`!   Warning:  
  1. As the process accepts wildcards USE WITH GREAT CARE! As if using wildcards for dimensions and attributes any matching attributes  in any matching dimensions will be removed from the system.  
- 2. * value for `pAttr` is evaluated as "ALL".  
- Leavning `pAttr` blank will delete all attributes in the spacified dimension.  
+ 2. Multi-character wildcard "*" value for `pAttr` is evaluated as "ALL". Setting `pAttr` to "*" will delete all attributes in the spacified dimension.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|

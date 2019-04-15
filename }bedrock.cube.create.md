@@ -1,9 +1,9 @@
-## Description (from docstring)
+## Description
    
  This process automatically creates a cube based on a delimited string of dimension names.  
      
 **Use Case:**    Intended for development/prototyping.  
- 1. This can be used to quickly create a cube for a demo or development.  
+1. This can be used to quickly create a cube for a demo or development.  
      
 **Note:**     
  The `pDims` parameter contains the dimenson list and is mandatory.  

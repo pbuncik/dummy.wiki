@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This Bedrock TM1 TI will put a process in a wait state for time specified in seconds.  
 ## Process Parameters

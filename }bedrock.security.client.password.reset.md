@@ -1,13 +1,13 @@
-## Description (from docstring)
+## Description
    
  This process can be used by admins to reset a client password.  
      
 **Use Case:**    Intended for production.  
- 1. When a user has forgotten his/her password this TI can be used to reset it.  
+1. When a user has forgotten his/her password this TI can be used to reset it.  
      
 **Note:**     
  Naturally, a valid client(s) (`pClient`) is mandatory otherwise the process will abort.  
- Multiple clients can be specified seperated by a delimiter.  
+ Multiple clients can be specified separated by a delimiter.  
  It has to be run by an ADMIN person otherwsie it will abort.  
 ## Process Parameters
   

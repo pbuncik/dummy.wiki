@@ -1,10 +1,10 @@
-## Description (from docstring)
+## Description
    
  This process will make an aternative hierarchy from a consolidated element and its children in default hierarchy.  
      
 **Use Case:**    Intended for Development but could be used in production too.  
- 1. Create a new hierarchy for testing.  
- 2. Create a new hierarchy to reflect new business needs.  
+1. Create a new hierarchy for testing.  
+2. Create a new hierarchy to reflect new business needs.  
      
 **Note:**     
  Valid source dimension name (`pSrcDim`) and source subset (pSubset) are mandatory, otherwise the process will abort.  
@@ -27,4 +27,12 @@
   |`pRemove`|Numeric|`0`|Optional: Remove cons elements from source? (1 = Yes, 0 = No)|
   |`pAliasSwap`|String||Required: Name of the attribute with names to be swapped|
   ## Full Process Dependencies
-[}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  
+[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
+[}bedrock.cube.data.copy](}bedrock.cube.data.copy)  
+[}bedrock.cube.view.create](}bedrock.cube.view.create)  
+[}bedrock.hier.create.fromsubset](}bedrock.hier.create.fromsubset)  
+[}bedrock.hier.emptyconsols.delete](}bedrock.hier.emptyconsols.delete)  
+[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
+[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
+[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+[}bedrock.hier.unwind](}bedrock.hier.unwind)  

@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will Export all Dimension elements in a Hierarchy to a File. Export file maintains  all data that can be used to completely reconstruct the dimension. Custom record delimiter  (specified by a character or its ASCII code) can be used.  
  __Format of the file:__  - 1st line: File metadata contains summary information about the dimension, hierarchy, number of    elements and date/time when file was generated.  

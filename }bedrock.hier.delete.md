@@ -1,9 +1,9 @@
-## Description (from docstring)
+## Description
    
  This process deletes a dimension or hierarchy (or a list thereof).  
      
 **Use Case:**    Intended for development/prototyping.  
- 1. Clean up unused dimension/hierarchies after Go Live.  
+1. Clean up unused dimension/hierarchies after Go Live.  
      
 **Note:**     
  Naturally, a valid dimension name (`pDim`) is mandatory otherwise the process will abort.  
@@ -14,7 +14,8 @@
 |Parameter|Data Type|Default|Prompt Text|
   |---|:-:|:-:|---|
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
-  |`pDim`|String||Required: Dimension|
-  |`pHier`|String||Optional: Hierarchy (entire dimension deleted if = *)|
+  |`pDim`|String||Required: Dimension, accepts wildcards (if = *, then all the dimensions)|
+  |`pHier`|String||Optional: Hierarchy, accepts wildcards (all hierarchies except default and Leaves deleted if = *)|
+  |`pDelim`|String|`&`|Optional: delimiter character for element list. Defaults to & if blank|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

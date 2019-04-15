@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will copy a subset from a Hierarchy in source Dimension to a Hierarchy in target  Dimension.  
      
@@ -18,5 +18,6 @@
   |`pTgtDim`|String||Optional: Target dimension (blank = same as source)|
   |`pTgtHier`|String||Optional: Target Hierarchy (blank = same as Target Dimension)|
   |`pTgtSub`|String||Required: Target Subset|
+  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  

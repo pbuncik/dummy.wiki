@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will remove specified elements from a subset in a Hierarchy of target Dimension.  
  Wildcard characters `*`and `?` are accepted in list of elements to be excluded.  
@@ -18,6 +18,6 @@
   |`pSub`|String||Required: Subset name|
   |`pExclusions`|String||Optional: Elements to Exclude From Subset (Separated by Delimiter, Accepts Wild card)|
   |`pDelim`|String|`&`|Optional: Delimiter character|
+  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-[}bedrock.hier.sub.clone](}bedrock.hier.sub.clone)  
 [}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  

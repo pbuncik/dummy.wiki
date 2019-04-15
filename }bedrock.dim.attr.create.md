@@ -1,9 +1,9 @@
-## Description (from docstring)
+## Description
    
  This process can insert one or more attributes in one or more specified dimensions.  
      
 **Use Case:**    Intended for development/prototyping.  
- 1. Add multiple dimension attributes.  
+1. Add multiple dimension attributes.  
      
 **Note:**     
  Delimited lists and/or wild card(*) are acceptable for `pDim` & `pAttr`.  

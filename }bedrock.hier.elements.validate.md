@@ -1,4 +1,4 @@
-## Description (from docstring)
+## Description
    
  This process will review all elements in selected dimensions (you can specify a single dimension,  
  multiple dimensions or wildcards to match dimensions) and hierarchies and will generate a `csv`  file listing all elements with unusual characters.  

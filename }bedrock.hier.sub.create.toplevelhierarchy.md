@@ -1,9 +1,6 @@
-## Description (from docstring)
+## Description
    
- This process will create a static subset in a Hierarchy of target Dimension that consists of  all consolidated orphan elements.  
-     
-**Note:**     
- Consolidated orphan element is defined as consolidated element without children.  
+ This process will Create a Top Level Hierarchy by N-Level Elements  that is a subset of all "top node" elements ( Consolidated elements that have no parents )  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
@@ -14,5 +11,6 @@
   |`pSub`|String||Required: Subset name|
   |`pConvertToStatic`|Numeric|`1`|Optional: Boolean: 1 = Convert to Static Subset|
   |`pAlias`|String||Optional: Set Alias for Subset|
+  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
