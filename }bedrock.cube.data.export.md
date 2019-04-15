@@ -21,7 +21,7 @@
   |`pView`|String||Optional: Temporary view name|
   |`pFilter`|String||Optional: Filter: Year: 2006 + 2007 & Scenario: Actual + Budget & Organization: North America Operations (Blank=whole cube)|
   |`pFilterParallel`|String||Optional: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
-  |`pParallelThreads`|Numeric|`2`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
+  |`pParallelThreads`|Numeric|`1`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
   |`pDimDelim`|String|`&`|Optional: Delimiter between dimensions|
   |`pEleStartDelim`|String|`¦`|Optional: Delimiter for start of element list|
   |`pEleDelim`|String|`+`|Optional: Delimiter between elements|
