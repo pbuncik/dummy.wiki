@@ -26,7 +26,7 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.unwind|Y|N|
+  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
   ## Full Cube Dependencies
   
 |Cube|Read|Write|Clear|

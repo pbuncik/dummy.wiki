@@ -14,7 +14,7 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.security.client.create|Y|N|
-  |}bedrock.security.client.group.assign|Y|N|
+  |[`}bedrock.security.client.create`](}bedrock.security.client.create)|Y|N|
+  |[`}bedrock.security.client.group.assign`](}bedrock.security.client.group.assign)|Y|N|
   ## Full Cube Dependencies
 Process doesn't have any cube dependencies.  

@@ -33,8 +33,8 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.unwind|Y|N|
-  |}bedrock.hier.create|Y|N|
+  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
+  |[`}bedrock.hier.create`](}bedrock.hier.create)|Y|N|
   ## Full Cube Dependencies
   
 |Cube|Read|Write|Clear|

@@ -19,6 +19,6 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}Bedrock.Server.SaveDataAll|Y|N|
+  |[`}bedrock.server.savedataall`](}bedrock.server.savedataall)|Y|N|
   ## Full Cube Dependencies
 Process doesn't have any cube dependencies.  

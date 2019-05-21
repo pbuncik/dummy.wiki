@@ -29,13 +29,13 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.unwind|Y|N|
-  |}bedrock.cube.data.copy|N|Y|
-  |}bedrock.cube.data.clear|N|Y|
-  |}bedrock.cube.view.create|Y|N|
-  |}bedrock.hier.sub.create|Y|N|
-  |}bedrock.hier.sub.exclude|Y|N|
-  |}bedrock.hier.sub.create.bymdx|Y|N|
+  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
+  |[`}bedrock.cube.data.copy`](}bedrock.cube.data.copy)|N|Y|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|N|Y|
+  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
+  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   ## Full Cube Dependencies
   
 |Cube|Read|Write|Clear|

@@ -40,10 +40,10 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.cube.data.export|N|Y|
-  |}bedrock.cube.view.create|Y|N|
-  |}bedrock.hier.sub.create|Y|N|
-  |}bedrock.hier.sub.exclude|Y|N|
-  |}bedrock.hier.sub.create.bymdx|Y|N|
+  |[`}bedrock.cube.data.export`](}bedrock.cube.data.export)|N|Y|
+  |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
+  |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
+  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   ## Full Cube Dependencies
 Process doesn't have any cube dependencies.  

@@ -27,6 +27,6 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.unwind|Y|N|
+  |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
   ## Full Cube Dependencies
 Process doesn't have any cube dependencies.  

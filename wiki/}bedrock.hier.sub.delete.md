@@ -48,6 +48,6 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.sub.delete|Y|N|
+  |[`}bedrock.hier.sub.delete`](}bedrock.hier.sub.delete)|Y|N|
   ## Full Cube Dependencies
 Process doesn't have any cube dependencies.  

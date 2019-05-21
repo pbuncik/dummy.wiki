@@ -24,6 +24,6 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.sub.create.bymdx|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   ## Full Cube Dependencies
 Process doesn't have any cube dependencies.  

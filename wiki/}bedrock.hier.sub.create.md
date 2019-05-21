@@ -32,8 +32,8 @@
   
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
-  |}bedrock.hier.sub.exclude|Y|N|
-  |}bedrock.hier.sub.create.bymdx|Y|N|
+  |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
+  |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
   ## Full Cube Dependencies
   
 |Cube|Read|Write|Clear|
