@@ -35,7 +35,17 @@
   |`pCubeLogging`|Numeric|`0`|Required: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
   |`pTemp`|Numeric|`1`|Optional: Make Views and subsets Temporary (1=Temporary)|
   ## Full Process Dependencies
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.cube.data.clear|N|Y|
+  |}bedrock.cube.view.create|Y|N|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pCube`|N|N|Y|
+  

@@ -45,4 +45,9 @@
   |`pDelim`|String|`&`|Optional: Delimiter character for subset list (required if pSub parameter is used)|
   |`pMode`|Numeric|`0`|Optional: <=1 destroy subset, 2 delete all elements|
   ## Full Process Dependencies
-[}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.sub.delete|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

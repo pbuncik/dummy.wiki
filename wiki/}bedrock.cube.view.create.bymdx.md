@@ -21,3 +21,5 @@
   |`pTemp`|Numeric|`1`|Optional: Make View Temporary (1=Temporary)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

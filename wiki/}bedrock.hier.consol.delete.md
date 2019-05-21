@@ -8,7 +8,7 @@
 **Note:**     
  Valid dimension name (`pDim`) is mandatory otherwise the process will abort. Control dimensions are excluded.  
  The hierarchy (`pHier`) will default to `pDim` if not specified, otherwise it must be valid else the process will abort.  
- **ALL** consoldidated items in hierarchy will be deleted if consolidated item (`pEle`) is NOT specified, otherwise it needs to contain valid c-level item(s) else it will abort.  
+ **ALL** consoldidated items in hierarchy will be deleted if consolidated item (`pEle`) is specified as \*, otherwise it needs to contain valid c-level item(s).  
      
 **:warning:Caution:** Target hierarchy (`pHier`) cannot be `Leaves`.  
 ## Process Parameters
@@ -19,8 +19,11 @@
   |`pDim`|String||Required: dimension name|
   |`pHier`|String||Optional: hierarchy name (if blank then same named hierarchy as dimension is assumed)|
   |`pEle`|String||Optional: filter on elements (element list separated by delimiter, accepts wildcards (if * then all the consolidation elements get deleted))|
-  |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
-  |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
+  |`pDelim`|String|`&`|Optional: delimiter character for element list (default to '&' if blank)|
   ## Full Process Dependencies
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.delete](}bedrock.hier.sub.delete)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

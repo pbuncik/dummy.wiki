@@ -33,3 +33,9 @@
   |`pLegacy`|Numeric|`0`|Required: Boolean 1 = Legacy format|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pDim`|Y|N|N|
+  

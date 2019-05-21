@@ -16,4 +16,9 @@
   |`pSrcDir`|String|`.`|Required: Source Directory to Backup|
   |`pTgtDir`|String||Required: Destination Directory for Backup|
   ## Full Process Dependencies
-[}Bedrock.Server.SaveDataAll](}Bedrock.Server.SaveDataAll)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}Bedrock.Server.SaveDataAll|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

@@ -29,3 +29,9 @@
   |`pDelim`|String|`&`|Optional: Delimiter|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pObjectType`|Y|Y|N|
+  

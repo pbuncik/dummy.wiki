@@ -18,3 +18,5 @@
   |`pDim`|String||Required: Map of dimensions to include in cell security as a array of 1:0 colon delimited e.g. "1:0:0:1:0"|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

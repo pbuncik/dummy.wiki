@@ -37,7 +37,13 @@
   |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Default=double quote)|
   |`pTitleRecord`|Numeric|`1`|Optional: Include Title Record in Export File? (Boolean 0=false, 1=true, Default=1)|
   ## Full Process Dependencies
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.cube.data.export|N|Y|
+  |}bedrock.cube.view.create|Y|N|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

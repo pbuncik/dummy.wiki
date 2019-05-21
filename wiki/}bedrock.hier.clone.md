@@ -23,4 +23,15 @@
   |`pAttr`|Numeric|`0`|Optional: Include Attributes? (Boolean 1=True)|
   |`pUnwind`|Numeric|`0`|Required:  Unwind? (0 = Delete all Elements, 1 = Unwind Existing Elements, 2 = Do not change Existing Elements (Only relevant if target hierarchy exists) )|
   ## Full Process Dependencies
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.unwind|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pSrcDim`|Y|N|N|
+  |}ElementAttributes_'\|pTgtDim|Y|N|N|
+  |[}DimensionProperties](}DimensionProperties)|N|Y|N|
+  

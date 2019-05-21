@@ -24,4 +24,9 @@
   |`pTgtConsol`|String||Required: Target consolidated element name|
   |`pWeight`|Numeric|`1`|Optional: Component Weight|
   ## Full Process Dependencies
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.unwind|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

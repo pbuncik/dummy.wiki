@@ -14,3 +14,5 @@
   |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

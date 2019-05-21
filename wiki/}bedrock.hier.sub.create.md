@@ -29,5 +29,14 @@
   |`pAlias`|String||Optional: Set Alias for Subset|
   |`pTemp`|Numeric|`1`|Optional: Use temporary objects? (Boolean 1=True)|
   ## Full Process Dependencies
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pDim`|Y|N|N|
+  

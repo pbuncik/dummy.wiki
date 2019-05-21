@@ -22,3 +22,9 @@
   |`pUnallocated`|String|`Undefined <pAttr>`|Naming convention for rollup if  attribute is empty (eg. Unallocated <pAttr>, No <pAttr>, Undefined <pAttr>)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pDim`|Y|N|N|
+  

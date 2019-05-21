@@ -19,3 +19,5 @@
 [}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
 [}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
 [}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

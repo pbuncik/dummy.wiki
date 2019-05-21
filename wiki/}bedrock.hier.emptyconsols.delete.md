@@ -18,3 +18,5 @@
   |`pHier`|String||Optional: Target Hierarchy (uses default hierarchy if left blank)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

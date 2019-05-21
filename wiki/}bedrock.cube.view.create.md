@@ -32,6 +32,11 @@
   |`pTemp`|Numeric|`1`|Optional: Make View Temporary (1=Temporary)|
   |`pSubN`|Numeric|`0`|Optional: Create N level subset for all dims not mentioned in pFilter|
   ## Full Process Dependencies
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

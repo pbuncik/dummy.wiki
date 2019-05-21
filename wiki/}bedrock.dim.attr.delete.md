@@ -19,3 +19,5 @@
   |`pCtrlObj`|Numeric|`0`|Required: Include control dimensions (1 = include, 0 = not include)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

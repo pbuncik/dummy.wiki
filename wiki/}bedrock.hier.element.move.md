@@ -20,3 +20,5 @@
   |`pWeight`|Numeric|`1`|Optional: Element Weight (for Add only)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

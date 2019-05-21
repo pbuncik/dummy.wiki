@@ -21,4 +21,14 @@
   |`pRecursive`|Numeric|`0`|Required: Boolean: 1 = True (break from node down not just direct children)|
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   ## Full Process Dependencies
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.unwind|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |[}CubeProperties](}CubeProperties)|N|Y|N|
+  |Cube name given in process parameter `pDim`|Y|N|N|
+  

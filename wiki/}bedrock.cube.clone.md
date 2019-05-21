@@ -30,10 +30,15 @@
   |`pTemp`|Numeric|`1`|REQUIRED: Delete temporary view and Subset ( 0 = Retain View and Subsets 1 = Delete View and Subsets 2 = Delete View only )|
   |`pCubeLogging`|Numeric|`0`|REQUIRED: Cube Logging (0 = No transaction logging, 1 = Logging of transactions)|
   ## Full Process Dependencies
-[}bedrock.cube.create](}bedrock.cube.create)  
-[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
-[}bedrock.cube.data.copy.intercube](}bedrock.cube.data.copy.intercube)  
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.cube.create|Y|N|
+  |}bedrock.cube.data.copy.intercube|N|Y|
+  |}bedrock.cube.view.create|Y|N|
+  |}bedrock.cube.data.clear|N|Y|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

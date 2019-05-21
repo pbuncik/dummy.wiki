@@ -26,10 +26,19 @@
   |`pUnwind`|Numeric|`0`|Optional: 0 = Delete all Elements, 1 = Unwind Existing Elements, 2 = Do not change Existing Elements|
   |`pFlat`|Numeric|`0`|Optional: Whether to create flat hierarchy? (1 = Yes, 0 = No)|
   ## Full Process Dependencies
-[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
-[}bedrock.cube.data.copy](}bedrock.cube.data.copy)  
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.unwind|Y|N|
+  |}bedrock.cube.data.copy|N|Y|
+  |}bedrock.cube.data.clear|N|Y|
+  |}bedrock.cube.view.create|Y|N|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pSrcDim`|Y|N|N|
+  

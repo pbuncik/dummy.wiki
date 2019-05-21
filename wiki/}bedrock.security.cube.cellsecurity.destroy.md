@@ -18,3 +18,5 @@
   |`pDelim`|String|`&`|Optional: Delimiter (Defaults to & if left blank.)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

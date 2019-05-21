@@ -21,4 +21,9 @@
   |`pMode`|String|`REPLACE`|Optional: Mode REPLACE or ADD (default = REPLACE)|
   |`pDelim`|String|`&`|Optional: Delimiter (Use for a list of target users. Defaults to & if blank.)|
   ## Full Process Dependencies
-[}bedrock.security.client.create](}bedrock.security.client.create)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.security.client.create|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

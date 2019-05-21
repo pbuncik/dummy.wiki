@@ -27,12 +27,21 @@
   |`pRemove`|Numeric|`0`|Optional: Remove cons elements from source? (1 = Yes, 0 = No)|
   |`pAliasSwap`|String||Required: Name of the attribute with names to be swapped|
   ## Full Process Dependencies
-[}bedrock.cube.data.clear](}bedrock.cube.data.clear)  
-[}bedrock.cube.data.copy](}bedrock.cube.data.copy)  
-[}bedrock.cube.view.create](}bedrock.cube.view.create)  
-[}bedrock.hier.create.fromsubset](}bedrock.hier.create.fromsubset)  
-[}bedrock.hier.emptyconsols.delete](}bedrock.hier.emptyconsols.delete)  
-[}bedrock.hier.sub.create](}bedrock.hier.sub.create)  
-[}bedrock.hier.sub.create.bymdx](}bedrock.hier.sub.create.bymdx)  
-[}bedrock.hier.sub.exclude](}bedrock.hier.sub.exclude)  
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.create.fromsubset|Y|N|
+  |}bedrock.dim.attr.create|Y|N|
+  |}bedrock.cube.data.copy|N|Y|
+  |}bedrock.dim.attr.swapalias|Y|N|
+  |}bedrock.dim.attr.delete|Y|N|
+  |}bedrock.dim.delete|Y|N|
+  |}bedrock.hier.unwind|Y|N|
+  |}bedrock.hier.emptyconsols.delete|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.cube.data.clear|N|Y|
+  |}bedrock.cube.view.create|Y|N|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

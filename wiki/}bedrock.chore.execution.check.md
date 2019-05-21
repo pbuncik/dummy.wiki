@@ -28,3 +28,5 @@
   |`pEndTime`|Numeric|`24`|Optional: Time to finish chore being able to start in 24 hr time (Blank=24)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

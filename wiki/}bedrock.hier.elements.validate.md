@@ -1,7 +1,6 @@
 ## Description
    
- This process will review all elements in selected dimensions (you can specify a single dimension,  
- multiple dimensions or wildcards to match dimensions) and hierarchies and will generate a `csv`  file listing all elements with unusual characters.  
+ This process will review all elements in selected dimensions (you can specify a single dimension,  multiple dimensions or wildcards to match dimensions) and hierarchies and will generate a `csv`  file listing all elements with unusual characters.  
  Control dimensions are ignored.  
      
 **Note:**     
@@ -22,3 +21,5 @@
   |`pDelim`|String|`&`|Optional: Delimiter for dimension list (If blank or not passed then "&" will be used as default list delimiter)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
+## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

@@ -26,4 +26,17 @@
   |`pUnwind`|Numeric|`2`|Optional: 0 = Delete all Elements, 1 = Unwind Existing Elements, 2 = Do not change Existing Elements|
   |`pRemove`|Numeric|`0`|Optional: Remove cons elements from source? (1 = Yes, 0 = No)|
   ## Full Process Dependencies
-[}bedrock.hier.emptyconsols.delete](}bedrock.hier.emptyconsols.delete)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.sub.create|Y|N|
+  |}bedrock.hier.create.fromsubset|Y|N|
+  |}bedrock.hier.unwind|Y|N|
+  |}bedrock.hier.emptyconsols.delete|Y|N|
+  |}bedrock.hier.sub.exclude|Y|N|
+  |}bedrock.cube.data.copy|N|Y|
+  |}bedrock.hier.sub.create.bymdx|Y|N|
+  |}bedrock.cube.data.clear|N|Y|
+  |}bedrock.cube.view.create|Y|N|
+  ## Full Cube Dependencies
+Process doesn't have any cube dependencies.  

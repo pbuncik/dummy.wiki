@@ -29,6 +29,7 @@
 [}bedrock.dim.delete](}bedrock.dim.delete)  
 # Hierarchies
 [}bedrock.hier.clone](}bedrock.hier.clone)  
+[}bedrock.hier.consol.create.leaf](}bedrock.hier.consol.create.leaf)  
 [}bedrock.hier.consol.delete](}bedrock.hier.consol.delete)  
 [}bedrock.hier.consol.flat.create](}bedrock.hier.consol.flat.create)  
 [}bedrock.hier.create](}bedrock.hier.create)  
@@ -70,6 +71,7 @@
 [}bedrock.security.client.delete](}bedrock.security.client.delete)  
 [}bedrock.security.client.group.assign](}bedrock.security.client.group.assign)  
 [}bedrock.security.client.password.reset](}bedrock.security.client.password.reset)  
+[}bedrock.security.clientgroupsetup](}bedrock.security.clientgroupsetup)  
 [}bedrock.security.cube.cellsecurity.create](}bedrock.security.cube.cellsecurity.create)  
 [}bedrock.security.cube.cellsecurity.destroy](}bedrock.security.cube.cellsecurity.destroy)  
 [}bedrock.security.group.create](}bedrock.security.group.create)  
@@ -86,5 +88,3 @@
 [}bedrock.server.util.string.validate](}bedrock.server.util.string.validate)  
 [}bedrock.server.wait](}bedrock.server.wait)  
 [}bedrock.server.writetomessagelog](}bedrock.server.writetomessagelog)  
-# Uncategorized
-[}bedrock.process.template](}bedrock.process.template)  

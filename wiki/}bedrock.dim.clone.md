@@ -20,5 +20,15 @@
   |`pUnwind`|Numeric|`0`|Required: 0 = Delete all Elements, 1 = Unwind Existing Elements, 2 = Do not change Existing Elements|
   |`pDelim`|String|`&`|Optional: delimiter character for element list (required if pEle parameter is used)|
   ## Full Process Dependencies
-[}bedrock.hier.clone](}bedrock.hier.clone)  
-[}bedrock.hier.unwind](}bedrock.hier.unwind)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.unwind|Y|N|
+  |}bedrock.hier.clone|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |Cube name given in process parameter `pSrcDim`|Y|N|N|
+  |[}DimensionProperties](}DimensionProperties)|N|Y|N|
+  

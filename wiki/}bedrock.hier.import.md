@@ -30,4 +30,14 @@
   |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Default=double quote)|
   |`pLegacy`|Numeric|`0`|Required: Boolean 1 = Legacy format|
   ## Full Process Dependencies
-[}bedrock.hier.create](}bedrock.hier.create)  
+  
+|Process|ExecuteProcess|RunProcess|
+  |---|:-:|:-:|
+  |}bedrock.hier.unwind|Y|N|
+  |}bedrock.hier.create|Y|N|
+  ## Full Cube Dependencies
+  
+|Cube|Read|Write|Clear|
+  |---|:-:|:-:|:-:|
+  |[}DimensionProperties](}DimensionProperties)|N|Y|N|
+  
