@@ -19,5 +19,3 @@
   |`pCtrlObj`|Numeric|`0`|Optional: to Delete control cube 1= Delete control objects, 0 = Not to delete control objects, Default value 0|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

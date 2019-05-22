@@ -25,5 +25,4 @@
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}bedrock.security.client.create`](}bedrock.security.client.create)|Y|N|
-  ## Full Cube Dependencies
-Process doesn't have any cube dependencies.  
+  

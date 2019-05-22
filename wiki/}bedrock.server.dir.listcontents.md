@@ -17,5 +17,3 @@
   |`pSrcDir`|String||Optional: Data Directory (Leave Blank to use TM1 Settings)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

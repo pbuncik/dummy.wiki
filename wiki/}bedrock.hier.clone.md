@@ -27,11 +27,5 @@
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
-  ## Full Cube Dependencies
-  
-|Cube|Read|Write|Clear|
-  |---|:-:|:-:|:-:|
-  |Cube name given in process parameter `pSrcDim`|Y|N|N|
-  |}ElementAttributes_'\|pTgtDim|Y|N|N|
-  |[}DimensionProperties](}DimensionProperties)|N|Y|N|
+  |[`}bedrock.hier.clone`](}bedrock.hier.clone)|Y|N|
   

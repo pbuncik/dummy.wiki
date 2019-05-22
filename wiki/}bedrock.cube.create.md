@@ -21,8 +21,6 @@
   |`pCube`|String||Required: Cube Name|
   |`pDims`|String||Required: Dim1+ Dim2 + Dim3 + Dim4 + Dim5|
   |`pRecreate`|Numeric|`0`|Optional: If cube exists delete and recreate (Default=0)|
-  |`pDelim`|String|`+`|Optional: Delimiter for Dimension list|
+  |`pDelim`|String|`&`|Optional: Delimiter for Dimension list (default value if blank = '&')|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

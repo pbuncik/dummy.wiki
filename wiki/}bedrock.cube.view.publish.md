@@ -21,5 +21,3 @@
   |`pOverwrite`|Numeric|`0`|Optional: Overwrite Existing Named View? (Boolean 1=Yes)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

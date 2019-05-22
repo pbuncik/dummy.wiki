@@ -26,5 +26,3 @@
   |`pMode`|Numeric|`3`|Required: 1=Validate for File System only, 2=Validate for 1st only, 3=Validate Fully|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

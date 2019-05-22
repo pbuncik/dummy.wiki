@@ -18,13 +18,7 @@
   |`pTopNode`|String|`Total <pAttr>`|Optional: The name of the Target Hierarchy top element (will default to 'All ' attribute name )|
   |`pPrefix`|String||Optional: Prefix before the attribute value|
   |`pSuffix`|String||Optional: Suffix after the attribute value|
-  |`pSkipBlank`|Numeric|`0`|To manage empty attribute: 0= Skip,  1=Send to unallocated node|
-  |`pUnallocated`|String|`Undefined <pAttr>`|Naming convention for rollup if  attribute is empty (eg. Unallocated <pAttr>, No <pAttr>, Undefined <pAttr>)|
+  |`pSkipBlank`|Numeric|`0`|Optional: To manage empty attribute: 0= Skip,  1=Send to unallocated node (by default blank attribute values are skipped)|
+  |`pUnallocated`|String|`Undefined <pAttr>`|Optional: Naming convention for rollup if attribute is empty (eg. Unallocated <pAttr>, No <pAttr>, Undefined <pAttr>)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-  
-|Cube|Read|Write|Clear|
-  |---|:-:|:-:|:-:|
-  |Cube name given in process parameter `pDim`|Y|N|N|
-  

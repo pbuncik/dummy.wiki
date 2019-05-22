@@ -41,8 +41,6 @@
   |`pLogOutput`|Numeric|`0`|Optional: write parameters and action summary to server message log (Boolean True = 1)|
   |`pCube`|String||Required: List of Cubes Separated by Delimiter (For all cubes just the wildcard character alone i.e. *)|
   |`pView`|String|`}Bedrock*`|Required: List of Views Separated by Delimiter. Wildcards Permitted on View Names.|
-  |`pDelim`|String|`&`|Delimiter Character|
+  |`pDelim`|String|`&`|Delimiter Character  (default value if blank = '&')|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

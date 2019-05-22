@@ -19,8 +19,6 @@
   |`pSrcFile`|String||Required: Source File Name|
   |`pTitleRows`|Numeric|`1`|Oprional: Number of Title Rows to Skip (default = 1)|
   |`pDelim`|String|`,`|Optional: File Delimiter Character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`'`|Optional: Quote Character (default=Double Quote)|
+  |`pQuote`|String|`'`|Optional: Quote Character (Accepts empty quote, exactly 3 digits = ASCII code)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

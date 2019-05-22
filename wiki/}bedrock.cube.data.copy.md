@@ -28,10 +28,10 @@
   |`pFilterParallel`|String||OPTIONAL: Parallelization Filter: Month:Q1+Q2+Q3+Q4 (Blank=run single threaded). Single dimension parallel slices. Will be added to filter single element at a time. Dimension must not be part of filter|
   |`pParallelThreads`|Numeric|`2`|Maximum number of threads to run when parallel processing is enabled ( if <2 will execute one thread, but parallel filter is still applied )|
   |`pEleMapping`|String||REQUIRED: Map source elements to target elements using format Dim1ToCopy:SourceElement->TargetElement & Dim2ToCopy:Source Element->TargetElement etc|
-  |`pMappingDelim`|String|`->`|OPTIONAL: Delimiter between source element and target element in pEleMapping|
-  |`pDimDelim`|String|`&`|REQUIRED: Delimiter for start of Dimension/Element set|
-  |`pEleStartDelim`|String|`¦`|REQUIRED: Delimiter for start of element list|
-  |`pEleDelim`|String|`+`|REQUIRED: Delimiter between elements|
+  |`pMappingDelim`|String|`->`|OPTIONAL: Delimiter between source element and target element in pEleMapping  (default value if blank = '->')|
+  |`pDimDelim`|String|`&`|REQUIRED: Delimiter for start of Dimension/Element set  (default value if blank = '&')|
+  |`pEleStartDelim`|String|`¦`|REQUIRED: Delimiter for start of element list  (default value if blank = '¦')|
+  |`pEleDelim`|String|`+`|REQUIRED: Delimiter between elements (default value if blank = '+')|
   |`pFactor`|Numeric|`1`|OPTIONAL: Multiply source value by factor (1 keeps the value as is). To modify existing values make the target element the same as the source with pZeroTarget = 0|
   |`pSuppressRules`|Numeric|`1`|OPTIONAL: Suppress Rules (Skip = 1)|
   |`pCumulate`|Numeric|`0`|OPTIONAL: 1 = Add source to existing value in target (if zero out target = 0 False). 0 = Replace target with source.|
@@ -45,14 +45,9 @@
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}bedrock.cube.data.copy`](}bedrock.cube.data.copy)|N|Y|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|N|Y|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
   |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
   |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
-  ## Full Cube Dependencies
-  
-|Cube|Read|Write|Clear|
-  |---|:-:|:-:|:-:|
-  |Cube name given in process parameter `pCube`|Y|Y|N|
   

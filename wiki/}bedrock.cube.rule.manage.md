@@ -18,9 +18,7 @@
   |`pCube`|String||Required: Cube Name to Load/Unload rule (Separated by Delimiter, Accepts Wild card)|
   |`pMode`|String||Required: Load/Unload the cube rule (=Load, the file name should be available in the data directory with the required file name Suffix)|
   |`pFileName`|String||Optional: Full file name for storing the rule (if empty = cube name.txt)|
-  |`pDelim`|String|`;`|Optional: Delimiter|
+  |`pDelim`|String|`&`|Optional: Delimiter  (default value if blank = '&')|
   |`pPath`|String||Optional: Saves the file and the backup of the existing rule in this location. If Null, backup will be saved in Data Directory. Default value Null|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

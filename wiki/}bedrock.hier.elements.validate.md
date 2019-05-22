@@ -21,5 +21,3 @@
   |`pDelim`|String|`&`|Optional: Delimiter for dimension list (If blank or not passed then "&" will be used as default list delimiter)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

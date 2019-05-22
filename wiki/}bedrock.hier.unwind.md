@@ -3,13 +3,14 @@
  This process will remove all children from a specific target consolidation (`pConsol`) in a Hierarchy  in target Dimension. If recursive (`pRecursive`=1), it will also unwind all consolidations that are  descendants of the target regardless of depth. If not recursive (`pRecursive`=0) then only immediate children  of the target consolidation will be removed.  
       
 **Use Case:**    Intended for both production and development/prototyping scenarios.  
- 1. **Production** call prior to main dimension build process in case mapping relationships have changed to ensure no double-counting steming from leaf elements  rolling into multiple parents within the same rollup or hierarhcy  2. **Production** combine with }bedrock.hier.emptyconsols.delete to remove orphaned rollups  3. **Development** manual cleanup of dimensions during prototyping or prior to going to production       
+ 1. **Production** call prior to main dimension build process in case mapping relationships have changed to ensure no double-counting steming from leaf elements     rolling into multiple parents within the same rollup or hierarhcy  2. **Production** combine with }bedrock.hier.emptyconsols.delete to remove orphaned rollups  3. **Development** manual cleanup of dimensions during prototyping or prior to going to production       
 **Note:**     
- Valid source dimension name (`pDim`) is mandatory otherwise the process will abort.  
- A blank `pHier` parameter will process the default hierarchy (i.e. of the same name as the dimension) for each of the dimensions processed.  
- A * `pConsol` parameter will process ALL C level items in the given hierarchy (`pHier`).  
+ * A valid source dimension name (`pDim`) is mandatory otherwise the process will abort.  
+ * A blank `pHier` parameter will process _only the same named hierarchy_ for each of the dimensions processed.  
+ * A \* `pConsol` parameter will process ALL C level items in the given hierarchy (`pHier`).  
+ * A delimited list or wildcard for `pDim` or `pHier` or a delimited list of consolidations for `pConsol` will result in recursive calls of the process.  
       
-**:warning:Caution:** If consolidations are also used in unrelated consolidations and recursive is selected this  will result in orphan consolidations in the other hierarchies.  
+**:warning:Caution:**  If consolidations are also used in unrelated consolidations and recursive is selected this  will result in orphan consolidations in the other rollups.  
 ## Process Parameters
   
 |Parameter|Data Type|Default|Prompt Text|
@@ -25,10 +26,4 @@
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
-  ## Full Cube Dependencies
-  
-|Cube|Read|Write|Clear|
-  |---|:-:|:-:|:-:|
-  |[}CubeProperties](}CubeProperties)|N|Y|N|
-  |Cube name given in process parameter `pDim`|Y|N|N|
   

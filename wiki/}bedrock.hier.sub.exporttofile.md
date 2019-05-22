@@ -20,12 +20,6 @@
   |`pTgtFile`|String||Optional: Target File Name (Default Extension .csv)|
   |`pTitleRecord`|Numeric|`1`|Optional: Boolean: 1 = Yes include header row|
   |`pDelim`|String|`,`|Optional: AsciiOutput delimiter character (Default=comma, exactly 3 digits = ASCII code)|
-  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Default=double quote)|
+  |`pQuote`|String|`"`|Optional: AsciiOutput quote character (Accepts empty quote, exactly 3 digits = ASCII code)|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-  
-|Cube|Read|Write|Clear|
-  |---|:-:|:-:|:-:|
-  |Cube name given in process parameter `pDim`|Y|N|N|
-  

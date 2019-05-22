@@ -18,11 +18,11 @@
   |`pDim`|String||Required: Dimension name|
   |`pHier`|String||Optional: Hierarchy name (default if blank = same named hierarchy)|
   |`pSub`|String||Required: Subset name|
-  |`pConsol`|String||Optional: Elements within Consolidated Element (Blank Equals All)|
+  |`pConsol`|String|`*`|Optional: Elements within Consolidated Element (Blank or * Equals All)|
   |`pAttr`|String||Optional: Attribute (Blank Equals All)|
   |`pAttrValue`|String||Optional: Attribute Value|
   |`pLevelFrom`|Numeric|`0`|Optional: From Element Level|
-  |`pLevelTo`|Numeric|`20`|Optional: To Element Level|
+  |`pLevelTo`|Numeric|`999`|Optional: To Element Level|
   |`pExclusions`|String||Optional: Elements to Exclude From Subset (Separated by Delimiter, Accepts Wild card)|
   |`pDelim`|String|`&`|Optional: Delimiter character|
   |`pAddToSubset`|Numeric|`0`|Optional: Add to Subset if it Already Exists (0=No 1=Yes)|
@@ -34,9 +34,4 @@
   |---|:-:|:-:|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
   |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
-  ## Full Cube Dependencies
-  
-|Cube|Read|Write|Clear|
-  |---|:-:|:-:|:-:|
-  |Cube name given in process parameter `pDim`|Y|N|N|
   

@@ -9,5 +9,3 @@
   |`pWaitSec`|String||Required: Wait time in seconds|
   ## Full Process Dependencies
 Process doesn't call any dependencies.  
-## Full Cube Dependencies
-Process doesn't have any cube dependencies.  

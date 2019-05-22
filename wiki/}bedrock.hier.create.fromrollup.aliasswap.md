@@ -33,15 +33,14 @@
   |[`}bedrock.hier.sub.create`](}bedrock.hier.sub.create)|Y|N|
   |[`}bedrock.hier.create.fromsubset`](}bedrock.hier.create.fromsubset)|Y|N|
   |[`}bedrock.dim.attr.create`](}bedrock.dim.attr.create)|Y|N|
-  |[`}bedrock.cube.data.copy`](}bedrock.cube.data.copy)|N|Y|
+  |[`}bedrock.cube.data.copy`](}bedrock.cube.data.copy)|Y|Y|
   |[`}bedrock.dim.attr.swapalias`](}bedrock.dim.attr.swapalias)|Y|N|
   |[`}bedrock.dim.attr.delete`](}bedrock.dim.attr.delete)|Y|N|
   |[`}bedrock.dim.delete`](}bedrock.dim.delete)|Y|N|
   |[`}bedrock.hier.unwind`](}bedrock.hier.unwind)|Y|N|
   |[`}bedrock.hier.emptyconsols.delete`](}bedrock.hier.emptyconsols.delete)|Y|N|
   |[`}bedrock.hier.sub.exclude`](}bedrock.hier.sub.exclude)|Y|N|
-  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|N|Y|
+  |[`}bedrock.cube.data.clear`](}bedrock.cube.data.clear)|Y|Y|
   |[`}bedrock.cube.view.create`](}bedrock.cube.view.create)|Y|N|
   |[`}bedrock.hier.sub.create.bymdx`](}bedrock.hier.sub.create.bymdx)|Y|N|
-  ## Full Cube Dependencies
-Process doesn't have any cube dependencies.  
+  

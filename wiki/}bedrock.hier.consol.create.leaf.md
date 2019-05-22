@@ -14,5 +14,4 @@
 |Process|ExecuteProcess|RunProcess|
   |---|:-:|:-:|
   |}bedrock.hier.unwind.consolidation|Y|N|
-  ## Full Cube Dependencies
-Process doesn't have any cube dependencies.  
+  
